@@ -1,0 +1,3301 @@
+name: 🇯🇵 Japanese
+natively: 日本語
+
+authors:
+  - kenapasinan
+  - kynandevs
+
+# other
+valid_user: "{0}<b>ユーザー（リプライまたはユーザー名/ID）を指定する必要があります！</b>"
+need_meet: "{0}<b>やり取りする前にミートが必要です！！</b>"
+go_heal: "{0}<b>今すぐヒールに行ってください！</b>"
+user_is_dev: "{0}<b>ユーザー: {1}|{2} は開発者です！！</b>"
+error: "{0}<b>エラーが発生しました: {1}</b>"
+cberror: "{0}エラーが発生しました: {1}"
+cbmediacaption_tolong: "メディアをクロップして再設定してください！！"
+cbalert_text_tolong: "アラートテキストが長すぎます。200文字以内に抑えてください。"
+cbmessage_not_found: "メッセージが見つかりません"
+reply_needed: "{0}<b>メッセージにリプライする必要があります！</b>"
+reply_format_button: "{0}<b>正しいボタン形式でメッセージにリプライしてください！</b>\n\n例:\nここにテキスト `[ボタン1|https://example.com] [ボタン2|https://example2.com]`"
+reply_member: "{0}<b>メンバーにリプライする必要があります！</b>"
+only_admins: "{0}<b>このコマンドは管理者専用です！</b>"
+only_private: "{0}<b>このコマンドはプライベートチャットでのみ使用できます！</b>"
+only_groups: "{0}<b>このコマンドはグループでのみ使用できます！</b>"
+only_seller: "{0}<b>このコマンドは販売者専用です！</b>"
+floodwait: "{0}<b>FloodWait: `{1}`秒待機中です！</b>"
+cbfloodwait: "{0}FloodWait: `{1}`秒待機中です！"
+is_member: "{0}<b>ユーザーはすでにメンバーです！</b>"
+valid_command: "{0}<b>有効なコマンドを入力してください！</b>"
+reply_media: "{0}<b>メディアメッセージ（写真または動画）にリプライしてください！</b>"
+reply_photo: "{0}<b>写真メッセージにリプライしてください！</b>"
+reply_video: "{0}<b>動画メッセージにリプライしてください！</b>"
+reply_audio: "{0}<b>音声メッセージにリプライしてください！</b>"
+reply_stickers: "{0}<b>ステッカーメッセージにリプライしてください！</b>"
+reply_stick_pack: "{0} **ステッカーをリプライしてパックに追加**"
+reply_qrcode: "{0}<b>QRコードの写真にリプライしてください！</b>"
+reply_document: "{0}<b>ドキュメントにリプライしてください！！</b>"
+reply_text: "{0}<b>メッセージテキストまたはキャプションにリプライしてください</b>"
+reply_sticker_animated: "{0}<b>アニメーションまたはビデオステッカーにリプライしてください</b>"
+reply_db: "{0}<b>.dbファイルで終わるファイルまたはバックアップzipにリプライしてください。</b>"
+upload_by: "{0}<b>アップロード元:</b> {1}"
+cannot_send_media: "{0}<b>このチャットではメディアの送信が無効になっています！</b>"
+active: "{0}<b>有効化されました</b>"
+deactive: "{0}<b>無効化されました</b>"
+chat_not_forum: "{0}<b>このチャットはフォーラムではありません！</b>"
+give_seconds: "{0}<b>秒数を入力してください！</b>"
+on_off: "{0}<b>'on'または'off'を入力してください！</b>"
+give_prompt: "{0}<b>プロンプトテキストを入力してください！</b>"
+error_status: "{0}<b>エラーステータス: {1}</b>"
+ai_ask_with: "**<u>{0}</u>**\n<b>質問:</b>\n<blockquote>{1}</blockquote>\n\n**会話を終了するには「stopped ask」と入力してください。**"
+ai_ask_with_2: "<b><u>{0}</u></b>\n<b>質問:\n<blockquote>{1}</blockquote>\n\n回答:\n</b>{2}\n\n**会話を終了するには「stopped ask」と入力してください。**"
+conversation_ended: "**会話が終了しました。**"
+conversation_timeout: "**セッションタイムアウト！**\n会話は5分の制限時間に達したため終了しました。\n\n再度コマンドを使用して新しい会話を開始してください。"
+running_tasks: "{0}<i>タスク {1} 実行中 #<code>{2}</code>\n<code>{3}cancel {2}</code>を入力してタスクをキャンセル！</i>"
+proses_msg: "{0}<b>リクエストを処理中です。しばらくお待ちください...</b>"
+cbproses_msg: "{0}リクエストを処理中です。しばらくお待ちください..."
+provide_cancel_tasks: "{0}**キャンセルするタスクIDを入力してください。\nタスク一覧を表示するには`{1}tasks`と入力。**"
+no_active_tasks: "{0}<b>ID {1}でアクティブなタスクが見つかりません！</b>"
+ended_task: "{0}<b>タスク終了: #`{1}`</b>"
+chat_must_integer: "{0}<b>チャットIDは整数でなければなりません！</b>"
+max_characters: "{0}<b>最大文字数は4096文字です。それ以上は無理です！</b>"
+unsupported_type: "{0}<b>サポートされていないファイルタイプです！</b>"
+tasks_timeout: "{0}<b>タスクID {1}はタイムアウトしました！</b>"
+profile_updated: "{0}<b>プロフィールが正常に更新されました！</b>"
+sukses_join_group: "{0}<b>プライベートグループへの参加に成功しました</b>"
+sukses_join_group_batch: "{0}<b>参加プロセス完了<b>\n\n参加成功: {1}\n\n既に参加: {2}\n\n失敗: {3}"
+no_link_found: "{0}**リンクが見つかりません！**"
+join_progres: "{0}<b>グループ {1}/{2}に参加を試みています...\nリンク: `{3}`</b>"
+sending_media: "{0}<b>{1}を送信中...</b>"
+media_to_text: "{0}<b>メディア:</b> <a href='{1}'>ここをクリック</a>\n<b>結果:</b> `{2}`"
+sticker_webp_only: "{0}<b>アニメーションでない・ビデオでないステッカーにリプライしてください。</b>"
+valid_mmf: "{0}<b>コマンドの使い方: `{1} text top;text bottom`</b>"
+result_text: "{0}<b>結果:</b>\n\n<code>{1}</code>"
+quotly_color: "{0}<b>Quotly用の色リスト:</b>"
+max_quotly_msg: "{0}<b>最大10メッセージまで</b>"
+empty_text: "{0}<b>テキストは空にできません</b>"
+give_lang: "{0}<b>言語コードを入力してください。例: `{1} ja`</b>"
+langs_setto: "{0}<b>翻訳言語が正常に変更されました: {1}-{2}</b>"
+limit_audio: "{0}<b>音声ファイルが大きすぎます！最大サイズは{1}です。</b>"
+limit_video: "{0}<b>動画ファイルが大きすぎます！最大サイズは{1}です。</b>"
+limit_duration_audio: "{0}<b>音声の長さが長すぎます！最大3時間までです。</b>"
+file: "ファイル"
+give_url: "{0}<b>有効なURLを入力してください。</b>"
+give_url_telegram: "{0}<b>有効なTelegramリンクを入力してください</b>"
+error_tgs: "{0}<b>エラーです。別のステッカーをお試しください。</b>"
+download_msg: "{0}<b>{1}をダウンロード中です。しばらくお待ちください...</b>"
+no_task_running: "{0}**実行中のタスクはありません！**"
+list_task_header: "<b>タスク一覧:\n\n</b>"
+task_item: "<b>{0}. <code>{1}</code></b>\n"
+give_number: "{0}<b>整数を入力してください。文字列は不可</b>"
+group_call_dead: "{0}**このグループでアクティブなボイス/ビデオチャットはありません。ボイスチャットが開始されていることを確認してください。**"
+preparing: "準備中..."
+file_not_found: "{0}<b>ファイルが見つからなかったため処理に失敗しました。</b>"
+download_file_info: |
+  **💡 {0}の情報**
+
+  **🏷 名前: **{1}
+  **🧭 長さ: **{2}
+  **⚡ ダウンロード元: **{3}
+dont_click_not_member: "@{0}に行って購入してください！！"
+cbtasks_not_found: "このタスクは完了またはキャンセルされています。"
+cbdata_not_found: "データが見つかりません。古くなっている可能性があります。リクエストを繰り返してください！！"
+
+# buttons
+btn_link_msg: "メッセージリンク"
+btn_order_bot: "ここで購入"
+cb_order_bot: "申し訳ありません！購入していないとこの機能は使えません\n購入したい場合は下のボタンをクリックしてください。"
+cb_only_member: "残念、この機能はユーザーボットメンバー専用です"
+iq_google_search: "🔍 Google検索 - 入力: google [クエリ]"
+iq_lk21_search: "🔍 LK21検索 - 入力: lk21 [クエリ]"
+iq_otaku_search: "🔍 オタク検索 - 入力: otaku [クエリ]"
+iq_yt_search: "🔍 YouTube検索 - 入力: youtube [クエリ]"
+iq_tt_search: "🔍 TikTok検索 - 入力: tiktok [クエリ]"
+iq_spot_search: "🔍 Spotify検索 - 入力: spot [クエリ]"
+iq_pin_search: "🔍 Pinterest検索 - 入力: pint [クエリ]"
+my_owner: "👤 マイオーナー"
+btn_cancel_tasks: "🚫 タスクをキャンセル {0}"
+btn_close: "🗑 閉じる"
+btn_user_link: "👤 ユーザーリンク"
+btn_user_bio: "🖇 ユーザーの自己紹介"
+btn_chat_link: "💬 チャットリンク"
+btn_chat_bio: "🖇 チャットの自己紹介"
+btn_chatgpt_text: "ChatGPT テキストモード"
+btn_chatgpt_audio: "ChatGPT 音声モード"
+btn_next: "➡️ 次へ"
+btn_link_web: "📮 リンク"
+btn_back: "🔙 戻る"
+btn_bckcat: "🔙 戻るカテゴリー"
+btn_refresh: "🔄 更新"
+btn_addplaylist: "✚ プレイリスト"
+btn_delplaylist: "🗑 プレイリスト"
+btn_ctrl_stream: "⚙️ コントロール"
+btn_search_inline: "🔍 再検索"
+btn_preview_aud: "🎧 プレビュー"
+btn_play_audio: "🎧 音声を再生"
+btn_play_video: "📹 動画を再生"
+btn_play_next: "❯"
+btn_play_prev: "❮"
+plan_lite: "⚡ ライトプラン"
+plan_basic: "🧩 ベーシックプラン"
+plan_pro: "💎 プロプラン"
+buat_userbot: "✨ ユーザーボットを作成開始"
+buat_ulang_userbot: "✨ ユーザーボットを再作成"
+lanjut_buat_userbot: "✅ ユーザーボットの作成を続行"
+call_admins: "💬 管理者に連絡"
+btn_token: "🔑 保証トークンを請求"
+btn_trial: "🕰 トライアル ユーザーボット"
+btn_reset_emoji: "🔄 絵文字をリセット"
+btn_reset_prefix: "🔄 プレフィックスをリセット"
+btn_restart_ubot: "🔄 ユーザーボットを再起動"
+btn_reset_text: "🔄 テキストをリセット"
+btn_bahasa: "⚙️ 言語設定"
+btn_bulan: "{0} ヶ月"
+btn_confirm_pay: "💰 確認して支払う"
+btn_aggre: "📃 読んで同意しました"
+btn_my_phone: "☎️ マイ連絡先"
+btn_openmic: "🎙 マイクを開く"
+btn_mutemic: "🔇 マイクをミュート"
+btn_lvc: "❌ VCから退出"
+btn_listos: "👥 リスナー"
+btn_vctitle: "✏️ タイトルを設定"
+cq_noacvc: "{0}にアクティブなVCはありません"
+cq_micopn: "{0} {1}でマイクが開きました"
+cq_micmute: "{0} {1}でマイクがミュートになりました"
+cq_lvc: "{0} {1}からVCを退出しました"
+btn_formatting: "書式設定"
+btn_fillings: "フィリング"
+btn_pause: "⏸️ 一時停止"
+btn_skip: "⏭️ スキップ"
+btn_stop: "⏹️ 停止"
+btn_resume: "▶️ 再開"
+btn_dln: "📥 私にPM"
+btn_use_token: "🔑 トークンを使用"
+btn_revoke_token: "🔄 トークンを取り消す"
+btn_yes: "✅ はい、保証トークンを請求します"
+btn_no: "❌ キャンセル"
+
+# inline
+inline_player:
+  msg_play: |
+    <blockquote>📌 **タイトル:** {0}
+    ⏱️ **長さ:** {1}
+    📚 **結果:** 1/{2}
+    </blockquote>
+  msg_playlist: |
+    <blockquote>📌 **タイトル:** {0}
+    ⏱️ **長さ:** {1}
+    📚 **プレイリスト合計:** 1/{2}
+    </blockquote>
+
+inline_spot_search:
+  msg_result2: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 アーティスト:</b> {1}
+    <b>⏱️ 長さ:</b> {2}
+    <b>📊 人気度:</b> {3}
+  msg_result: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 アーティスト:</b> {1}
+    <b>💿 アルバム:</b> {2}
+    <b>⏱️ 長さ:</b> {3}
+    <b>📅 リリース:</b> {4}
+  preview_avail: "<b>🎧 プレビュー:</b> 利用可能\n\n"
+  preview_notavail: "<b>🎧 プレビュー:</b> 利用不可\n\n"
+
+inline_pin_search:
+  btn_viewpin: "📌 ピンを見る"
+  btn_viewboard: "📁 ボードを見る"
+  btn_pinner: "👤 ピン留めした人" 
+  msg_result: |
+    <blockquote expandable>
+    <b>📌 {0}</b>
+
+    <b>👤 ピン留めした人:</b> {1} (@{2})
+    <b>📊 フォロワー:</b> {3}
+    <b>📁 ボード:</b> {4} ({5} ピン)
+    <b>❤️ リアクション:</b> {6}
+    <b>📅 作成日:</b> {7}
+    <b>🔗 タイプ:</b> {8}
+  desc: "<b>📝 説明:</b> {0}"
+
+inline_tiktok_search: 
+  btn_wm: "💧 ウォーターマーク付きダウンロード"
+  btn_no_wm: "🎬 ウォーターマークなしダウンロード"
+  msg_result: |
+    <blockquote expandable>
+    <b>📱 {0}</b>
+    <b>👤 作成者:</b> {1} (@{2})
+    <b>⏱️ 長さ:</b> {3}
+    <b>👁️ 再生回数:</b> {4}
+    <b>❤️ いいね:</b> {5}
+    <b>💬 コメント:</b> {6}
+    <b>🔄 シェア:</b> {7}
+    <b>🎵 音楽:</b> {7} - {8}
+
+    <i>Powered by @{9}</i></blockquote>
+
+inline_error_fallback:
+  title: "🚫 検索失敗 {0}"
+  msg: "⚠️ サーバーがダウンしている可能性があります。しばらくしてからもう一度お試しください。"
+
+inline_google_search:
+  msg: |
+    説明: {0}
+    
+    <blockquote><b>Google検索 - @{1}</blockquote></b>
+  btn_url: "🌐 ウェブサイトを開く"
+
+inline_lk21: 
+  tv_series: "テレビシリーズ"
+  movie: "映画"
+  msg_result: |
+    <blockquote>"
+    <b>🎬 {0}</b>
+    <b>➜ タイプ:</b> {1} {2}
+    <b>➜ 年:</b> {3}
+    <b>➜ 品質:</b> {4}
+    <b>➜ ページ:</b> <a href='{5}'>LK21</a>
+    <b>➜ ダウンロード:</b> <a href='{6}'>ここをクリック</a>
+
+    <i>Powered by @{7}</i>
+    </blockquote>
+  btn_view: "🎬 詳細を見る"
+  btn_dl: "📥 ダウンロード"
+
+inline_yt_search:
+  btn_watch: "🎥 YouTubeで見る"
+  btn_dl_vid: "🎬 ダウンロード"
+  btn_dl_aud: "🎵 ダウンロード"
+
+  add_result: |
+    <blockquote>🎬 **{0}**
+
+    📺 **チャンネル:** `{1}`
+    ⏱️ **長さ:** `{2}`
+    👁️ **再生回数:** `{3}`
+
+    🔗 **<a href="{4}">リンクはこちら</a>**
+
+    __🎯 YouTubeからの結果 {5}__</blockquote>
+
+inline_streaming: 
+  msg_stream: |
+    <blockquote expandable>
+    <b>{0} 現在再生中 {1}</b>
+
+    <b>タイトル: {2}</b>
+    <b>アップローダー: {3}</b>
+    <b>長さ: <code>{4}</code></b>
+    <b>リクエスト元: {5}</b>
+    </blockquote>
+inline_bmkg: |
+    <blockquote expandable>
+    <b>🔔 #最新の自動地震情報</b>
+
+    📅 <b>日付:</b> <code>{0}</code>
+    🕒 <b>時刻:</b> <code>{1}</code>
+    📍 <b>場所:</b> <code>{2}</code>
+    📌 <b>座標:</b> <code>{3}</code>
+    💥 <b>マグニチュード:</b> <code>{4}</code>
+    📏 <b>深さ:</b> <code>{5}</code>
+    🌊 <b>津波の可能性:</b> <code>{6}</code>
+    😵 <b>知覚:</b> <code>{7}</code>
+    </blockquote>
+inline_chord: 
+    header: "<blockquote expandable><b>🎸 コード検索結果</b>\n\n"
+    msg: |
+      <b>{0}. {1}</b>
+      🎤 {2}
+      🔗 <a href=\"{3}\">コードを開く</a>
+
+inline_font: "<b>フォントを選択してください:</b>"
+inline_bola: "<b>サッカーの試合を見る日付を選択してください:</b>"
+cb_bola_match: "{0}のサッカー試合\n\n"
+inline_apk_moddy: |
+    **タイトル:** {0}
+    **評価:** {1} | {2}%
+    **ジャンル:** {3}
+inline_apkan1: |
+    **タイトル:** {0}
+    **開発者:** {1}
+    **評価:** {2} | {3}%
+    **タイプ:** {4}
+inline_news: |
+    <blockquote expandable>
+    **タイトル:** {0}
+    **アップロード日:** {1}
+    **内容:** {2}
+    </blockquote>
+inline_comic: |
+    **タイトル:** {0}
+    **章数:** {1}
+    **リンク:** {2}
+    **アップロード日:** {3}
+inline_donghua: |
+    **タイトル:** {0}
+    **エピソード:** {1}
+    **リンク:** {2}
+inline_anime: |
+    **タイトル:** {0}
+    **エピソード:** {1}
+    **リリース:** {2}
+    **リンク:** <a href='{3}'>こちら</a>
+inline_help_func:
+    title: "インラインコマンド"
+    desc: "インライン使用に関するヘルプ"
+    input_msg: "開始するにはボタンをクリックしてください。"
+    source_code: "ソースコード"
+    buy_source_code: "購入したい場合はマイオーナーにPM"
+    here_my_owner: "こちらがマイオーナーです。下のボタンをクリックして連絡できます。"
+
+inline_running_tasks: "<b>タスク実行中 #<code>{0}</code>。キャンセルするにはボタンをクリック！</b>"
+inline_set_topic:
+    inline_title: "メッセージスレッドのトピックを選択"
+    topic_list: "<blockquote expandable><b>トピックリスト {0}\n整理するトピックを選択:\n</b>"
+    total_topic: "\n\n<b>トピック合計: {0}</b></blockquote>"
+inline_info: 
+    info_msg_user: |
+      <blockquote expandable><b>ユーザー情報:</b>
+        <b>名前:</b> <b><a href='tg://user?id={0}'>{1} {2}</a></b>
+            <b>id:</b> <code>{3}</code>
+            <b>dc_id:</b> {4}
+            <b>作成日:</b> {5}
+            <b>botか:</b> {6}
+            <b>グローバルBANか:</b> {7}
+            <b>プレミアムか:</b> {8}
+    info_msg_chat: |
+      <blockquote expandable><b>チャット情報:</b>
+        <b>名前:</b> <b><a href='https://t.me/c/{0}'>{1}</a></b>
+            <b>dc_id:</b> {2}
+            <b>id:</b> <code>{3}</code>
+    info_same_group: "      <b>same_group:</b> {0}\n"
+    info_join_date: "      <b>参加日:</b> {0}\n"
+    info_chat_react: "      <b>リアクション:</b> {0}\n"
+    info_chat_online: "      <b>オンライン数:</b> {0}\n"
+    info_chat_pinned: "      <b>ピン留め:</b> <b><a href='{0}'>ピン留めメッセージ</a></b>\n"
+    info_chat_linked: "      <b>リンクチャット:</b> <b><a href='https://t.me/c/{0}/1'>リンクチャット</a></b>\n"
+inline_chatgpt: "**AI用のモデルを選択してください:**"
+inline_alive: 
+    status_admin: "[管理者]"
+    status_seller: "[販売者]"
+    status_member: "[メンバー]"
+    inline_msg: |
+      <blockquote><b>{0}</b>
+          <b>ステータス:</b> {1} 
+          <b>dc_id:</b> <code>{2}</code>
+          <b>plan_ubot:</b> **{3}**
+          <b>ping_dc:</b> <code>{4} ms</code>
+          <b>anti_pm:</b> <code>{5}</code>
+          <b>peer_users:</b> <code>{6} ユーザー</code>
+          <b>peer_group:</b> <code>{7} グループ</code>
+          <b>peer_ubot:</b> <code>{8} ubot</code>
+          <b>uptime:</b> <code>{9}</code>
+          <b>有効期限:</b> <code>{10}</code>
+      </blockquote>
+
+
+# bot
+setplan_valid: "{0}<b>フォーマット: `{1} user_id/username plan` を使用してください</b>\n<b>例:</b> `{1} @username is_pro`"
+setplan_validplan: "{0}<b>プラン `lite`、`basic`、または `is_pro` を指定してください。</b>"
+setplan_sukses: "{0}<b>ユーザー {1} のプランが `{2}` から `{3}` に設定されました。</b>"
+give_akses_valid: "{0}<b>フォーマット: `{1} [user_id/username - 月数]` を使用してください</b>"
+akses_already_have: "{0}<b>ID: {1} のユーザーは既にアクセス権を持っています！</b>"
+akses_sukses: "{0}<b>{2} に{1}アクセス権が付与されました！ @{3} に行ってください</b>"
+akses_none: "{0}<b>データが見つかりません。</b>"
+unprem_sukses: "{0} <b>{1} が正常に削除されました</b>"
+restart: "<b>✅ ボットが正常に停止しました。ユーザーボットを再起動中です！！</b>"
+update_restart: "<blockquote expandable>{0}</blockquote>\n\n♻️ <i>変更を読み込むために再起動中...</i>"
+eval_sukses: "{0}{1}<b>入力:</b>\n<pre language='python'>{2}</pre>\n<b>出力:</b>\n<pre language='python'>{3}</pre>\n実行時間: {4}"
+eval_execute: "{0}<i>Pyrogram evalを処理中..</i>"
+execute_timeout: "<b>タイムアウトしました！！</b>"
+execute_sukses: "\n{0}<b>コマンドが`{1}`秒で完了しました。</b>"
+shell_execute: "{0}__シェル {1}を実行中...__"
+restore_sukses: "<blockquote>{0}<b>データベースの復元に成功しました。ボットが再起動するまでしばらくお待ちください。</blockquote></b>"
+db_not_found: "{0}**ファイル内に.dbファイルがありません。**"
+contact_admins: "メッセージに#askを付けて管理者に伝えたいメッセージを書いてください。管理者の返答をお待ちください。"
+deleted_user: "<b> ✅ {0} がデータベースから削除されました</b>"
+status_text_expired: "期限切れ"
+remaining_text_expired: "**{0}日前に期限切れ**"
+status_text_day_0: "最終日"
+remaining_text_day_0: "**残り{0}時間**"
+status_text_day_3: "もうすぐ終了"
+status_text_aktif: "有効"
+remaining_text_aktif: "**残り{0}日**"
+start_msg: |
+  <b>✨ ようこそ、{0}さん！</b>
+
+  <b>🤖 私は<u>[{1}](https://t.me/{2})</u>、あなたがユーザーボットを簡単かつ迅速に作成するのを手助けするスマートアシスタントです。
+
+  🎯 <b>優れた機能:</b>
+
+  • 📱 <b>マルチクライアント</b> - 複数のユーザーボットを同時実行
+  • 🌐 <b>多言語</b> - 複数の言語に対応
+  • ⚡ <b>高パフォーマンス</b> - 高速で効率的
+  • 🛠️ <b>簡単セットアップ</b> - シンプルな設定
+  • 🔄 <b>自動更新</b> - 常に最新
+start_msg_member: |
+  <b>🎉 こんにちは、{0}さん！お帰りなさい！</b> 👋
+
+  <b>━━━━━━━━━━━━━━━━━━━━</b>
+
+  <b>📊 <u>アカウントステータス</u></b>
+
+  <b>🏷️ <u>パッケージ情報:</u></b>
+  ├ <b>プラン:</b> <code>{1}</code>
+  ╰ <b>プレフィックス:</b> <code>{2}</code>
+
+  <b>⏳ <u>有効期間:</u></b>
+  ├ <b>ステータス:</b> {3} <code>{4}</code>
+  ╰ <b>残り時間:</b> {5}
+
+  <b>🔐 <u>アカウントトークン:</u></b>
+  <code>{6}</code>
+
+category_text: |
+  <b>╭─   📁 カテゴリ: <u>{0}</u></b> 
+  <b>├ 👤 ユーザー: {1}</b> 
+  <b>├ {2}</b> 
+  <b>├ 🔰 プレフィックス:</b> <code>{3}</code>
+  <b>╰ 📦 モジュール:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>下からモジュールを選択</b>
+
+plan_help: |
+  <b>╭─   👤 ユーザー: {0}</b>
+  <b>├ {1}</b>
+  <b>├ 🔰 プレフィックス:</b> <code>{2}</code>
+  <b>├ 📦 プラグイン:</b> <code>{3}</code>
+  <b>╰ 🗂️ カテゴリ:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>カテゴリを選択:</b>
+see_markdown: "{0}**インラインヘルプで書式を確認してください**"
+help_media_set: "{0}<b>ヘルプメディアが{1}に設定されました"
+help_suggestion: "{0}<b><code>{1}</code>が見つかりません。もしかして<code>{2}</code>ですか？</b>"
+help_not_found: "{0}<b><code>{1}</code>が見つかりません</b>"
+find_category: "{0}<b>カテゴリ<code>{1}</code>にモジュールが見つかりません</b>"
+found_category: |
+  <b>カテゴリ {0}</b>
+
+  <b>利用可能なモジュール ({1}):</b>
+final_category: "\n**各モジュールの詳細ヘルプを見るには<code>{0}help &lt;モジュール名&gt;</code>を使用。**"
+alive_media_disable: "{0}**アライブメディアが無効化されました。**"
+reset_text_done: "{0}<b>カスタムテキストがリセットされました</b>"
+reset_emoji_done: "{0}<b>カスタム絵文字がリセットされました！！</b>"
+reset_prefix_done: "{0}<b>プレフィックスがリセットされました: `{1}` .</b>"
+restart_ubot_done: "{0}<b>ユーザーボットが再起動されました {1} {2} | {3}.</b>"
+request_bot: "希望する機能を詳しく説明したテキストメッセージまたはメディアをリプライして/requestコマンドを使用してください。管理者が分かりやすいように詳細に説明してください。"
+request_bot_sukses: "レポートが正常に送信されました。管理者からの返答をお待ちください。"
+lapor_bug: "/bugコマンドをエラーテキストメッセージまたはキャプション付きメディアメッセージにリプライしながら使用してください。"
+lapor_bug_sukses: "バグレポートが正常に送信されました。管理者からの返答をお待ちください。"
+download_pmbot: "📥 **ダウンロード中...**\n\n⏳ 数分かかる場合があります..."
+policy_message: |
+  <b>🤖 {0} -ポリシーと条件</b>
+
+  <b>💫 返金ポリシー</b>
+  • 購入から48時間以内であれば返金の権利があります
+  • サービスを使用していない場合にのみ返金が有効です
+  • いかなる機能を使用した場合も返金の権利は失われます
+
+  <b>🛟 カスタマーサポート</b>
+  • 完全なガイドはこのボットで利用可能です
+  • ユーザーボットのリスク情報: [こちらを読む](https://telegra.ph/RESIKO-USERBOT-08-09)
+  • 購入=すべてのリスクに同意したことになります
+
+  <b>✅ 次へ</b>
+    • 📃 <b>同意する</b>を押して購入を続行
+    • 🏠 <b>メインメニュー</b>を押して戻る
+
+payment_text: |
+  <blockquote><b>支払いを続行する前に、まず期間を選択してください。
+
+  月額料金: <code>{0}</code>
+
+  🎁 割引: <code>{1}</code>
+  🔖 合計金額: <code>{2}</code>
+  🗓️ 有効期間: <code>{3} ヶ月</code>
+  🛒 プラン: <code>{4}</code>
+
+  🎉 購入で割引が適用されます:
+    • 5ヶ月以上: IDR 25,000 (最大25%割引)
+    • 12ヶ月以上: IDR 80,000 (最大33%割引)
+
+  ✅ 下の確認ボタンをクリックして支払いを行います。</b></blockquote>
+chose_plan: |
+  **⚡ ライトプラン**
+        <blockquote expandable>
+        初心者に適した軽量な約20の基本機能へのアクセス。
+        機能の詳細は⚡ ライトプランのボタンで確認。
+        機能数は開発者の開発状況により変更される場合があります。
+        </blockquote>
+
+  **🧩 ベーシックプラン**
+        <blockquote expandable>
+        標準的なニーズを満たす約50の優れた機能へのアクセス。
+        🧩 ベーシックプランのボタンですべての機能を確認。
+        機能は開発者の開発状況により増減する場合があります。
+        </blockquote>
+
+  **💎 プロプラン**
+        <blockquote expandable>
+        約90の非常に完全なプレミアム機能を備えたすべての機能を利用可能に！
+        💎 プロプランのボタンで完全な機能リストを確認。
+        機能は継続的に開発され、開発者の判断により変更される場合があります。
+        </blockquote>
+
+  **支払いを行う前にプランを選択してください！**
+max_create_ubot: |
+  <b>❌ ユーザーボットを作成できません！</b>
+  <b>📚 設定された上限に達しました: {0}</b>
+  <b>👮‍♂ 管理者に連絡してください。 </b>
+cant_create_user_expired: "**アクティブ期間`{0}`が指定された時間制限を超えたため、ユーザーボットを再インストールすることはできません\n\nユーザーボットをインストールするには再度支払いを行ってください！！**"
+phone_ask: "<blockquote><b>Telegramの電話番号を送信するには<u>連絡先を送信</u>ボタンをクリックしてください。</b></blockquote>"
+sending_otp: "<b><blockquote>OTPコードを送信中...</blockquote></b>"
+check_otp: "<b><blockquote>公式の<a href=tg://openmessage?user_id=777000>Telegramアカウント</a>からOTPコードを確認してください。以下の形式を読んだ後、OTPコードをここに送信してください。</b>\n\nOTPコードが<code>12345</code>の場合、<b>[スペースを追加して]</b>このように送信してください <code>1 2 3 4 5</code>。</blockquote></b>"
+canceled_proses: "<blockquote><b>プロセスが中止されました。</b></blockquote>"
+wrong_otp: "<b>❌ OTPコードが正しくありません。もう一度お試しください。</b>"
+expired_otp: "<b>❌ OTPコードの有効期限が切れました。プロセスを繰り返してください。</b>"
+input_2step: "<b><blockquote>アカウントで2段階認証が有効になっています。パスワードを送信してください。</blockquote></b>"
+wrong_v2l: "<b>❌ 入力したV2Lが正しくありません！！正しく入力してください。</b>"
+using_yourself: "<blockquote><b>他人のアカウントではなく、自分のアカウントを使用してください！！</b></blockquote>"
+userbot_activate: |
+  <blockquote expandable><b>🔥 {0} が正常に有効化されました
+
+  ➡️ アカウント: <a href=tg://openmessage?user_id={1}>{2} {3}</a>
+  ➡️ ID: <code>{4}</code>
+  ➡️ プラン: <b>{5}</b>
+  ➡️ プレフィックス: {6}
+  ➡️ トークン: <code>{7}</code>
+  ➡️ アクティブ期間: {8}</b></blockquote>
+
+  <blockquote><b>トークンはUbot保証を請求するために使用されます。 
+  アカウントを切り替えたい場合、またはアカウントがTelegramにBANされた場合に備えてトークンを安全に保管してください。</b></blockquote>
+text_markdown: "**マークダウン形式を見るには下のボタンをクリックしてください。**"
+text_formatting: |
+    > **マークダウン書式設定**
+    > メッセージは**太字**、_イタリック_、--下線--、~~取り消し線~~などで書式設定できます。
+    >
+    > `<code>コードワード</code>`: 後向きの引用符は等幅フォントに使われます。表示: `コードワード`。
+    >
+    > `<i>イタリック</i>`: アンダーラインはイタリック用です。表示: __イタリック__。
+    >
+    > `<b>太字</b>`: アスタリスクは太字用です。表示: **太字**。
+    >
+    > `<u>下線</u>`: テキストを--下線--にします。
+    >
+    > `<strike>取り消し線</strike>`: チルダは取り消し線用です。表示: ~~取り消し線~~。
+    >
+    > `<spoiler>ネタバレ</spoiler>`: 縦線2つはネタバレ用です。表示: ||ネタバレ||。
+    >
+    > `[ハイパーリンク](example)`: ハイパーリンク用の書式です。
+    >
+    > `<blockquote>引用テキスト</blockquote>`: > 引用テキスト >用の書式です。
+    >
+    > `こんにちは [ボタン1|https://link.com]`: ボタン作成用の書式です。
+    > `こんにちは [ボタン1|t.me/kynansupport][ボタン2|t.me/kontenfilm|same]`: 横並びボタンを作成します。
+    >
+    > コールバックボタンは`cb_`で始まります
+    > テキストコピーは `こんにちは [クリックしてコピー|copy:1234]`
+    > コールバック例: `こんにちは [ボタン1|data][ボタン2|data|same]`
+    >
+    > アラート応答ボタンは`alert:`で始まります
+    > アラート例: `こんにちは [ボタン1|alert: 悪いクリック][ボタン2|alert: クリック禁止だけど嘘|same]`
+    >
+    > 折りたたみテキストも作成可能
+    > 例: `<blockquote expandable>私はNavyUbotです。@kenapananによって開発され、私はKN-Userbotの後継となる第3世代ユーザーボットです。</blockquote> [オーナー|https://t.me/kenapanan]``
+
+text_fillings: |
+  <blockquote expandable>
+  <b>フィリング</b>
+  
+  メッセージの内容を文脈データでカスタマイズできます。
+  <b>サポートされているフィリング:</b>
+  
+  <code>{first}</code>: ユーザーの名。
+  <code>{last}</code>: ユーザーの姓。
+  <code>{fullname}</code>: ユーザーのフルネーム。
+  <code>{username}</code>: ユーザーネーム。ない場合は言及します。
+  <code>{mention}</code>: ユーザーの名で言及。
+  <code>{id}</code>: ユーザーID。
+  <code>{date}</code>: 日付
+  <code>{day}</code>: 曜日
+  <code>{month}</code>: 月
+  <code>{year}</code>: 年
+  <code>{hour}</code>: 時
+  <code>{minute}</code>: 分。</blockquote>
+new_titlevc_ask: "**{0}のVCの新しいタイトルを送信してください**\n\n__2分以内にタイトルを送信してください。2分経過するとこのリクエストはキャンセルされます。__"
+cq_canged_vctitle: "{1}から{0}へのVCタイトルが変更されました"
+
+
+# errors
+chat_restricted: "{0}<b>チャットが制限されています {1}！</b>\n"
+chat_slowmode: "{0}<b>チャットがスローモード {1}秒、{2}！</b>\n"
+chat_forbidden: "{0}<b>チャットが禁止されています {1}！</b>\n"
+chat_send_plain: "{0}<b>チャット{1}にプレーンメッセージを送信できません！</b>\n"
+user_banned_channel: "{0}<b>ユーザーはチャンネル{1}でBANされています！</b>\n"
+chat_acceptable: "{0}<b>チャットが受け入れ不可です {1}！</b>\n"
+chat_inline_disabled: "{0}<b>チャットでインラインが無効です {1}！</b>\n"
+
+# admins command
+kick: "{0}<b>ユーザー{1}をキックしました</b>"
+unban: "{0}<b>{1}のBANを解除しました！</b>"
+ban: "{0}<b>ユーザー{1}をBANしました</b>"
+unpin: "{0}<b>[この]({1})メッセージのピン留めを外しました！</b>"
+pin: "{0}<b>[この]({1})メッセージをピン留めしました！</b>"
+mute: "{0}<b>ユーザー{1}をミュートしました！</b>"
+unmute: "{0}<b>ユーザー{1}のミュートを解除しました！</b>"
+promote: "{0}<b>ユーザー{1}を昇格させました！</b>"
+demote: "{0}<b>ユーザー{1}を降格させました！</b>"
+ban_ghosts: "{0}<b>削除されたアカウントのBANに成功: `{1}`、失敗: `{2}`！</b>"
+no_ghosts: "{0}<b>削除されたアカウントはありません！</b>"
+reported: "{0}<b>管理者に報告しました、ユーザー: {1}！</b>"
+group_desc: "{0}<b>コマンド仕様を入力してください！ `{1}group [desc, title, media]` [ここにテキストまたはテキストにリプライ]！</b>\n\n例: `{1}group desc ようこそ！`"
+title_changed: "{0}<b>グループタイトルが変更されました:</b> {1}"
+desc_changed: "{0}<b>グループ説明が変更されました:</b>\n{1}"
+media_changed: "{0}<b>グループ写真が変更されました！</b>"
+need_user_title: "{0}<b>ユーザーとタイトルを入力してください！ 例: `{1}title [ユーザー名またはリプライ] [新しいタイトル]`</b>"
+user_title_set: "{0}<b>ユーザー: {1} `{2}`のタイトルを`{3}`に設定しました</b>"
+
+
+# autobroadcast
+autobc_need_text: "{0}<b>ブロードキャストテキストを入力するか、メッセージにリプライしてください！</b>"
+autobc_turned: "{0}<b>自動ブロードキャストが{1}になりました！</b>"
+autobc_saved: "{0}<b>自動ブロードキャストメッセージが保存されました！</b>"
+autobc_delay: "{0}<b>自動ブロードキャスト遅延が`{1}`秒に設定されました！</b>"
+autobc_del_need_value: "{0}<b>数字または'all'を入力してすべて削除！</b>"
+autobc_deleted_all: "{0}<b>すべての自動ブロードキャストメッセージを削除しました！</b>"
+autobc_deleted: "{0}<b>インデックス`{1}`の自動ブロードキャストメッセージを削除しました！</b>"
+autobc_empty: "{0}<b>自動ブロードキャストメッセージが見つかりません！</b>"
+autobc_list: "{0}<b>自動ブロードキャストメッセージ:</b>\n\n"
+autobc_not_running: "まだブロードキャストしていません！"
+autobc_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> 自動ブロードキャストステータス:\n\n<emoji id=5316727448644103237>👤</emoji> ステータス: {0}\n<emoji id=5260535596941582167>🗓️</emoji> グループ: {1}\n<emoji id=5258419835922030550>⌛</emoji> 遅延: {2}秒\n<emoji id=5296385246579670377>📑</emoji> 保存メッセージ: {3}件\n<emoji id=5260687119092817530>🔃</emoji> ラウンド: {4}回\n<emoji id=5199457120428249992>⏰</emoji> 最終ブロードキャスト: {5}__</b></blockquote>"
+autobc_limit: "{0}<b>自動制限が{1}になりました。</b>"
+autobc_topic_need_value: "{0}<b>チャットIDまたは招待リンクを入力し、チャットに参加済みである必要があります。\n例: `{1} topic -10032472835` または `{1} topic https://t.me/+C1v5xvq318dlNDMx`。</b>"
+
+# autoforward
+autofw_need_link: "{0}**オンにする前にリンクを追加してください！**\n**例:** `{1} add https://t.me/kynansupport/1884`"
+autofw_turned: "{0}<b>自動転送が{1}になりました！</b>"
+autofw_saved: "{0}<b>自動転送が保存されました！</b>"
+autofw_delay: "{0}<b>自動転送遅延が`{1}`秒に設定されました！</b>"
+autofw_deleted: "{0}<b>自動転送メッセージを削除しました！</b>"
+autofw_empty: "{0}<b>自動転送メッセージが見つかりません！</b>"
+autofw_found: "{0}<b>これが自動転送リンクです: {1}</b>"
+autofw_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> 自動転送ステータス:\n\n<emoji id=5316727448644103237>👤</emoji> ステータス: {0}\n<emoji id=5260535596941582167>🗓️</emoji> グループ: {1}\n<emoji id=5258419835922030550>⌛</emoji> 遅延: {2}秒\n<emoji id=5296385246579670377>📑</emoji> 保存メッセージ: {3}\n<emoji id=5260687119092817530>🔃</emoji> ラウンド: {4}回\n<emoji id=5199457120428249992>⏰</emoji> 最終転送: {5}__</b></blockquote>"
+
+# autoread
+autoread_time_set: "{0}<b>自動既読時間が`{1}`秒に設定されました！</b>"
+autoread_turned: "{0}<b>自動既読タイプ{1}が{2}になりました！</b>"
+autoread_time: "{0}<b>既読時間: `{1}`秒</b>"
+autoread_status: "{0}**自動既読ステータス**\n"
+
+# broadcast
+valid_bc_command: "{0}<code>{1}</code> <b>[group, private, all atau db, topic]</b>"
+error_bc: "{0}**エラー{1}:**\n"
+broadcast_sent_error: "<blockquote expandable><b>{0}ブロードキャスト成功</b>\n\n<b>{1}成功: {2}</b>\n<b>{3}失敗: {4}</b>\n<b>{5}タイプ: {6}</b>\n<b>{7}タスクID: `{8}`</b>\n<b>{9}{10}</b>\n\n<b><code>{11}bc-error</code>と入力してブロードキャストエラーを表示。</b></blockquote>"
+broadcast_sent: "<blockquote expandable><b>{0}ブロードキャスト成功</b>\n\n<b>{1}成功: {2}</b>\n<b>{3}失敗: {4}</b>\n<b>{5}タイプ: {6}</b>\n<b>{7}タスクID: `{8}`</b>\n<b>{9}{10}</b></blockquote>"
+no_errors_found: "{0}<b>ログファイルにエラーが見つかりません。</b>"
+broadcast_log: "{0}<b>ブロードキャストエラーログ:</b>\n\n<blockquote expandable>{1}</blockquote>"
+broadcast_no_db: "{0}<b>ブロードキャストDBがありません！！`{1}add-bcdb`をグループまたはユーザーで入力してください。</b>"
+addbl_success: "{0}<b>チャットをブラックリストに追加: {1}！</b>"
+is_addbl: "{0}<b>チャットはすでにブラックリストに追加されています: {1}！</b>"
+removebl_success: "{0}<b>チャットをブラックリストから削除: {1}！</b>"
+is_not_addbl: "{0}<b>チャットはブラックリストにありません: {1}！</b>"
+delbl_all: "{0}<b>すべてのチャットを{1}から削除しました！</b>"
+bl_empty: "{0}<b>ブラックリストにチャットがありません！</b>"
+bl_list: "{0}<b>ブラックリストチャット {1}:</b>\n\n"
+
+is_bcdb: "{0}<b>チャットはすでにブロードキャストDBに追加されています: {1}！</b>"
+not_bcdb: "{0}<b>チャットはブロードキャストDBにありません: {1}</b>"
+add_bcdb: "{0}<b>このチャットをブロードキャストDBに追加: {1}！</b>"
+remove_bcdb: "{0}<b>このチャットをブロードキャストDBから削除: {1}！</b>"
+bcdb_empty: "{0}<b>ブロードキャストDBが空です！</b>"
+bcdb_list: "{0}<b>ブロードキャストDBチャット {1}:</b>\n\n"
+
+# spam
+valid_spam_command: "{0}<b>使い方 `{1}{2}` [回数] {3}[テキスト/リプライテキスト]`</b>"
+
+# chatbot
+chatbot_turned: "{0}<b>チャットボットが{1}になりました！</b>"
+
+# locks
+lock_types: "**ロック可能なタイプ:**\n- `all` = すべて\n- `msg` = メッセージ\n- `media` = メディア（写真・動画など）\n- `polls` = 投票\n- `invite` = ユーザーの追加\n- `pin` = ピン留め\n- `info` = グループ情報の変更\n- `webprev` = ウェブページプレビュー\n- `inline` = インラインボット\n- `games` = ゲームボット\n- `stickers` = ステッカー\n- `topic` = トピック管理\n- `gifs` = GIF\n- `audio` = 音声\n- `document` = ドキュメント\n- `photo` = 写真\n- `plain` = プレーンテキスト\n- `video_note` = ビデオメモ\n- `video` = 動画\n- `voice` = ボイスメッセージ"
+lock_need_type: "{0}<b>{1}タイプを入力してください！</b>"
+lock_invalid_type: "{0}<b>無効な{1}タイプ: {2}！</b>\n<>使い方 <code>{3}locktypes</code> で{1}タイプを取得。"
+unlocked: "{0}ロック解除"
+locked: "{0}ロック"
+lock_msg_all: "{0} **このチャットからすべての権限をロック！**"
+lock_changed: "{0} <b>{1}</b> をこのチャットに設定。"
+lock_show_perm: "<b>{0}チャット権限:</b>\n\n<b>トピック管理:</b> {1}\n<b>ウェブページプレビュー:</b> {2}\n<b>情報変更:</b> {3}\n<b>ユーザー招待:</b> {4}</b>\n<b>ピン留め:</b> {5}\n<b>メッセージ送信:</b> {6}\n<b>メディア送信:</b> {7}\n<b>ステッカー送信:</b> {8}\n<b>投票送信:</b> {9}\n<b>GIF送信:</b> {10}\n<b>ゲーム送信:</b> {11}\n<b>インライン送信:</b> {12}\n<b>音声送信:</b> {13}\n<b>ドキュメント送信:</b> {14}\n<b>写真送信:</b> {15}\n<b>プラン送信:</b> {16}\n<b>ビデオメモ送信:</b> {17}\n<b>動画送信:</b> {18}\n<b>ボイス送信:</b> {19}"
+
+# chats
+getmute_empty: "{0}<b>制限が見つかりません！</b>"
+getmute_list: "{0}<b>制限中のチャット:</b>\n\n{1}"
+
+valid_leave_command: "{0}**コマンドを指定してください！**\n**例: `{1}` [group, channel, mute or global]。**"
+leave_mute_sukses: "{0}<b>ミュート中の{1}チャットから退出しました！</b>"
+leave_command_sukses: "{0}<b>{1}からの退出に成功、{2}チャットから退出、{3}失敗！</b>"
+
+isbl_leave: "{0}<b>チャットID {1}は退出ブラックリストに既に追加されています！</b>"
+notbl_leave: "{0}<b>チャットID {1}は退出ブラックリストにありません！</b>"
+bl_leave_added: "{0}<b>チャットID {1}を退出ブラックリストに追加しました！</b>"
+bl_leave_delete: "{0}<b>チャットID {1}を退出ブラックリストから削除しました！</b>"
+bl_leave_all: "{0}<b>退出ブラックリストからすべてのチャットを削除しました！</b>"
+bl_leave_empty: "{0}<b>退出ブラックリストは空です！</b>"
+bl_leave_list: "{0}<b>退出ブラックリストチャット:</b>\n\n"
+
+endchat_done: "{0}<b>チャット{1}を正常に終了しました！</b>"
+
+create_need_type: "{0}<b>使い方: `{1} gc`でグループ作成、`{1} ch`でチャンネル作成。</b>"
+create_success: "{0}<b>{1}の作成に成功: [{2}]({3})</b>"
+
+getlink_success: "{0}<b>招待リンクが作成されました！</b>\n\n<b>チャットID:</b> `{1}`\n<b>メンバー制限:</b> `{2}`\n<b>リンク:</b> {3}"
+
+chat_member_count: "{0}<b>グループ{1}の総メンバー数: `{2}`人</b>"
+chat_online_count: "{0}<b>現在、グループ{2}に`{1}`人がオンラインです。</b>"
+chat_msg_count: "{0}<b>{1}が{2}で送信したメッセージ総数: `{3}`件</b>"
+
+invite_added: "{0}<b>{1}を招待しました！</b>"
+invite_error: "{0}<b>招待できない理由:</b>\n\n"
+invite_not_mutual: "<b>{0}を招待できません、相互コンタクトではありません！</b>\n"
+invite_private: "<b>{0}を招待できません、ユーザーのプライバシー設定で招待を許可していません！</b>\n"
+invite_peerflood: "<b>{0}を招待できません、PeerFloodError: リクエストが多すぎます！</b>\n"
+invite_success: "{0}<b>ユーザー`{1}`の招待に成功、失敗: `{2}` / {3}</b>"
+
+valid_inviteall: "{0}<b>コマンド仕様を入力！ `{1} [chat_id]` または `https://t.me/xxxxxxxx`</b>"
+inviteall_invalid_source: "{0}<b>無効なソースチャット: {1}！\nソースチャットはグループ、スーパーグループ、またはチャンネルである必要があります。</b>"
+inviteall_proses: "{0}<b>{1}から{2}へのメンバー招待中、しばらくお待ち...</b>"
+inviteall_done: "{0}<b>{1}から{2}へのメンバー招待完了！\n総メンバー: `{3}`\n成功: `{4}`\nスキップ: `{5}`</b>"
+
+delmute_added: "{0}<b>ユーザー: {1}を削除ミュートに追加しました！</b>"
+delmute_deleted_all: "{0}<b>すべての削除ミュートユーザーを削除しました！</b>"
+delmute_deleted: "{0}<b>ユーザー番号: {1}を削除ミュートから削除しました！</b>"
+delmute_empty: "{0}<b>削除ミュートユーザーが見つかりません！</b>"
+delmute_list: "{0}<b>削除ミュートユーザー:</b>\n\n"
+
+invalid_tr_format: "{0}**無効な使い方！使い方:**\n• `{1} [target_lang]`（メッセージにリプライ）\n• `{1} [テキスト]`\n• `{1} [テキスト] [target_lang]`"
+vromver_result: "{0}<blockquote expandable>**エラーステータス:** {1}\n**ステータスメッセージ:** {2}\n**<a href='{3}'>メディア</a>のボーカル:** <a href='{4}'>こちら</a>\n**<a href='{5}'>メディア</a>のインストルメント:** <a href='{6}'>こちら</a></blockquote>"
+copy_sukses: "{0}<b>コピー完了。\n処理リンク総数: {1}\nコピー成功: {2}\nスキップメッセージ: {3}</b>"
+valid_location: "{0}<b>有効な場所を入力してください。例: `{1} バリ`</b>"
+cuaca_result: "🌤️ **現在の天気**\n\n📍 場所: `{0}`\n📍 座標: `{1}, {2}`\n🌡️ 気温: `{3}`\n💧 湿度: `{4}`\n☁️ 天気: `{5}` — `{6}`\n🌬️ 風: `{7}`\n📈 気圧: `{8}`"
+
+# emoji command
+
+message_id: "<b>メッセージID</b>: <code>{0}</code>\n"
+message_usrid: "<b>あなたのID</b>: <code>{0}</code>\n"
+message_chatid: "<b>チャットID</b>: <code>{0}</code>\n"
+
+reply_section_header: "\n<b>返信メッセージ情報:</b>\n"
+reply_message_id: "<b>├ メッセージID:</b> <code>{0}</code>\n"
+reply_user_id: "<b>├ ユーザーID:</b> <code>{0}</code>\n"
+
+emoji_id: "<b>╰ 絵文字ID:</b> <code>{0}</code>\n"
+photo_file_id: "<b>╰ 写真ファイルID:</b> <code>{0}</code>\n"
+video_file_id: "<b>╰ 動画ファイルID:</b> <code>{0}</code>\n"
+sticker_file_id: "<b>╰ ステッカーファイルID:</b> <code>{0}</code>\n"
+gif_file_id: "<b>╰ GIFファイルID:</b> <code>{0}</code>\n"
+document_file_id: "<b>╰ ドキュメントファイルID:</b> <code>{0}</code>\n"
+
+mentioned_group: "\n<b>言及グループID:</b> <code>{0}</code>\n"
+mentioned_channel: "\n<b>言及チャンネルID:</b> <code>{0}</code>\n"
+mentioned_user: "\n<b>言及ユーザーID:</b> <code>{0}</code>\n"
+mentioned_bot: "\n<b>言及ボットID:</b> <code>{0}</code>\n"
+
+current_emojis: |
+  <b>現在の絵文字:</b>
+  ├  ping: {ping}
+  ├ メッセージ: {msg}
+  ├ 成功: {sukses}
+  ├ 失敗: {gagal}
+  ├ 処理中: {proses}
+  ├ 警告: {warn}
+  ├ ブロック: {block}
+  ├ オーナー: {owner}
+  ├ 稼働時間: {uptime}
+  ├ ロボット: {robot}
+  ├ クリップ: {klip}
+  ├ ネット: {net}
+  ├ 上昇: {up}
+  ├ 下降: {down}
+  ├ 速度: {speed}
+  ╰ プロフィール: {profil}
+
+setemoji_format: "{0}<b>使い方: <code>{1} [クエリ] [値]</code></b>"
+provide_on_off: "{0}<b>onまたはoffを入力してください。</b>"
+invalid_on_off: "{0}<b>onまたはoffを入力してください。</b>"
+
+emoji_already_enabled: "{0}<b>絵文字は既に有効です。</b>"
+emoji_enabled: "{0}<b>絵文字が有効になりました。</b>"
+emoji_already_disabled: "{0}<b>絵文字は既に無効です。</b>"
+emoji_disabled: "{0}<b>絵文字が無効になりました。</b>"
+
+query_not_found: "{0}<b>クエリが見つかりません！</b>"
+
+emoji_set: "{0}<b>絵文字{1}が正常に設定されました:</b> {2}"
+emoji_set_with_id: "{0}<b>絵文字{1}が正常に設定されました:</b> <emoji id={2}>{3}</emoji>"
+
+premium_required: "{0}<b>先にTelegramプレミアムに登録してください。</b>"
+reply_premium_emoji: "{0}<b>プレミアム絵文字にリプライしてください。</b>"
+not_premium_user: "{0}<b>あなたはTelegramプレミアムユーザーではありません。</b>"
+status_emoji_set: "{0}<b>ステータス絵文字が正常に設定されました: <emoji id={1}>😭</emoji></b>"
+
+# fake command
+
+mail_no_query: "{0}**クエリを入力してください。例: `{1} gen`（メール生成）または `{1} otp`（OTP取得）**"
+mail_generated: "{0}**仮メールが作成されました**\n\n**メール**: {1}\n**ID**: `{2}`"
+mail_no_id: "{0}**仮メールのIDを入力してください！！**"
+mail_inbox: "{0}**メール**: {1}\n**ID**: `{2}`\n**受信トレイ**: {3}"
+mail_item: " - **メール {idx}**:\n**送信者**: {sender}\n**差出人**: {from_addr}\n**件名**: {subject}\n**メッセージ**: {message}\n**受信日時**: <t:{received}:F>\n"
+
+fake_action_usage: |
+  **使い方:** `{0} <アクション> [期間]`
+
+  **利用可能なアクション:**\n{1}
+
+  **例:**
+  `fake typing 60` - 60秒間入力中
+  `fake record_voice` - ボイス録音（デフォルト3600秒）
+  `fake upload_photo 120` - 2分間写真アップロード中
+
+action_not_supported: "{0}**サポートされていないアクション:** `{1}`\n\n{2}**利用可能なアクション:**\n{3}"
+invalid_duration_range: "{0}**期間は1〜86400秒の間でなければなりません！**"
+
+failed_start_task: "{0}**タスク開始失敗:** {1}"
+fake_action_started: |
+  {0}**フェイクアクション開始**
+
+  **アクション:** `{1}`
+  **期間:** `{2}`秒
+  **タスクID:** `{3}`
+
+  `{4}cancel {3}`と入力して停止！
+
+fake_tweet_format: |
+  **{0}**形式が正しくありません！**
+  例:
+  {1} （メッセージにリプライ）
+  {1}  @対象 （メッセージにリプライ）
+  {1}  @対象 テキスト
+
+fake_ig_format: |
+  **{0}**形式が正しくありません！**
+  例:
+  {1} （写真キャプションにリプライ）
+  {1}  @対象 （写真キャプションにリプライ）
+
+# global ban, mute, kick
+
+already_gbanned: "{0}<b>ユーザー: {1}は既に{2}です</b>"
+not_gbanned: "{0}<b>ユーザー: {1}は{2}されていません</b>"
+gbanned_result: |  
+  <blockquote expandable>
+  <b>{0}タイプ: {1}</b>
+
+  <b>{2}成功: {3}</b>
+  <b>{4}失敗: {5}</b>
+  <b>{6}タスクID: `{7}`</b>
+  <b>{8}ユーザー: {9}</b>
+  </blockquote>
+gbanlist_empty: "{0}**{1}は空です**"
+gbanlist: "{0}**{1}ユーザー:**\n\n"
+
+# gruplog
+logs_enable: "{0}**ログが正常に有効化されました！！{1}を確認してください**"
+logs_already_on: "{0}**ログは既に有効です。**"
+logs_already_off: "{0}**ログは既に無効です。**"
+logs_disable: "{0}**ログが無効化されました。**"
+notif_group: |
+  📨 <b><u>グループ通知</u></b>
+
+  • <b>グループ名: {0}</b>
+  • <b>グループID:</b> <code>{1}</code>
+  • <b>ユーザー: {2}</b>
+
+  • <b>ユーザーID: `{3}`</b>
+  • <b>メッセージ:</b> <blockquote>{4}</blockquote>
+  • <b>メッセージタイプ:</b> <u><b>{5}</b></u>
+
+  • <b>日付:</b> <b>{6}</b>
+notif_private: |
+  📨 <b><u>プライベート通知</u></b>
+
+  • <b>差出人: {0}</b>
+  • <b>ユーザーID: <code>{1}</code></b>
+
+  • <b>メッセージ:</b> <blockquote>{2}</blockquote>
+  • <b>メッセージタイプ:</b> <u><b>{3}</b></u>
+
+  • <b>日付:</b> <b>{4}</b>
+notif_edited: |
+  #<b><u>編集されたメッセージ</u></b>
+
+  • <b>差出人: {0}</b>
+  • <b>ユーザーID: `{1}`</b>
+
+  • <b>編集前:</b> <blockquote>{2}</blockquote>
+  • <b>編集後:</b> <blockquote>{3}</blockquote>
+
+  • <b>日付:</b> <b>{4}</b>
+notif_deleted: |  
+  #<b><u>削除されたメッセージ</u></b>
+
+  • <b>差出人: {0}</b>
+  • <b>ユーザーID: `{1}`</b>
+
+  • <b>メッセージ:</b> <blockquote>{2}</blockquote>
+
+  • <b>メッセージ日付:</b> <b>{3}</b>
+
+# media
+vidsplit_value: "{0}**使い方: `{1} 10`（動画にリプライ）**"
+vidsplit_sukses: "{0}**{1}メディアを正常に送信しました\n\n{2}"
+vidstick_format: "{0}<b>使い方:</b>\n<code>{1} （メッセージにリプライ）</code>"
+vid_addtext: "{0}<b>使い方:</b>\n<code>{1} 上テキスト;下テキスト</code>\n\n**例:**: `{1} 上;下`"
+vid_trim_format: "{0}<b>使い方:</b>\n<code>{1} （動画にリプライ） 開始時間;終了時間</code>\n\n**例:** <code>{1} 10;20</code>"
+vid_speed_format: "{0}<b>使い方:</b>\n<code>{1} （動画にリプライ） 速度</code>\n\n**例:** <code>{1} 5</code>"
+
+# metai
+metai_results: "{0}**{1}メディアを正常に送信**\n📸 写真: `{2}` | 🎥 動画: `{3}`\n{4}"
+ttdl_result: "{0}**{1}メディアを正常に送信\n📸 写真: `{2}` | 🎥 動画: `{3}` | 🎙 音声: `{4}`**\n{5}"
+
+#notes
+notes_need_name: "{0}**メッセージにリプライしてメモ名を付けてください**"
+note_name_exist: "{0}**メモ{1}は既に存在します！**"
+note_added: "{0}**{1}メモを保存しました！！**"
+note_notfound: "{0}**メモ{1}が見つかりません！**"
+note_give_name: "{0}**メモ名を入力してください！**"
+notes_empty: "{0}**メモがありません！**"
+notes_list: "{0}**メモ一覧:**\n\n"
+notes_name: "**• 名前: `{0}` | タイプ: `{1}`**\n"
+note_name_to_delete: "{0}**どのメモを削除しますか？**"
+note_deletedall_sukses: "{0}**すべてのメモを正常に削除しました！**"
+note_sukses_delete: "{0}**メモ`{1}`を正常に削除しました。**"
+note_gagal_delete: "{0}**メモ`{1}`が見つかりません！**"
+
+# pmpermit
+pmpermit_msg: "こんにちは {mention} 👋。 スパムするとブロックされます！！"
+pmpermit_button:
+  join_here: "🔗 ここに参加"
+  block_report: "🚫 ブロック＆通報"
+  warn: "⚠️ 警告 {0} / {1} ！！"
+  approve: "✅ 承認"
+  disapprove: "❌ 拒否"
+pmpermit_seto: "{0}**PMPermit {1}が{2}に設定されました**"
+pmpermit_already_on: "{0}**PMPermitは既に有効です。**"
+pmpermit_already_off: "{0}**PMPermitは既に無効です。**"
+pmpermit_dis_all: "{0}**承認データベースからすべてのユーザーを削除しました。**"
+pmpermit_disa: "{0}**承認データベースから{1}を削除しました。**"
+pmpermit_get: "{0}<b>PMPermit {1}:</b> {2}"
+pmpermit_approve_empty: "{0}<b>PMPermit承認リストは空です。</b>"
+pmpermit_fsub_query: |
+  {0}**`usernameまたはchat_id`を入力してfsubを有効に、または`off`で無効にします。**
+  **例:**
+  `{1} fsub @kynansupport` （pmpermit fsubを@kynansupportに設定）
+  `{1} fsub off` （pmpermit fsubを無効化）
+pmpermit_already_approve: "{0}**ユーザーは既に承認されています。**"
+pmpermit_already_disa: "{0}**ユーザーは既にメッセージ送信が拒否されています**"
+pmpermit_approve: "{0}**ユーザーのメッセージ送信が承認されました。**" 
+pmpermit_disapprove: "{0}**ユーザーのメッセージ送信が拒否されました**"
+pmpermit_blocked: "{0}**スパムが検出され、{1}が自動的にブロックされました！**"
+cq_pmpermit_warn: "⚠️ チャンスは {0}/{1} です ❗\n\nメッセージを連続して送信すると ⛔ 自動的にブロックされ、📢 スパムとして通報されます"
+
+# recording
+recording_is_aktif: "{0}**このグループですでに録音がアクティブです。**"
+recording_joined: "{0}**ボイスグループチャットに参加し、録音を開始...**"
+recording_started: |
+  <emoji id=4926956800005112527>🔴</emoji> **録音開始**!
+
+  <emoji id=5452165780579843515>📁</emoji> **ファイル:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **開始者: {2}**
+  <emoji id=5258258882022612173>⏱️</emoji> **開始: {3}**
+
+  **停止するには `{4}record stop` を使用。**
+recording_stopped: "{0}**録音停止中...**"
+recording_file_empty: "{0}**録音停止しましたが、ファイルが小さすぎるか空です: {1}**。"
+recording_complete: |
+  {0}**録音完了**!
+
+  <emoji id=5452165780579843515>📁</emoji> **ファイル:** `{1}_{2}.mp3`
+  <emoji id=5258258882022612173>⏱️</emoji> **長さ:** {3}
+  <emoji id=5257965810634202885>💾</emoji> **サイズ:** {4} MB
+  <emoji id=5258260149037965799>📁</emoji> **場所:** `{5}`
+
+recording_caption: "<emoji id=5260652149469094137>🎙</emoji> **録音 {0}**\n<emoji id=5258258882022612173>⏱️</emoji> **長さ:** {1}"
+recording_stopped_error: "{0}**録音停止しましたが、ファイルが見つかりません。ボイスチャットで音声がアクティブであることを確認してください。**"
+recording_no_files: "<emoji id=5452165780579843515>📁</emoji> **保存された録音ファイルはありません。**"
+recording_file_list: "<emoji id=5452165780579843515>📁</emoji> **録音ファイル一覧**:\n\n"
+recording_no_aktif: "{0}**このグループでアクティブな録音はありません。**"
+recording_status: |
+  <emoji id=4926956800005112527>🔴</emoji> **録音アクティブ**
+
+  <emoji id=5452165780579843515>📁</emoji> **ファイル:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **開始者: {2}**
+  <emoji id=5258258882022612173>⏱️</emoji> **長さ:** {3}
+  <emoji id=5258260149037965799>📁</emoji> **出力:** `{4}`"
+
+
+# saweria
+saweria_valid_cmd: |
+  {0}**有効なクエリを入力: `login`、`qris`**
+  **例:**
+  `{0} login`（メールとsaweriaユーザー名を含むメッセージにリプライ）
+  `{0} qris 5000 コーヒーを購入`
+saweria_login_format: "{0}**使い方: `{1} login （形式: email@.com ユーザー名）のメッセージにリプライ**"
+saweria_need_login: "{0}**先に`{1} login`コマンドでログインしてください。**"
+saweri_qris_valid: "{0}**使い方: `{1} qris 5000 コーヒーを購入`**"
+saweria_wait_pay: |
+  <b>📃「 支払い待機中 」</b>
+
+  <blockquote expandable><b><i>{0}アイテム: `{1}`
+  {2}価格: `{3}`
+  {4}支払い合計: `{5}`
+  {6}有効期限: `{7}`
+
+  上のQRISをスキャンして支払います。</i></b></blockquote>
+
+  <blockquote>© 自動支払い @{8}</blockquote>
+payment_timeout: "{0}<b><i>タイムアウトにより支払いがキャンセルされました。</i></b>"
+saweria_pay_receive: |
+  <blockquote><b><i>{0}支払い受領！
+
+  {1}アイテム: `{2}`
+  {3}価格: `{4}`
+  {5}支払い合計: `{6}`</i></b></blockquote>
+
+# search
+alkitab_word_notfound: "{0}**単語が見つかりません:** `{1}`"
+alkitab_word_found: "{0}<b>検索結果:</b>\n\n{1}"
+khodam_result: |
+  {0}<b>Khodam <code>{1}</code>の結果:
+  
+  <blockquote expandable><code>{2}</blockquote></code>
+  
+  {3} チェック者: {4}
+kbbi_result: "**KBBI結果:**\n\n"
+kbbi_desc: "**説明:**\n"
+kbbi_other_word: "**別の語:**\n"
+kbbi_base: "**語根:**\n"
+pastebin: "{0}<b>成功 <a href='{1}'>リンク</a></b>"
+artinama: |
+  <blockquote expandable>**🔍 名前の意味: {0}**
+
+  <b>📖 {1}</b>
+  </blockquote>"
+zodiak_need_query: "{0}**星座名を入力してください\n\n<code>{1}</code>**"
+zodiak_example: |
+  {0} <b>星座が見つかりません！</b>
+
+  <b>星座一覧:</b>
+  <code>{1}</code>
+zodiak_result: |
+  <blockquote expandable>
+
+  <b>♈ 星座:</b> {0}
+  <b>🔢 ラッキーナンバー:</b> {1}
+  <b>🌸 ラッキー香り:</b> {2}
+  <b>🪐 支配星:</b> {3}
+  <b>🌼 ラッキー花:</b> {4}
+  <b>🎨 ラッキーカラー:</b> {5}
+  <b>💎 ラッキーストーン:</b> {6}
+  <b>🌪️ 要素:</b> {7}
+  
+  <b>❤️ 星座と個人性格:<blockquote>{8}</blockquote>
+  </blockquote>"
+tafsir_mimpi_noresult: "<i>（この夢に対する直接的な解釈はありません。）</i>"
+tafsir_mimpi_result: |
+  <b>🌙 夢占い</b>
+
+  <b>🔑 キーワード:</b> {0}
+  <b>📊 見つかった総数:</b> {1}
+
+  <b>📖 占い結果:</b>
+  {2}
+
+  <b>💡 解決策:</b>
+  <blockquote expandable>{3}</blockquote>
+
+# sosmed
+sosmedl: |
+  {0}<b>リンクを入力してください！</b>
+  **例:** 
+
+  `{1} https://open.spotify.com/track/0pmyq5KBXP3agRdxl1SZXx?si=3k3nnok6QtCkMF-XRzBo5w`
+  `{1} https://x.com/eskacangkhu/status/1921732123213398212?t=72ASOxnYYvYCltwOHzuXrw&s=19`
+  `{1} https://youtube.com/`
+
+# vctools
+vctools_result: |
+  <b>ボイスチャットツール
+  チャット: <code>{0}</code>
+  ID: <code>{1}</code></b>
+vctools_participant_mute: "🔇 ミュート中" 
+vctools_participant_speak: "🔊 発言中"
+vctools_no_participant: "{0}に参加者はいません"
+cbvctools_listeners: |
+  <b>ボイスチャットリスナー:
+
+  チャット: <code>{0}</code>.
+  合計: <code>{1}</code>人.
+  タイトル: <code>{2}</code>
+
+  参加者:
+  {3}</b>
+
+# callback
+cq_anime_rest: |
+  **タイトル:** `{0}`
+  **エピソード:** {1}
+  **リリース:** {2}
+  **リンク:** <a href='{3}'>こちら</a>
+  
+cq_donghua_rest: |
+  **タイトル:** {0}
+  **エピソード:** {1}
+  **リンク:** {2}
+
+cq_komik_rest: |
+  **タイトル:** {0}
+  **章数:** {1}
+  **リンク:** {2}
+  **アップロード日:** {3}
+
+cq_news_rest: |
+  <blockquote expandable>
+  **タイトル:** {0}
+  **アップロード日:** {1}
+  **内容:** {2}
+  </blockquote>
+cq_chatgpt_audio: "<b>最初にボイスモデルを選択してください。</b>"
+cq_page_mentok: "次のページはありません。"
+cq_chord: |
+  <blockquote expandable>
+  <b>🎵 {0}</b>
+  🎤 {1}
+  🔗 <a href=\"{2}\">コードを開く</a>
+
+  <code>{3}</code>
+  </blockquote>
+cq_an1: |
+  **タイトル:** {0}
+  **開発者:** {1}
+  **評価:** {2} | {3}%
+  **タイプ:** {4}
+cq_moddy: |
+  **タイトル:** {0}
+  **評価:** {1} | {2}%
+  **ジャンル:** {3}
+cq_gempa: "📊 {2}件の地震のうち、{0} {1}を表示中。"
+cq_gempa_2: |
+  <blockquote expandable>
+  <b>📍 場所:</b> {0}
+  📅 <b>日付:</b>{1}
+  🕒 <b>時刻:</b> {2}
+  💥 <b>マグニチュード:</b> {3}
+  📏 <b>深さ:</b> {4}
+  📌 <b>座標:</b> {5}
+  🌊 <b>津波可能性:</b> {6}
+  😵 <b>知覚:</b> {7}
+
+  <i>出典: BMKG</i>
+cq_set_topic: |
+  ✅ **トピックが正常に設定されました！**
+  **チャット:** `{0}`
+  **トピック:** {1}
+  **トピックID:** `{2}`
+cq_topic_title: "トピック設定: {0}"
+
+# streaming
+cq_stream_pause: "ストリームが一時停止されました。"
+cq_stream_resume: "ストリームが再開されました。"
+cq_stream_stop: "ストリームが停止されました。"
+cq_stream_noqueue: "キューにストリームはありません。"
+cq_stream_is_addplst: "既にプレイリストに追加されています"
+cq_stream_addplst: "プレイリストに追加されました"
+cq_stream_noplst: "この曲はプレイリストにありません"
+cq_stream_delplst: "プレイリストから削除されました"
+cq_dlpm: "PMでダウンロードするには下のボタンをクリック:"
+cq_no_result: "結果はありません"
+cq_first_result: "これが最初の結果です"
+cq_msplayer: "<blockquote>📌 **タイトル:** {0}\n⏱️ **長さ:** {1}\n📚 **結果:** {2}/{3}</blockquote>" 
+cq_msplyer_play: |
+  <blockquote expandable>
+  <b>{0} 現在再生中 {1}</b>
+
+  <b>タイトル: {2}</b>
+  <b>長さ: <code>{3}</code></b>
+  <b>リクエスト元: {4}</b>
+  </blockquote>
+cq_add_queue: "<b>キューに追加 #{0}:</b> {1} | {2}"
+cq_add_len_queue: "{0}**`{1}`曲をキューに追加中**"
+group: "グループ"
+channel: "チャンネル"
+private_group: "プライベートグループ"
+sticker_rmv_fpack: "{0}**ステッカーがパックから削除されました。**"
+sticker_rmv_fail: "{0}**ステッカーの削除に失敗しました。**"
+no_ac_group_calls: "{0}<b>現在再生中のメディアはありません。</b>"
+no_track_calls: "{0}<b>次のトラックはありません。</b>"
+play_valid_prompt: "{0}<b>音楽、動画にリプライ、またはYouTubeのタイトル/リンクを入力してください</b>"
+cplay_need_chat: "{0}<b>{1}用にリンクされたチャンネルがありません。\n\nチャンネルをリンクするには以下を使用:\n<code>{2}channelplay linked</code></b>"
+audio_telegram: "Telegram音声"
+video_telegram: "Telegram動画"
+calls_resuming: |
+  <b>🎧 再生再開</b>
+  🎵 タイトル: <code>{0}</code>
+  🎤 歌手: <code>{1}</code>
+  ⏲️ 長さ: <code>{2}</code>
+calls_paused: |
+  <b>再生一時停止</b>
+  🎵 タイトル: <code>{0}</code>
+  🎤 歌手: <code>{1}</code>
+  ⏲️ 長さ: <code>{2}</code>
+calls_stoped: "{0}<b>メディアを正常に停止しました。</b>"
+calls_no_queue: "{0}<b>キューにメディアがありません。</b>"
+calls_playlist: |
+  <b>• 現在再生中</b>
+  タイトル: <code>{current_song_name}</code>
+  歌手: <code>{current_singer}</code>
+  長さ: <code>{duration}</code>
+
+calls_playlist_next: "\n\n<b>• プレイリスト</b>\n"
+calls_volume_number: "{0}<b>音量を1〜200の数値で入力してください。</b>"
+calls_volume_changed: "{0}<b>メディア音量が <code>{1}%</code> に設定されました。</b>"
+cplay_seto: "{0}<b>チャンネルプレイリンクが設定されました:</b> {1}"
+cplay_needadmin: "{0}<b>投票チャットを管理する権限で管理者にしてください。</b>"
+cplay_seto_valid: "{0}**コマンド `{1} linked @kynansupport` を使用してください**"
+cplay_none: "{0}<b>チャンネルプレイはリンクされていません。</b>"
+cplay_linked: "{0}<b>グループ{1}は以下に接続されています:</b> {2}"
+need_spotify_api: "{0}<b>Spotify APIが設定されていません</b>"
+play_addlen_queue: "{0}**`{1}`曲のプレイリストを処理中...**"
+user_playlist_none: "{0}**プレイリストがありません。\n一曲再生してからプレイリストに追加してください。**"
+play_playlist_cmd: "{0}**インラインモードの送信に失敗しました。\n\nコマンド: `{1} playlist audio` で音声、`{1} playlist video` で動画を再生。**"
+
+# sudo
+user_already_sudo: "{0}<b>[{1} {2}](tg://user?id={3})は既にsudoに追加されています。</b>"
+user_addto_sudo: "{0}<b>[{1} {2}](tg://user?id={3})をsudoユーザーに追加しました。</b>"
+user_deleted_allsudo: "{0}<b>すべてのsudoユーザーを削除しました。</b>"
+user_notin_sudo: "{0}<b>ユーザー{1}はsudoに追加されていません。</b>"
+user_delete_sudo: "{0}<b>ユーザー{1}をsudoから削除しました。</b>"
+sudolist_empty: "{0}<b>sudoユーザーがいません。</b>"
+user_sudolist: "<b>❒ Sudoユーザー一覧:</b>\n"
+user_sudolist_deleted: "{0}<b>sudoユーザーの取得エラーのため、すべてのユーザーが削除されました。</b>"
+
+# surah
+list_of_surah: "{0}<b>スーラ名、節数、スーラ降臨場所</b>:\n\n"
+surah_info: |
+  **スーラ番号**: `{0}`
+  **スーラ名**: `{1}`
+  **スーラ名（ラテン）**: `{2}`
+  **節数**: `{3}`
+  **降臨場所**: `{4}`
+  **意味**: `{5}`
+  **説明**: `{6}`
+surah_none: "{0}<b>スーラ: <i>{surah_name}</i>が見つかりません。</b>"
+
+# token
+token_information: |
+  <blockquote expandable><b>🔑 トークンシステム</b>
+
+  <b>トークンとは？</b>
+  トークンは以下の場合にUbot保証を請求するために使われます:
+  • Telegramアカウントを切り替えたい場合
+  • アカウントがTelegramにBANされた場合
+  • ユーザーボットを再インストールする必要がある場合
+
+  <b>注意:</b>
+  • 各トークンは最大3回まで使用可能
+  • トークンは所有者のみ使用可能
+  • トークンは安全に保管し、共有しないでください
+
+  <b>仕組み:</b>
+  トークンは、支払いなしで別アカウントへサービスを移行するためのアクセスキーとして機能します。
+
+  <b>重要:</b> トークンは安全に保管してください！</blockquote>
+token_ask: "<b>お持ちのトークンを送信して確認、または/cancelでキャンセル。</b>"
+token_input_invalid: "<b>送信されたトークンは無効で、使用できません！！</b>"
+token_data_info: |
+  <blockquote expandable><b>トークンデータ</b>
+
+  ➡️ <b>所有者: {0}</b>
+  ➡️ <b>トークン</b>: <code>{1}</code>
+  ➡️ プラン: <b>{2}</b>
+  ➡️ <b>使用回数</b>: <code>{3}</code>
+  ➡️ <b>最大使用回数</b>: <code>{4}</code>
+  ➡️ <b>残り使用回数</b>: <code>{5}</code>
+  ➡️ <b>使用履歴</b>:
+
+  {6}
+  ➡️ <b>作成日</b>: <code>{7}</code></blockquote>
+  
+  <b>トークンを使用して保証を請求、またはアカウントを切り替えますか？ 同意する場合は「はい」を、キャンセルする場合は「いいえ」をクリック。</b>
+token_send_oldowner: "<b>ユーザー{0}がトークンを使用しようとしました。本人でない場合はトークンを取り消してください。</b>"
+dont_have_token: "<b>申し訳ありませんが、あなたはこのユーザーボットのユーザーではなく、トークンを持っていません。</b>"
+
+# usermod
+blocked_users: "{0}**ブロックされたユーザー数は `{1}` 人です。**"
+unblock_all: "{0}**総計{2}人中、`{1}`人のユーザーのブロックを解除しました。**"
+set_text: "{0}**カスタムテキストが更新されました: <u>{1}</u>**"
+usage_setprefix: |
+  {0}<b>使用したいプレフィックス/ハンドラーを入力してください。</b>
+  例:
+  <code>{1}, . ? : ;</code>
+  または <code>none</code> でプレフィックスなしコマンドを使用。
+prefix_setto: "{0}<b>プレフィックスが正常に設定されました:</b> {1}"
+usage_setonline: "{0}<b>使い方: <code>{1} on または off</code>。</b>"
+online_setto: "{0}<b>オンラインステータスが <code>{1}</code> に変更されました。</b>"
+blocked_user: "{0}<b>{1}が{2}されました。</b>"
+setname_valid: "{0}<b>名前として設定するテキストを入力、またはメッセージにリプライ。</b>"
+setname_setto: "{0}<b>名前が <code>{1} {2}</code> に変更されました。</b>"
+setusername_valid: "{0}<b>ユーザー名として設定するテキストを入力、またはメッセージにリプライ。</b>"
+setusername_setto: "{0}<b>ユーザー名が <code>{1}</code> に変更されました。</b>"
+setusername_taken: "{0}<b><code>{1}</code>は既に他のユーザーに使用されています。</b>"
+setuserame_none: "{0}<b>ユーザー名が正常に削除されました。</b>"
+setbio_valid: "{0}<b>自己紹介として設定するテキストを入力、またはメッセージにリプライ。</b>"
+setbio_setto: "{0}<b>自己紹介が <code>{1}</b> に変更されました。"
+adminslist: "<b>❒ 管理者になっているグループ一覧:</b>\n┃\n"
+adminslist_empty: "{0}<b>管理者になっているグループはありません。</b>"
+mestats: |
+  {0}<b>データ抽出完了（<code>{1}</code>秒）:
+
+  • <code>{2}</code> プライベートチャット
+  • <code>{3}</code> グループ
+  • <code>{4}</code> スーパーグループ
+  • <code>{5}</code> チャンネル
+  • <code>{6}</code> 管理者チャット
+  • <code>{7}</code> ボット
+  • <code>{8}</code> 問題のあるグループ
+
+  問題が発生したチャット: 
+  • <code>{9}</code></b>
+react_valid: "{0}**使い方: `{1}` [@username/chat_id] [emoji/random]**"
+react_result: "<b>{0}リアクション送信完了: チャット{1}、絵文字: {2}。\n\n成功: {3}、失敗: {4}。</b>"
+react2_valid: "{0}**使い方: `{1}` [emoji/random]**"
+story_usage: "{0}<b>クエリを入力: [post, cek, get, del, copy]</b>"
+story_cek: "{0}<b>ストーリー一覧:</b>\n\n"
+story_cek_list: "{0}<b>• ストーリーID: `{1}` | リンク: [こちら]({2})</b>\n"
+story_del_usage: "<b>{0} 正しい使い方じゃない！！ストーリーIDを入力。\n例: `{1}story del` 5\n\nまたは `{1}story cek` でIDを確認！！ </b>"
+story_del_sukses: "{0}<b>ストーリーID: `{1}`を正常に削除しました！！</b>"
+story_post: "{0}<b>[ストーリー]({1})にアップロード完了！</b>"
+
+ignore_valid: "{0}**無効化するプラグイン名を入力してください**"
+reignore_valid: "{0}**再有効化するプラグイン名を入力してください**"
+ignore_plugins_none: "{0}**プラグイン{1}は定義されていません**"
+plugins_already_dis: "{0}**プラグイン{1}は既に無効化されています**"
+disabled_plugins: "{0}**無効化されたプラグイン: `{1}`。**"
+plugins_sudo_already_dis: "{0}**プラグイン{1}はsudoユーザー向けに既に無効化されています**"
+disabled_plugins_sudo: "{0}**無効化されたプラグイン: `{1}`（sudoユーザー向け）。**"
+plugins_already_en: "{0}**プラグイン{1}は既に有効です**"
+enable_plugins: "{0}**有効化されたプラグイン: `{1}`。**"
+plugins_sudo_already_en: "{0}**プラグイン{1}はsudoユーザー向けに既に有効です**"
+enable_plugins_sudo: "{0}**有効化されたプラグイン: `{1}`（sudoユーザー向け）。**"
+ignore_empty: "{0}**無効化されたプラグインはありません。**"
+ignore_list: "**無効化されたプラグイン一覧:**\n\n"
+ignore_sudo_empty: "{0}**sudoユーザー向けの無効化プラグインはありません。**"
+ignore_sudo_list: "**sudoユーザー向けの無効化プラグイン一覧:**\n\n"
+
+# vctools
+group_call_aktif: "{0}<b>ボイスチャットは既にアクティブです:\n{1}グループ: <code>{2}</code>\n{3}タイトル: <code>{4}</code></b>"
+gorup_call_start: "<b>{0}ボイスチャット開始:\n{1}グループ: <code>{2}</code>\n{3}タイトル: <code>{4}</code></b>"
+group_call_ended: "{0}<b>ボイスチャット終了:\n{1}グループ: <code>{2}</code>.</b>"
+user_idiot: "{0}**バカ、形式が違います。**"
+no_acvc: "{0}**{1}（アクティブなVCなし）**"
+vc_invalid: "{0}**{1}（無効なチャットID）**"
+jvc_result: "<b>{0} VC参加結果:</b>\n\n"
+jvc_sukses: "{0}<b>成功:</b>\n"
+jvc_gagal: "{0}<b>失敗:</b>\n"
+lvc_result: "<b>{0} VC退出結果:</b>\n\n"
+vcnot_in: "{0}**{1}（VCに参加していません）**"
+no_participant: "{0}<b>VCに参加者はいません。</b>"
+vctools_listeners: |
+  {0}<b>ボイスチャットリスナー:
+  {1}チャット: <code>{2}</code>.
+  {3}合計: <code>{4}</code>人.
+  {5}タイトル: <code>{6}</code>
+
+  参加者:
+  {7}</b>
+setvc_title_valid: "{0}<b>VCタイトルとして設定するテキストを送信。</b>"
+setvc_title_sukses: "{0}<b>VCタイトルが変更されました:\n{1}グループ: <code>{2}</code>.\n{3}タイトル: <code>{4}</code>.</b>"
+joinos_result: |
+  <b>{0} OSアップ成功:
+  対象: `{1}`
+  成功 `{2}`
+  失敗 `{3}`
+  ユーザーボット総数: {4}</b>"
+turunos_result: |
+  <b>{0} OSダウン成功:
+  対象: `{1}`
+  成功 `{2}`
+  失敗 `{4}`
+  ユーザーボット総数: {4}</b>"
+current_langs: |
+  <b>現在の言語:</b> {0}
+  言語を変更するには、下のボタンをクリックしてください。
+user_set_langs: "{0}<b>言語が次に設定されました：</b> {1}"
+
+# modules
+modules:
+  admins:
+    name: "管理者"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **管理者**</blockquote>
+      <blockquote expandable>--**モデレーションコマンド**--
+
+          **ユーザーをチャットからキックする**
+              `{0}kick` (ユーザー名/ユーザーへの返信)
+          **メッセージを削除してユーザーをキックする**
+              `{0}delkick` (ユーザー名/ユーザーへの返信)
+              
+          **ユーザーをチャットからBANする**    
+              `{0}ban` (ユーザー名/ユーザーへの返信)
+          **メッセージを削除してユーザーをBANする**
+              `{0}delban` (ユーザー名/ユーザーへの返信)
+          **ユーザーのBANを解除する**
+              `{0}unban` (ユーザー名/ユーザーへの返信)
+              
+          **ユーザーをミュートする**
+              `{0}mute` (ユーザー名/ユーザーへの返信)
+          **メッセージを削除してユーザーをミュートする**
+              `{0}delmute` (ユーザー名/ユーザーへの返信)
+          **ユーザーのミュートを解除する**
+              `{0}unmute` (ユーザー名/ユーザーへの返信)
+              
+          **削除されたアカウントをチャットからBANする**
+              `{0}zombies`</blockquote>
+              
+      <blockquote expandable>--**管理コマンド**--
+
+          **メッセージをチャットにピン留めする**    
+              `{0}pin` (メッセージへの返信) 
+          **メッセージのピン留めを解除する**    
+              `{0}unpin` (メッセージへの返信)
+              
+          **チャットからメッセージを削除する**    
+              `{0}del` (メッセージへの返信) 
+          **自分のメッセージをチャットから削除する**    
+              `{0}purgeme` (数値)
+          **すべてのメッセージをチャットから削除する**    
+              `{0}purge` (メッセージへの返信)
+              
+          **ユーザーを管理者に追加する**    
+              `{0}promote` (ユーザー名/ユーザーへの返信)
+          **ユーザーを完全な権限で管理者に追加する**    
+              `{0}fullpromote` (ユーザー名/ユーザーへの返信)
+          **ユーザーを管理者から削除する**    
+              `{0}demote` (ユーザー名/ユーザーへの返信)
+              
+          **チャットの管理者リストを取得する**
+              `{0}staff` 
+          **ユーザーの管理者タイトルを変更する**
+              `{0}title` (ユーザー名/ユーザーへの返信) (タイトル)
+          **グループの説明を変更する**
+              `{0}group desc` (テキスト/テキストへの返信)
+          **グループのタイトルを変更する**
+              `{0}group title` (テキスト/テキストへの返信)
+          **グループの写真を変更する**
+              `{0}group media` (テキスト/テキストへの返信)</blockquote>
+      <b>   {1}</b>
+
+  afk:
+    name: "AFK"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **AFK**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **AFKモードにステータスを設定できます**
+              `{0}afk` (理由)
+          **AFKモード後、UNAFKモードに設定できます**
+              `{0}unafk`
+          **AFK時に返信アニメーションステッカーを設定できます**
+              `{0}afk anim` (on/off)
+          **プライベート/すべてのモードを設定できます。プライベートモードに設定すると、AFKメッセージはプライベートでのみ動作します**
+              `{0}afk mode` (private/all)</blockquote>
+      <b>   {1}</b>
+
+  alive:
+    name: "稼働中"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **稼働中**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **インラインの稼働中メディアを設定できます**
+              `{0}alive media`
+
+          **インラインの稼働中メディアを無効化できます**
+              `{0}alive disable`
+
+          **ボットのステータスを表示する**
+              `{0}alive`</blockquote>
+
+      <b>   {1}</b>
+
+  alkitab:
+    name: "聖書"
+    category: "宗教 📚"
+    help: |
+      <blockquote>コマンドヘルプ **聖書**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **聖書で単語を検索する**
+              `{0}alkitab` (クエリ)</blockquote>
+      <b>   {1}</b>
+
+  animasi:
+    name: "アニメーション"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **アニメーション**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **アニメーション用のコマンドを使用できます**
+              **`{0}dino` | `{0}nakal` | `{0}ange` 
+              `{0}kocok` | `{0}hack` | `{0}syg`
+              `{0}kntl` | `{0}ajg` | `{0}heli`
+              `{0}nah` | `{0}piss` | `{0}hmm`
+              `{0}tank` | `{0}awk` | `{0}loveyou`
+              `{0}lipkol` | `{0}rumah` | `{0}tembak`
+              `{0}bundir` | `{0}y` | `{0}tq`**</blockquote>
+      <b>   {1}</b>
+
+  apk:
+    name: "APK"
+    category: "ダウンローダー 📥"
+    help: |
+      <blockquote>コマンドヘルプ **APK**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **an1.comサイトからAPKを検索**
+              `{0}an1` (クエリ)
+
+          **apkmoddyサイトからAPKを検索**
+              `{0}moddy` (クエリ)</blockquote>
+      <b>   {1}</b>
+
+  asupan:
+    name: "おすすめ"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **おすすめ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **女子の写真を取得できます**
+              `{0}cewek`
+          **男子の写真を取得できます**
+              `{0}cowok`
+          **ランダムな写真を取得できます**
+              `{0}pap`
+          **カップルの写真を取得できます**
+              `{0}ppcp`
+          **ランダムなおすすめ動画を取得**
+              `{0}asupan`</blockquote>
+      <b>   {1}</b>
+
+  autobc:
+    name: "自動ブロードキャスト"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **自動ブロードキャスト**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **自動ブロードキャスト用のテキストを追加**
+              `{0}autobc add` (テキストへの返信)
+          **自動GCASTをオン/オフに設定（設定前にテキストを追加してください）**
+              `{0}autobc` (on/off)
+          **自動GCASTリストからテキストを削除**
+              `{0}autobc del` (番号)
+          **@spambotからの制限通知チェックをオンに設定できます**
+              `{0}autobc limit` (on/off)
+          **自動GCASTの遅延を設定できます**
+              `{0}autobc delay` (番号)
+          **自動GCASTのすべてのメッセージテキストを確認できます**
+              `{0}autobc get`
+          **トピックモードでの送信先を設定できます**
+              `{0}autobc topic`
+
+      **注意**: 自動ブロードキャストを有効にする前に、テキストを追加してください。</blockquote>
+      <b>{1}</b>
+
+  autofw:
+    name: "自動転送"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **自動転送**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **自動GCAST転送用のテキストを追加**
+              `{0}autofw add` (リンク)
+          **自動GCAST転送をオン/オフに設定（設定前にリンクを追加してください）**
+              `{0}autofw` (on/off)
+          **データベースから自動転送GCASTのテキストを削除**
+              `{0}autofw del`
+          **自動転送GCASTの遅延を設定できます**
+              `{0}autofw delay` (数値)
+          **自動転送GCASTのメッセージテキストを確認できます**
+              `{0}autofw get`
+      
+      **注意**: 自動転送を有効にする前に、リンクを追加してください。</blockquote>
+      <b>   {1}</b>
+
+  autoread:
+    name: "自動既読"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **自動既読**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **グループメッセージの自動既読用コマンド**
+              `{0}autoread group on`
+              `{0}autoread group off`
+          **プライベートメッセージの自動既読用コマンド**
+              `{0}autoread private on`
+              `{0}autoread private off`
+          **チャンネルメッセージの自動既読用コマンド**
+              `{0}autoread channel on`
+              `{0}autoread channel off`
+
+          **ボットメッセージの自動既読用コマンド**
+              `{0}autoread bot on`
+              `{0}autoread bot off`
+          **タグ付きメッセージの自動既読用コマンド**
+              `{0}autoread tag on`
+              `{0}autoread tag off`
+          **すべてのメッセージの自動既読用コマンド**
+              `{0}autoread all on`
+              `{0}autoread all off`
+              
+          **自動既読時間の設定用コマンド**
+              `{0}autoread time 3600`
+          **自動既読のステータスを確認**
+              `{0}autoread status`</blockquote>
+      <b>   {1}</b>
+
+  autorep:
+    name: "自動返信"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **自動返信**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **誰かがあなたのメッセージに返信した場合、すべてのチャットで自動返信をオンにできます**
+              `{0}autorep` (on)
+          **誰かがあなたのメッセージに返信した場合、すべてのチャットで自動返信をオフにできます**
+              `{0}autorep` (off)
+
+      **注意:** この機能は、誰かがあなたのメッセージに返信した場合に動作します。</blockquote>
+      <b>   {1}</b>
+
+  bingai:
+    name: "Bing AI"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **Bing AI**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **プロンプトコマンドからBing AIでAI画像を生成できます**
+              `{0}bingai` (プロンプト)</blockquote>
+      <b>   {1}</b>
+
+  blackbox:
+    name: "Blackbox"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **Blackbox**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **Blackbox AIに質問できます** 
+              `{0}blackbox` (質問) 
+          **画像についてBlackbox AIに質問できます** 
+              `{0}blackbox` (写真への返信) (質問) 
+          **Blackbox AIで画像を生成できます** 
+              `{0}blackbox generate` (プロンプト)</blockquote>
+      <b>   {1}</b>
+
+  blocked:
+    name: "ブロック済み"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **ブロック済み**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **すべてのユーザーのブロックを解除する**
+              `{0}unblockall`
+          **ブロック済みユーザーを取得する**
+              `{0}blocked`</blockquote>
+      <b>   {1}</b>
+
+  bola:
+    name: "サッカー"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **サッカー**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **今日のサッカースケジュールニュースを取得**
+              `{0}bola`</blockquote>
+      <b>   {1}</b>
+
+  brat:
+    name: "Brat"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **Brat**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **カスタムテキストを使用してBratビデオを作成できます**
+              `{0}vbrat` (テキスト)
+          **カスタムテキストを使用してBrat画像を作成できます**
+              `{0}brat` (テキスト)</blockquote>
+      <b>   {1}</b>
+
+  broadcast:
+    name: "ブロードキャスト"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **ブロードキャスト**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **データベースのチャットにブロードキャストメッセージを送信**
+              `{0}bc db` (テキスト/テキストへの返信)
+          **グループチャットにブロードキャストメッセージを送信**
+              `{0}bc group` (テキスト/テキストへの返信)
+          **グループチャットとプライベートチャットにブロードキャストメッセージを送信**
+              `{0}bc all` (テキスト/テキストへの返信)
+          **プライベートチャットにブロードキャストメッセージを送信**
+              `{0}bc private` (テキスト/テキストへの返信)
+          **メッセージ用のカスタムトピックを設定**
+              `{0}bc topic` (chat_id)
+          **ブロードキャストメッセージをキャンセル、taskidを指定**
+              `{0}cancel` (taskid)</blockquote>
+
+      <blockquote expandable>--**ブラックリストコマンド**--
+
+          **チャットをブロードキャストブラックリストに追加**
+              `{0}addbl` (chatid)
+          **チャットをブロードキャストブラックリストから削除**
+              `{0}delbl` (chatid)
+          **ブロードキャストブラックリストのすべてのチャットを表示**
+              `{0}listbl`</blockquote>
+
+      <blockquote expandable>--**BCDBコマンド**--
+
+          **チャットをブロードキャストデータベースに追加**
+              `{0}add-bcdb` (chatid)
+          **チャットをブロードキャストデータベースから削除**
+              `{0}del-bcdb` (chatid)
+          **ブロードキャストデータベースのすべてのチャットを表示**
+              `{0}list-bcdb`</blockquote>
+      <b>   {1}</b>
+
+  button:
+    name: "ボタン"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **ボタン** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **テキストからボタンを作成できます**
+              `{0}button` (テキストへの返信)</blockquote>
+      <b>   {1}</b>
+
+  calculator:
+    name: "電卓"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **電卓**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **インライン電卓を取得**
+              `{0}calc`</blockquote>
+      <b>   {1}</b>
+
+  carbon:
+    name: "カーボン"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **カーボン**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **テキストからカーボン画像を生成できます**
+              `{0}carbon` (テキストへの返信)</blockquote>
+      <b>   {1}</b>
+
+  cat:
+    name: "猫"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **猫**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **ランダムなかわいい猫の画像を取得できます**
+              `{0}cats`</blockquote>
+      <b>   {1}</b>
+
+  chatai:
+    name: "チャットAI"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **チャットAI**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **AIに質問できます**
+              `{0}ask` (プロンプト)</blockquote>
+      <b>   {1}</b>
+
+  chats:
+    name: "チャット"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **チャット**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **チャットからユーザーのすべてのメッセージを削除できます**
+              `{0}cc` (ユーザー名/ユーザーへの返信)
+          **ボットからのすべてのチャット履歴をクリア**
+              `{0}endchat bot`
+          **プライベートメッセージからのすべてのチャット履歴をクリア**
+              `{0}endchat private`
+          **ボットとプライベートメッセージからのすべてのチャット履歴をクリア**
+              `{0}endchat all`
+          **対象からのチャット履歴をクリア**
+              `{0}endchat` (ユーザー名/ユーザーへの返信)</blockquote>
+
+      <blockquote expandable>--**チャットコマンド**--
+
+          **このコマンドでチャンネルを作成できます**
+              `{0}create ch`
+          **このコマンドでスーパーグループを作成できます**
+              `{0}create gc`
+          **チャットの招待リンクを取得**
+              `{0}getlink` (chatid: オプション、管理者のみ) (2: メンバー制限用)
+          **チャットの総メンバー数を確認**
+              `{0}cekmember`
+          **チャットのオンラインメンバーを取得**
+              `{0}cekonline`
+          **チャットからのユーザーの総メッセージ数を取得**
+              `{0}cekmsg` (ユーザー名/ユーザーへの返信)</blockquote>
+      <b>   {1}</b>
+
+  chord:
+    name: "コード"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **コード**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **曲のコードを取得できます**
+              `{0}chord` (タイトル)</blockquote>
+      <b>   {1}</b>
+
+  cardinfo:
+    name: "カード情報"
+    category: "ユーザー 👥"
+    help: |
+      <blockquote>コマンドヘルプ **カード情報**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **カード情報スタイル1を生成**
+              `{0}pcard` (ユーザー名/ユーザーへの返信)
+
+          **カード情報スタイル2を生成**
+              `{0}pcard2` (ユーザー名/ユーザーへの返信)</blockquote>
+      <b>   {1}</b>
+
+  clone:
+    name: "クローン"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **クローン**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **ユーザープロフィールをクローン**
+              `{0}clone` (ユーザー名/ユーザーへの返信)
+          **自分のプロフィールを復元**
+              `{0}clone restore`</blockquote>
+      <b>   {1}</b>
+  
+  comic:
+    name: "コミック"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **コミック**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **コミックの最新ニュースを取得**
+              `{0}comic`</blockquote>
+      <b>   {1}</b>
+
+  convert:
+    name: "変換"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **変換**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **ステッカーを写真に変換（希望の場合）**
+              `{0}toimg` (ステッカーへの返信)
+          **写真をステッカーに変更できます**
+              `{0}tosticker` (画像への返信)
+          **動画をGIFに変換できます**
+              `{0}togif` (動画への返信)
+          **返信した動画からオーディオを抽出または変換**
+              `{0}toaudio` (動画への返信)</blockquote>
+      <b>   {1}</b>
+
+  copy:
+    name: "コピー"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **コピー**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **このコマンドはメッセージを取得または盗むことができます**
+              `{0}copymsg`.</blockquote>
+      <b>   {1}</b>
+
+  cuaca:
+    name: "天気"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **天気** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **国の天気情報を取得**
+              `{0}cuaca` (国)</blockquote>
+      <b>   {1}</b>
+
+  dalle:
+    name: "DALL-E"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **DALL-E**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **画像を生成できます** 
+              `{0}dalle` (プロンプト) </blockquote>
+      <b>   {1}</b>
+
+  deepseek:
+    name: "DeepSeek"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **DeepSeek**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **DeepSeek AIに質問できます** 
+              `{0}deepseek` (質問)</blockquote>
+      <b>   {1}</b>
+
+  dmute:
+    name: "Dmute"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **Dmute**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **ユーザーをdmuteデータベースに追加**
+              `{0}dmute` (ユーザー名)
+          **ユーザーをdmuteデータベースから削除**
+              `{0}undmute` (数値)
+          **dmuteデータベースのユーザーを表示**
+              `{0}getdmute`</blockquote>
+      <b>   {1}</b>
+
+  donghua:
+    name: "ドンファ"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **ドンファ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **ドンファの最新ニュースを取得**
+              `{0}donghua`</blockquote>
+      <b>   {1}</b>
+
+  download:
+    name: "ダウンロード"
+    category: "ダウンローダー 📥"
+    help: |
+      <blockquote>コマンドヘルプ **ダウンロード**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **リンクから任意のメディアをダウンロードできます**
+              `{0}dl` (URL)
+
+          **サポートされているリンク**:
+              - instagram
+              - pinterest
+              - twitter
+              - telegram
+              - tiktok
+              - spotify
+              - threads
+              - youtube</blockquote>
+      <b>   {1}</b>
+  
+  emoji:
+    name: "絵文字"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **絵文字**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **このコマンドでピング絵文字を設定できます**
+              `{0}setemoji ping` (絵文字)
+          **このコマンドで稼働時間絵文字を設定できます**
+              `{0}setemoji uptime` (絵文字)
+          **このコマンドでプロフィール絵文字を設定できます**
+              `{0}setemoji profil` (絵文字)
+          **このコマンドでロボット絵文字を設定できます**
+              `{0}setemoji robot` (絵文字)
+
+          **このコマンドでメッセージ絵文字を設定できます**
+              `{0}setemoji msg` (絵文字)
+          **このコマンドで警告絵文字を設定できます**
+              `{0}setemoji warn` (絵文字)
+          **このコマンドでブロック絵文字を設定できます**
+              `{0}setemoji block` (絵文字)
+          **このコマンドで失敗絵文字を設定できます**
+              `{0}setemoji gagal` (絵文字)
+          
+          **このコマンドで成功絵文字を設定できます**
+              `{0}setemoji sukses` (絵文字)
+          **このコマンドで所有者絵文字を設定できます**
+              `{0}setemoji owner` (絵文字)
+          **このコマンドでクリップ絵文字を設定できます**
+              `{0}setemoji klip` (絵文字)
+          **このコマンドでネット絵文字を設定できます**
+              `{0}setemoji net` (絵文字)
+
+          **このコマンドで上絵文字を設定できます**
+              `{0}setemoji up` (絵文字)
+          **このコマンドで下絵文字を設定できます**
+              `{0}setemoji down` (絵文字)
+          **このコマンドで速度絵文字を設定できます**
+              `{0}setemoji speed` (絵文字)
+          **このコマンドで処理中絵文字を設定できます**
+              `{0}setemoji proses` (絵文字)
+          **このコマンドでステータス絵文字を設定できます**
+              `{0}setemoji status` (絵文字)
+              
+          **このコマンドでID絵文字またはメディアを設定できます**
+              `{0}id` (メッセージへの返信)
+          **設定したすべての絵文字を取得**
+              `{0}getemoji`
+          **絵文字を有効化できます**
+              `{0}setemoji emoji on`
+          **絵文字を無効化できます**
+              `{0}setemoji emoji off`
+          
+          
+      **注意**: 絵文字ステータスはプレミアムユーザーのみ動作します。</blockquote>
+      <b>   {1}</b>
+
+  extras:
+    name: "追加機能"
+    category: "ユーザー 👥"
+    help: |
+      <blockquote>コマンドヘルプ **追加機能**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **管理者およびブラックリストリーブを除くすべてのチャンネルから退出できます**
+              `{0}leave channel`
+          **管理者およびブラックリストリーブを除くすべてのチャンネルとグループから退出できます**
+              `{0}leave global`
+          **制限されている場合、すべてのグループチャットから退出できます**
+              `{0}leave mute`
+          **管理者およびブラックリストリーブを除くすべてのグループチャットから退出できます**
+              `{0}leave group`
+
+          **このチャットから今すぐ退出できます**
+              `{0}kickme`
+          **どこで制限されたかを確認するコマンド**
+              `{0}getmute`
+          **ID、URL、またはユーザー名を使用してチャットに参加できます**
+              `{0}join` (chatid)</blockquote>
+
+      <blockquote expandable>--**BL-リーブコマンド**--
+
+          **必要に応じてチャットをブラックリストリーブに追加**
+              `{0}bl-leave` (chatid)
+          **アカウントのブラックリストリーブからチャットを削除**
+              `{0}unbl-leave` (chatid)
+          **ブラックリストリーブのすべてのチャットを表示**
+              `{0}getbl-leave`
+          **ブラックリストリーブのすべてのチャットをクリアまたは削除できます**
+          `{0}cleardb-leave`
+
+      **注意**: ブラックリストリーブの場合、リーブコマンドを使用してもブラックリストリーブのDBからは退出しません。</blockquote>
+      <b>   {1}</b>
+
+  fake:
+    name: "偽装"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **偽装**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **チャットに偽の入力送信ができます。デフォルトの持続時間は3600秒です**
+              `{0}fake` (アクション) (持続時間)</blockquote>
+      <b>   {1}</b>
+
+  fake-2:
+    name: "偽装2"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **偽装 2**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **偽のWhatsAppメッセージ**
+              `{0}wa` (メッセージへの返信)
+          **偽のInstagram投稿**
+              `{0}ig` (メッセージへの返信)
+          **偽のTwitter投稿**
+              `{0}tweet` (メッセージへの返信)</blockquote>
+      <b>   {1}</b>
+
+  fonts:
+    name: "フォント"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **フォント**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **このコマンドでテキストを素晴らしいフォントに変更できます**
+              `{0}font` (テキスト/テキストへの返信)</blockquote>
+      <b>   {1}</b>
+
+  markdown:
+    name: "マークダウン"
+    category: "ユーティリティ 🔧"
+    help: "<blockquote>**マークダウン形式を表示するには、下のボタンをクリックしてください。**</blockquote>"
+
+  games:
+    name: "ゲーム"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **ゲーム**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **チャットにインラインチェスゲームを送信できます**
+              `{0}catur`
+          **このコマンドでランダムなゲームをこのチャットに送信できます**
+              `{0}game`</blockquote>
+      <b>   {1}</b>
+
+  gemini:
+    name: "Gemini"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **Gemini**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **Gemini AIに質問できます** 
+              `{0}gemini` (質問) 
+          **画像についてGemini AIに質問できます** 
+              `{0}gemini` (写真への返信) (質問) 
+          **動画についてGemini AIに質問できます** 
+              `{0}gemini` (動画への返信) (質問)</blockquote>
+      <b>   {1}</b>
+
+  gempa:
+    name: "地震"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **地震**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **今日の地震情報を確認できます**
+              `{0}gempa`</blockquote> 
+      <b>   {1}</b>
+
+  genai:
+    name: "GenAI"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **GenAI**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **裸の女性の画像を生成できます**
+              `{0}genai` (プロンプト)</blockquote>
+      <b>   {1}</b>
+
+  mail:
+    name: "メール"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **一時メール**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **このコマンドで偽のメールを生成できます**
+              `{0}mail gen`
+          **偽のメールを生成した後、このコマンドでOTPを取得**
+              `{0}mail otp` (id)
+          **生成したメールのリストを表示できます**
+              `{0}mail list`</blockquote>
+      <b>   {1}</b>
+
+  global:
+    name: "グローバル"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **グローバル**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **すべてのチャットからユーザーをグローバルBAN（管理者の場合）**
+              `{0}gban` (ユーザー名)
+          **すべてのチャットからユーザーのグローバルBANを解除（管理者の場合）**
+              `{0}ungban` (ユーザー名)
+          **グローバルBANしたユーザーを表示**
+              `{0}gbanlist`</blockquote>
+          
+      <blockquote expandable>--**グローバルミュートコマンド**--
+
+          **すべてのチャットからユーザーをミュート（管理者の場合）**
+              `{0}gmute` (ユーザー名)
+          **すべてのチャットからユーザーのグローバルミュートを解除（管理者の場合）**
+              `{0}ungmute` (ユーザー名)
+          **グローバルミュートしたユーザーを表示**
+              `{0}gmutelist`</blockquote>
+
+      <blockquote expandable>--**その他のコマンド**--
+
+          **すべてのチャットからユーザーをキック（管理者の場合）**
+              `{0}kickall` (ユーザー名)</blockquote>
+      <b>   {1}</b>
+
+  graph:
+    name: "グラフ"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **グラフ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **テキストまたはメディアをTelegraphにアップロードしてURLを取得**
+              `{0}tg` (テキストへの返信/メディアへの返信)</blockquote>
+      <b>   {1}</b>
+
+  logs:
+    name: "ログ"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **ログ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **グループログを設定すると、グループログを作成し、ボットからの受信プライベートメッセージやチャットグループでのタグメッセージを受け取ります**
+              `{0}logs` (on/off)
+
+          **ログのトピックモードを有効/無効にできます**
+              `{0}logs topic` (on/off)</blockquote>
+      <b>   {1}</b>
+
+  help:
+    name: "ヘルプ"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **ヘルプ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+
+          **インラインヘルプメディアを設定できます**
+              `{0}help picture`
+
+          **インラインヘルプメディアを無効化できます**
+              `{0}help disable`
+
+          **すべてのプラグインを表示**
+              `{0}help`</blockquote>
+
+      <b>   {1}</b>
+  
+  ignore:
+    name: "無視"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **無視**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **必要に応じてプラグインを無効化できます**
+          `{0}ignore` (プラグイン名)
+        **必要に応じてプラグインを有効化できます**
+          `{0}reignore` (プラグイン名)
+        **無効化されたプラグインを表示できます**
+          `{0}ignored`</blockquote>
+          
+      <blockquote expandable>--**Sudoコマンド**--
+        **スーパーユーザーのプラグインを無効化できます**
+          `{0}ignore sudo` (プラグイン名)
+        **スーパーユーザーのプラグインを有効化できます**
+          `{0}reignore sudo` (プラグイン名)
+        **スーパーユーザーの無効化されたプラグインを表示できます**
+          `{0}ignored sudo`</blockquote>
+      <b>   {1}</b>
+  
+  image:
+    name: "画像"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **画像**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **画像から背景を削除できます**
+          `{0}rbg` (画像への返信)</blockquote>
+      
+      <blockquote expandable>--**その他のコマンド**--
+        **自分で試してみてください**
+          `{0}grayscale` (画像への返信)
+          `{0}sepia` (画像への返信)
+          `{0}invert` (画像への返信)
+          `{0}blur` (画像への返信)
+          `{0}sharpen` (画像への返信)
+          `{0}deepfry` (画像への返信)
+          `{0}hell` (画像への返信)</blockquote>
+      
+      <blockquote expandable>--**検索コマンド**--
+        **素晴らしい壁紙画像を取得**
+          `{0}wall`
+        **美しいアニメ画像を取得**
+          `{0}waifu`
+        **コマンドで画像を取得**
+          `{0}pic` (プロンプト)
+        **コマンドでGIFを取得**
+          `{0}gif` (プロンプト)</blockquote>
+      <b>   {1}</b>
+  
+  img2text:
+    name: "画像からテキスト"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **画像からテキスト**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **返信画像から画像生成用のプロンプトコマンドを取得**
+          `{0}img2text` (画像への返信)</blockquote>
+      <b>   {1}</b>
+  
+  info:
+    name: "情報"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **情報**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ユーザーに関する情報を取得できます**
+          `{0}info` (ユーザー名/ユーザーへの返信)
+        **アカウントの統計を取得できます**
+          `{0}mestats`</blockquote>
+      <b>   {1}</b>
+  
+  inline:
+    name: "インライン"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **インライン**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ヘルプを開く**
+          `@{0} help`
+        **電卓を開く**
+          `@{0} calc`
+        **インラインでGoogle検索**
+          `@{0} google (クエリ)`
+        **インラインでLK21検索**
+          `@{0} lk21 (クエリ)`
+        **インラインでYouTube検索**
+          `@{0} yt (クエリ)`
+        **インラインでTikTok検索**
+          `@{0} tt (クエリ)`
+        **インラインでPinterest検索**
+          `@{0} pint (クエリ)`
+        **インラインでSpotify検索**
+          `@{0} spot (クエリ)`</blockquote>
+      <b>   {1}</b>
+  
+  invite:
+    name: "招待"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **招待**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ユーザーまたは複数のユーザーをチャットに招待できます**
+          `{0}invite` (ユーザー名) または (ユーザー名1, ユーザー名2)
+        **他のチャットからすべてのユーザーを招待できます**
+          `{0}inviteall` (グループのユーザー名)</blockquote>
+      <b>   {1}</b>
+  
+  kbbi:
+    name: "KBBI"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **KBBI**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **KBBIから単語を検索**
+          `{0}kbbi` (テキスト/テキストへの返信)</blockquote>
+      <b>   {1}</b>
+  
+  wapak:
+    name: "ワパク"
+    category: "宗教 📚"
+    help: |
+      <blockquote>コマンドヘルプ **ワパク**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **人のワパクを確認できます**
+          `{0}wapak` (ユーザーへの返信/ユーザー名)</blockquote>
+      <b>   {1}</b>
+  
+  locks:
+    name: "ロック"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **ロック**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ロックタイプを表示**
+          `{0}locktypes`
+        **チャットの権限を表示**
+          `{0}locks`
+        **チャットの一部の権限をロックできます**
+          `{0}lock` (タイプ)
+        **チャットの一部の権限をアンロックできます**
+          `{0}unlock` (タイプ)</blockquote>
+      <b>   {1}</b>
+
+  maker:
+    name: "メーカー"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **メーカー**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **写真にエフェクトを追加できます**
+          `{0}maker` (コマンド) (写真への返信)
+        **利用可能なコマンド:**
+        - `sertifikat`</blockquote>
+      <b>   {1}</b>
+
+  maps:
+    name: "マップ"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **マップ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **場所へのルートを取得** 
+          `{0}maps` (住所) </blockquote>
+      <b>   {1}</b>
+
+  memify:
+    name: "メマイ化"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **メマイ化**</blockquote> 
+      <blockquote expandable>--**基本コマンド**--
+        **ステッカーの上部にテキストを追加**
+          `{0}mmf text` (ステッカーへの返信)
+        **ステッカーの下部にテキストを追加**
+          `{0}mmf ;text` (ステッカーへの返信)</blockquote>
+      <b>   {1}</b>
+
+  metaai:
+    name: "Meta AI"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **Meta AI**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **Meta AIに質問できます** 
+          `{0}metaai` (質問) 
+        **画像についてMeta AIに質問できます** 
+          `{0}metaai` (プロンプト)</blockquote>
+      <b>   {1}</b>
+
+  news:
+    name: "ニュース"
+    category: "検索 🔍"
+    help: |
+      <blockquote>コマンドヘルプ **ニュース**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **CNNインドネシアからニュースを取得できます**
+          `{0}news`</blockquote>
+      <b>   {1}</b>
+
+  notes:
+    name: "メモ"
+    category: "ユーザー 👥"
+    help: |
+      <blockquote>コマンドヘルプ **メモ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **このコマンドでメッセージを保存できます**
+          `{0}save` (メモ名) (メッセージへの返信)
+        **保存したメッセージを取得**
+          `{0}get` (メモ名)
+        **すべての保存されたメモを表示**
+          `{0}notes`
+        **1つまたは複数のメモをクリアまたは削除できます**
+          `{0}clear` (メモ名) または (名前1, 名前2, 名前2)
+        **このコマンドですべての保存されたメモを削除できます**
+          `{0}clear all`</blockquote>
+      <b>   {1}</b>
+
+  ocr:
+    name: "OCR"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **OCR**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **このコマンドは画像からテキストを取得できます**
+          `{0}ocr` (画像への返信)</blockquote>
+      <b>   {1}</b>
+
+  pantun:
+    name: "パントゥン"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **パントゥン**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **テーマでパントゥンを作成できます**
+          `{0}pantun percintaan` 
+          `{0}pantun bijak`
+          `{0}pantun masa depan`
+          `{0}pantun motivasi`
+          `{0}pantun jenaka`
+          `{0}pantun nasihat`
+          `{0}pantun agama`
+          `{0}pantun random`</blockquote>
+        
+      <blockquote expandable>--**クイズコマンド**--
+        **テーマでクイズを作成できます**
+          `{0}tebakan percintaan` 
+          `{0}tebakan bijak`
+          `{0}tebakan masa depan`
+          `{0}tebakan motivasi`
+          `{0}tebakan jenaka`
+          `{0}tebakan nasihat`
+          `{0}tebakan agama`
+          `{0}tebakan random`</blockquote>
+        
+      <blockquote expandable>--**ジョークコマンド**--
+        **テーマでジョークを作成できます**
+          `{0}lelucon percintaan` 
+          `{0}lelucon bijak`
+          `{0}lelucon masa depan`
+          `{0}lelucon motivasi`
+          `{0}lelucon jenaka`
+          `{0}lelucon nasihat`
+          `{0}lelucon agama`
+          `{0}lelucon random`</blockquote>
+        
+      <blockquote expandable>--**引用コマンド**--
+        **テーマで引用を作成できます**
+          `{0}quotes percintaan` 
+          `{0}quotes bijak`
+          `{0}quotes masa depan`
+          `{0}quotes motivasi`
+          `{0}quotes jenaka`
+          `{0}quotes nasihat`
+          `{0}quotes agama`
+          `{0}quotes random`</blockquote>
+        
+      <blockquote expandable>--**詩コマンド**--
+        **テーマで詩を作成できます**
+          `{0}puisi percintaan` 
+          `{0}puisi bijak`
+          `{0}puisi masa depan`
+          `{0}puisi motivasi`
+          `{0}puisi jenaka`
+          `{0}puisi nasihat`
+          `{0}puisi agama`
+          `{0}puisi random`</blockquote>
+      <b>   {1}</b>
+  
+  pastebin:
+    name: "Pastebin"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **Pastebin** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **テキストをPastebinに投稿できます**
+          `{0}paste` (テキストへの返信/ドキュメントへの返信)</blockquote>
+      <b>   {1}</b>
+
+  pmpermit:
+    name: "PM許可"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **PM許可** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **PM許可をオンに設定**
+          `{0}pmpermit set on`
+        **PM許可をオフに設定**
+          `{0}pmpermit set off`
+        **PM許可用にメディアを設定できます。メディアは写真、動画を設定可能**
+          `{0}pmpermit media` (メディアへの返信)
+        **PM許可メッセージのカスタムテキストを変更できます**
+          `{0}pmpermit teks` (テキスト/テキストへの返信)
+        **受信メッセージのPM許可警告を設定できます**
+          `{0}pmpermit warn` (数値) または 10
+        **インラインボタンを無効化できます**
+          `{0}pmpermit inline` (off) または (on) で有効化
+        **このコマンドで、PM許可のステータス、テキスト、警告、メディアを取得できます。または以下の例を参照**
+          `{0}pmpermit get` (クエリ)</blockquote>
+
+      <blockquote expandable>--**設定コマンド**--
+        **ユーザーメッセージを承認するコマンド**
+          `{0}ok`
+        **ユーザーメッセージを拒否するコマンド**
+          `{0}no`
+        **自動承認を有効化**
+          `{0}pmpermit auto ok on`
+        **自動承認を無効化**
+          `{0}pmpermit auto ok off`
+        **承認済みデータベースからユーザーを削除**
+          `{0}pmpermit disapproved @username`
+        **承認済みデータベースからすべてのユーザーを削除**
+          `{0}pmpermit disapproved all`</blockquote>
+        
+      <blockquote expandable>--**例**--
+        `{0}pmpermit get status`
+        `{0}pmpermit get teks`
+        `{0}pmpermit get warn`
+        `{0}pmpermit get approved`
+        `{0}pmpermit get media`</blockquote>
+      <b>   {1}</b>
+
+  prefix:
+    name: "プレフィックス"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **プレフィックス**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ユーザーボットのハンドラーまたはトリガーを設定できます**
+          `{0}setprefix` (トリガー/記号)</blockquote>
+      <b>   {1}</b>
+
+  primbon:
+    name: "プリンボン"
+    category: "宗教 📚"
+    help: |
+      <blockquote>コマンドヘルプ **プリンボン**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **名前の意味をプリンボンで検索**
+          `{0}artinama` (質問)
+        **夢占いをプリンボンで検索**
+          `{0}artimimpi` (質問)
+        **星座をプリンボンで検索**
+          `{0}zodiak` (クエリ)</blockquote>
+      <b>   {1}</b>
+
+  profile:
+    name: "プロフィール"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **プロフィール** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **このコマンドで管理者グループのリストを確認**
+          `{0}adminlist`
+        **アカウントの統計を取得（グループ数、チャンネル、ボット、プライベートメッセージなど）**
+          `{0}mestats`
+        **必要に応じてユーザーをブロックできます**
+          `{0}block` (ユーザー名/ユーザーへの返信)
+        **ユーザーのブロックを解除**
+          `{0}unblock` (ユーザー名/ユーザーへの返信)</blockquote>
+
+      <blockquote expandable>--**プロフィールコマンド**--
+        **アカウントに新しいユーザー名を設定**
+          `{0}setuname` (テキスト/テキストへの返信)
+        **アカウントからユーザー名を削除**
+          `{0}remuname`
+        **アカウントのバイオを変更**
+          `{0}setbio` (テキスト/テキストへの返信)
+        **アカウントに新しい名前を設定**
+          `{0}setname` (テキスト/テキストへの返信)
+        **アカウントに新しいプロフィール写真を設定**
+          `{0}setpp` (メディアへの返信)</blockquote>
+      <b>   {1}</b>
+
+  qrcode:
+    name: "QRコード"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **QRコード** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **テキストからQRコード画像を生成**
+          `{0}qr gen` (コード)
+        **QR画像からテキストコードを取得**
+          `{0}qr read` (画像への返信)</blockquote>
+      <b>   {1}</b>
+
+  quote:
+    name: "引用"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **引用**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ランダムな色でテキストから引用を作成**
+          `{0}q` (メッセージへの返信)
+        **カスタム色を使用してテキストから引用を作成**
+          `{0}q pink` (メッセージへの返信)
+        **このメッセージでユーザーの偽の引用を作成**
+          `{0}q @navyfavbot` (メッセージへの返信)
+        **返信とカスタム色でユーザーの偽の引用を作成**
+          `{0}q @navyfavbot pink -r` (メッセージへの返信)</blockquote>
+
+      <blockquote expandable>--**追加コマンド**--
+        **返信でテキスト引用を作成**
+          `{0}q -r` (メッセージへの返信)
+        **返信とカスタム色でテキスト引用を作成**
+          `{0}q -r pink` (メッセージへの返信)
+        **複数のテキスト引用を作成**
+          `{0}q 5 ` (メッセージへの返信)
+        **カスタム色で複数のテキスト引用を作成**
+          `{0}q 5 pink` (メッセージへの返信)
+        **引用でサポートされている色を取得**
+          `{0}qcolor`</blockquote>
+
+      <blockquote expandable>--**その他のコマンド**--
+        **カスタム引用を作成**
+          `{0}mq`
+        **偽のiPhone引用を作成**
+          `{0}iqc`</blockquote>
+      <b>   {1}</b>
+  
+  quran:
+    name: "クルアーン"
+    category: "宗教 📚"
+    help: |
+      <blockquote>コマンドヘルプ **クルアーン**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **スーラに関する情報を取得（オーディオ、朗誦者、場所、スーラの物語など）**
+          `{0}surat` (名前)
+        **すべてのスーラ名を表示**
+          `{0}listsurah`</blockquote>
+      <b>   {1}</b>
+
+  reaction:
+    name: "リアクション"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **リアクション** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **カスタム絵文字またはランダムでチャットにリアクションを追加**
+          `{0}react` (chatid) (絵文字/random)
+        **アクティブなユーザーボットで1つのメッセージに複数のリアクションを追加**
+          `{0}react2` (メッセージへの返信) (絵文字/random)
+        **タスクIDでリアクションタスクを停止**
+          `{0}cancel` (taskid)
+          </blockquote>
+      <b>   {1}</b>
+
+  record:
+    name: "録音"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **録音**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **録音を開始**
+          `{0}record start` (名前)
+        **録音を停止**
+          `{0}record stop`
+        **録音リストを表示**
+          `{0}record list`
+        **録音ステータスを表示**
+          `{0}record status`</blockquote>
+      <b>   {1}</b>
+
+  remini:
+    name: "Remini HD"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **Remini HD**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **画像をHDに強化** 
+          `{0}remini` (プロンプト) </blockquote>
+      <b>   {1}</b>
+
+  history:
+    name: "履歴"
+    category: "ユーザー 👥"
+    help: |
+      <blockquote>コマンドヘルプ **履歴** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **必要なユーザーの名前履歴を取得**
+          `{0}sg` (userid/ユーザー名)</blockquote>
+      <b>   {1}</b>
+
+  saweria:
+    name: "Saweria"
+    category: "支払い 💳"
+    help: |
+      <blockquote>コマンドヘルプ **Saweria** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **このコマンドでSaweriaにログインできます**
+          `{0}saweria login` (メールとユーザー名を含むメッセージへの返信)
+        **金額で新しい支払いを作成できます**
+          `{0}saweria qris` (5000 beli kopi)
+      **注意**: この機能を使用するには、最初にログインしてください。</blockquote>
+      <b>   {1}</b>
+
+  settings:
+    name: "設定"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **設定**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **カスタムピングテキストを設定できます**
+          `{0}set_text ping` (テキスト/テキストへの返信)
+        **カスタム稼働時間テキストを設定できます**
+          `{0}set_text uptime` (テキスト/テキストへの返信)
+        **カスタム所有者テキストを設定できます**
+          `{0}set_text owner` (テキスト/テキストへの返信)
+          
+        **カスタムユーザーボットテキストを設定できます**
+          `{0}set_text ubot` (テキスト/テキストへの返信)
+        **カスタムGCAST成功テキストを設定できます**
+          `{0}set_text sukses` (テキスト/テキストへの返信)
+        **カスタム処理中テキストを設定できます**
+          `{0}set_text proses` (テキスト/テキストへの返信)
+        **カスタムインラインヘルプテキストを設定できます**
+          `{0}set_text help` (テキスト/テキストへの返信)
+
+      **注意:** 変更を確認するには `{0}ping` を、ヘルプには `{0}help` を使用してください。</blockquote>
+      <b>   {1}</b>
+
+  spam:
+    name: "スパム"
+    category: "自動化 📡"
+    help: |
+      <blockquote>コマンドヘルプ **スパム**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **遅延付きでスパムを送信**
+          `{0}dspam` (メッセージへの返信) (数量) (遅延)
+        **遅延なしでスパムを送信**
+          `{0}spam` (メッセージへの返信) (数量)
+        **スパムタスクをキャンセル**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  spambot:
+    name: "スパムボット"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **スパムボット**</blockquote> 
+      <blockquote expandable>--**基本コマンド**--
+        **@spambotからのアカウントの制限ステータスを確認**
+          `{0}limit`</blockquote>
+      <b>   {1}</b>
+
+  starnest:
+    name: "Starnest"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **Starnest**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **Starnestを使用して画像を生成できます** 
+          `{0}starnest` (プロンプト) </blockquote>
+      <b>   {1}</b>
+
+  sticker:
+    name: "ステッカー"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **ステッカー**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ステッカーをパックに追加**
+          `{0}kang` (ステッカーへの返信)
+        **新しいパックにパックを追加**
+          `{0}addpack` (ステッカーへの返信)
+        **パックからステッカーを削除**
+          `{0}unkang` (ステッカーへの返信)</blockquote>
+      <b>   {1}</b>
+
+  story:
+    name: "ストーリー"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **ストーリー**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **メディアをTelegramストーリーに投稿できます** 
+          `{0}story post` (メディアへの返信)
+        **アカウントのすべてのストーリーを取得**
+          `{0}story cek`
+        **このコマンドでストーリーを削除できます**
+          `{0}story del` (ストーリーID)
+        **ユーザーから自分のストーリーにストーリーをコピーできます**
+          `{0}story copy` (ストーリーリンク)
+        **ユーザーからストーリーを盗むことができます**
+          `{0}story get` (ストーリーリンク)</blockquote>
+      <b>   {1}</b>
+
+  music:
+    name: "音楽"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **音楽**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **`v` は動画再生用**
+          `{0}play` (タイトル) または プレイリストを再生
+          `{0}vplay` (タイトル)
+        **再生を再開**
+          `{0}resume`
+        **再生を一時停止**
+          `{0}pause`
+        **再生をスキップ**
+          `{0}skip`
+        **再生を終了**
+          `{0}end`</blockquote>
+          
+      <blockquote expandable>--**チャンネルコマンド**--
+        **チャンネルで再生、`v` は動画再生用**
+          `{0}cplay` (タイトル) 
+          `{0}cvplay` タイトル
+        **チャンネル再生を再開**
+          `{0}cresume`
+        **チャンネル再生を一時停止**
+          `{0}cpause`
+        **チャンネル再生をスキップ**
+          `{0}cskip`
+        **チャンネル再生を終了**
+          `{0}cend`
+        **チャットにチャンネルをリンク**
+          `{0}channelplay linked`
+        **リンクされたチャンネルを無効化**
+          `{0}channelplay disable`
+        **リンクされた再生チャンネルを確認**
+          `{0}channelplay status`</blockquote>
+        
+      <blockquote expandable>--**その他のコマンド**--
+        **再生音量を設定し、ボイスチャットを退出して再度参加してみてください**
+          `{0}volume` (1-200)
+        **現在のプレイリストを取得**
+          `{0}playlist`</blockquote>
+      <b>   {1}</b>
+  
+  sudoers:
+    name: "スーパーユーザー"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **スーパーユーザー**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ユーザーをスーパーユーザーに追加**
+          `{0}addsudo` (ユーザー名/ユーザーへの返信)
+        **ユーザーをスーパーユーザーから削除**
+          `{0}delsudo` (ユーザー名/ユーザーへの返信)
+        **スーパーユーザーのすべてのユーザーを取得**
+          `{0}sudolist`
+        **このコマンドですべてのユーザーをスーパーユーザーから削除できます**
+          `{0}delsudo all`</blockquote>
+      <b>    {1}</b>
+
+  tagall:
+    name: "全員タグ"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **全員タグ**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **チャットからメンバーをタグ付け**
+          `{0}tagall` (テキスト/テキストへの返信)
+        **チャットから管理者のみをタグ付け**
+          `@admins` (テキスト/テキストへの返信)
+        **タグタスクを停止**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  textgen:
+    name: "テキスト生成"
+    category: "AI 🤖"
+    help: |
+      <blockquote>コマンドヘルプ **テキスト生成**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **AI画像生成用のプロンプトコマンドのヘルプを取得（最大結果用）**
+          `{0}textgen`</blockquote>
+      <b>   {1}</b>
+
+  tiny:
+    name: "小さくする"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **小さくする**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ステッカーを小さくリサイズできます**
+          `{0}tiny` (画像への返信)</blockquote>
+      <b>   {1}</b>
+
+  toxic:
+    name: "トキシック"
+    category: "楽しい 🎮"
+    help: |
+      <blockquote>コマンドヘルプ **トキシック**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **人をトキシックにする**
+          **`{0}ngentot` | `{0}hina` 
+          `{0}ngatain` | `{0}ngaca` 
+          `{0}goblok` | `{0}alay` 
+          `{0}yatim` | `{0}kontol`**</blockquote>
+
+      <blockquote expandable>--**その他のコマンド**-- 
+        **アルファベットを使用してトキシックにする**
+          **`{0}a` | `{0}e` | `{0}i` | `{0}m` | `{0}r` | `{0}v`
+          `{0}b` | `{0}f` | `{0}j` | `{0}n` | `{0}s` | `{0}w`
+          `{0}c` | `{0}g` | `{0}k` | `{0}o` | `{0}t` | `{0}x`
+          `{0}d` | `{0}h` | `{0}l` | `{0}p` | `{0}u` | `{0}z`**</blockquote>
+      <b>   {1}</b>
+
+  translate:
+    name: "翻訳"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **翻訳**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **メッセージを他の言語に翻訳**
+          `{0}tr` (テキスト/テキストへの返信)
+        **翻訳のデフォルト言語を設定**
+          `{0}setlang` (言語コード)
+        **国の言語コードリストを表示できます**
+          `{0}lang`</blockquote>
+      <b>   {1}</b>
+
+  vctools:
+    name: "VCツール"
+    category: "チャット 💬"
+    help: |
+      <blockquote>コマンドヘルプ **VCツール**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **グループ/チャンネルのボイスチャットを開始**
+          `{0}startvc` 
+        **グループ/チャンネルのボイスチャットを終了**
+          `{0}stopvc`
+        **グループ/チャンネルのボイスチャットに参加**
+          `{0}joinvc` (chatid)
+        **グループ/チャンネルのボイスチャットから退出**
+          `{0}leavevc` (chatid)</blockquote>
+
+      <blockquote expandable>--**その他のコマンド**--
+        **ボイスチャットのリスナーを確認**
+          `{0}listeners`
+        **グループのボイスチャットタイトルを編集**
+          `{0}vctitle` (タイトル)</blockquote>
+      <b>   {1}</b>
+
+  video:
+    name: "動画"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **メーカー**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **動画からいくつかの分割を作成**
+          `{0}vidsplit` (持続時間秒) (動画への返信)
+        
+        **テキストをステッキーにする**
+          `{0}vidstick` (上部テキスト;下部テキスト)
+
+        **動画をGIFに変換**
+          `{0}vidgif`
+        
+        **動画にテキストを追加**
+          `{0}vidtext` (上部テキスト;下部テキスト) (動画への返信)
+
+        **動画を開始から終了までトリミング**
+          `{0}vidtrim` (開始時間;終了時間) (動画への返信)
+        
+        **動画速度を変更**
+          `{0}vidspeed` (速度)</blockquote>
+      <b>   {1}</b>
+
+  voice:
+    name: "音声"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **音声**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **テキストを音声に変換できます**
+          `{0}tts` (テキスト/テキストへの返信)
+        **音声からテキストに変換できます**
+          `{0}stt` (音声への返信)
+        **メディアから楽器を抽出できます**
+          `{0}vremover` (音声への返信)</blockquote>
+      <b>   {1}</b>
+
+  webdl:
+    name: "ウェブDL"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **ウェブDL**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **URLからHTMLコードを取得**
+          `{0}webdl` (URL)</blockquote>
+      <b>   {1}</b>
+
+  webshot:
+    name: "ウェブショット"
+    category: "ユーティリティ 🔧"
+    help: |
+      <blockquote>コマンドヘルプ **ウェブショット** </blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **URLからウェブスクリーンショットを取得**
+          `{0}webss` (デバイス) (URL)
+        **デバイスのリスト**
+          `hp`
+          `web`
+          `tablet`</blockquote>
+      <b>   {1}</b>
+
+  writer:
+    name: "書き込み"
+    category: "メディア 🎨"
+    help: |
+      <blockquote>コマンドヘルプ **書き込み**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **書き込みメッセージを作成**
+          `{0}write` (メッセージへの返信)</blockquote>
+      <b>   {1}</b>
+  
+  language:
+    name: "言語"
+    category: "システム ⚙️"
+    help: |
+      <blockquote>コマンドヘルプ **言語**</blockquote>
+      <blockquote expandable>--**基本コマンド**--
+        **ユーザーボットの言語を設定**
+          `{0}ublang`</blockquote>
+      <b>   {1}</b>
+  vip:
+    name: "VIP"
+    category: "支払い 💳"
+    help: |
+        <blockquote>**VIPコマンドヘルプ**</blockquote>
+        <blockquote expandable>--**基本コマンド**--
+            **VIP支払いを作成**
+            `{0}getvip` (チャットID) (価格)
+            **VIPメンバーを確認**
+            `{0}cekmemvip` (ユーザー名) (チャットID)
+
+            **注記**:
+            この機能を使用するには、まずSaweriaにログインしてください。</blockquote>
+        <b>   {1}</b>
+
+vip_valid: |
+  {0}**形式が間違っています!**
+
+  **形式を使用:** `{1} チャットID 価格`
+  **例:** `{1} -100398394983 15000`
+
+  **複数のチャネルがある場合は区切り文字を使用** `,`
+  **例:** `{1} -100398394983,-100123456789 15000`
+
+  **注意:**
+  • VIPチャンネル/グループの管理者であることを確認してください
+  • 価格はすべてのチャンネルに適用されます
+  • チャットIDをスペースなしでカンマで区切ります
+
+vip_ch_notvalid: "{0}**以下のチャネルは無効です:**\n{1}"
+vip_notvalid_all: "{0}**支払いリンクを作成する有効なチャネルが見つかりませんでした!**"
+vip_cekmem_valid: |
+  {0}**形式が間違っています!**
+
+  **使用:**
+  • `{1} (メッセージに返信) チャットID_VIP`
+  • `{1} ユーザーID/ユーザー名 チャットID_VIP`
+
+  **例:**
+  • `{1} -100123456789` (ユーザーメッセージに返信)
+  • `{1} 123456789 -100123456789`
+  • `{1} @username -100123456789`
+
+uservip_ischannel: |
+  {0}**ユーザーはVIPメンバーです!**
+
+  **ユーザー:** {1}
+  **チャンネル:** {2}
+  **ステータス:** VIPとしてアクティブ
+
+  **アクセス権:**
+  • VIPサブスクリプション
+  • チャンネルにまだ在籍中
+
+vipmem_getlink: |
+  {0}**ユーザーはVIPですが退出しました!**
+
+  **ユーザー:** {1}
+  **チャンネル:** {2}
+  **ステータス:** 登録済みVIP、チャンネルから退出
+
+  **{3} 新しい招待リンク:**
+  `{4}`
+
+  **{5}注意:**
+  • リンクは1回のみ使用可能
+  • このリンクをユーザーに渡してください
+  • このユーザー専用に作成されたリンク
+
+vipmem_notmem: |
+  {0}**ユーザーはVIPメンバーではありません!**
+
+  **ユーザー:** {1}
+  **チャンネル:** {2}
+  **ステータス:** VIPとして登録されていません
+
+inline_vip:
+  msg_pay: |
+      **💳 VIP支払い**
+          
+      **💰 金額:** {0}
+      **• {1}**
+      
+      **📋 チャンネル詳細:**
+
+  msg_detail: |
+
+      **📊 取引情報:**
+      • **取引ID:** `{0}`
+      • **時間:** {1}
+      • **有効期限:** {2} ({3})
+      
+      **📱 支払い方法:**
+      1. 上記のQRISをスキャン
+      2. 正確な金額を支払う
+      3. 自動確認を待つ
+      
+      ✅ 支払いは自動的に検証されます。
+      **当サービスのご利用ありがとうございます!** 🙏
+
+  msg_timeout: |
+      {0} **支払い時間切れ**
+
+      取引 `{1}` はキャンセルされました。
+      続けるには新しい取引を作成してください。
+
+  msg_sukses: |
+      **✅ 支払い成功**
+
+      **📦 {0}**
+      **💰 金額:** {1}
+      **📝 取引ID:** `{2}`
+      **⏰ 時間:** {3}
+
+      **🔗 あなたのVIPリンク:**
+
+  msg_sukses2: |
+
+      **📌 指示:**
+      1. 参加するには上記のリンクをクリック
+      2. リンクは1回のみ使用可能
+      **VIPのご購読ありがとうございます!** 🎉
+"web_title_docs": "ドキュメント"
+"web_title_features": "機能設定"
+"web_title_langs": "言語"
+"web_btn_back": "⬅️ 戻る"
+"web_loading": "読み込み中..."
+"web_nav_docs": "ドキュメント"
+"web_nav_feat": "機能"
+"web_nav_lang": "言語"
+"web_feat_note": "autobcとautofwの場合は、まずコマンドヘルプに従ってメッセージやリンクを追加してください。<br><br>グループログの場合、以前にログを有効にしたことがない場合は、Telegramのコマンドから直接有効にしてください。"
+"web_feat_gruplog_warn": "Telegramでコマンド「.logs on」を使用してグループログを有効にしてください！"
+"web_nav_buy": "購入"
+policy_trial: |
+  <blockquote expandable>
+  🎟️ **無料トライアル ユーザーボット**
+
+  🔹 このトライアルは、当社のユーザーボットの機能を試してみたい方のために特別に作成されています。
+  ⏰ **有効期間: 12時間**
+  なぜ12時間だけなのか？
+  ➡️ **悪用やアカウント盗難を防ぐ**ため、トライアルは安全を保つように制限されています。
+
+  ⚠️ **免責事項 / 警告:**
+  このトライアルの使用中にアカウントがTelegramから制限または禁止された場合、当社は**一切の責任を負いません**。
+  賢くご利用ください ⚡
+
+  このトライアルを続けますか？
+  </blockquote>

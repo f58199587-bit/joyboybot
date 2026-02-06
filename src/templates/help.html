@@ -1,0 +1,2877 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NavyUbot Mini App</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <style>
+        :root {
+            
+            --bg-color: #0b0c15;
+            --card-bg: rgba(22, 23, 34, 0.75); 
+            --text-color: #e0e6ed;
+            --text-sec: #94a3b8;
+            --accent: #6366f1;
+            --accent-glow: rgba(99, 102, 241, 0.4);
+            --border: rgba(255, 255, 255, 0.1);
+            --nav-bg: rgba(11, 12, 21, 0.95);
+            --toggle-bg: #334155;
+            --success: #10b981;
+            --error: #ef4444;
+            --input-bg: rgba(0, 0, 0, 0.3);
+        }
+
+        [data-theme="light"] {
+            --bg-color: #f8fafc;
+            --card-bg: rgba(255, 255, 255, 0.85);
+            --text-color: #1e293b;
+            --text-sec: #64748b;
+            --accent: #4f46e5;
+            --accent-glow: rgba(79, 70, 229, 0.2);
+            --border: rgba(0, 0, 0, 0.08);
+            --nav-bg: rgba(255, 255, 255, 0.95);
+            --toggle-bg: #cbd5e1;
+            --input-bg: rgba(0, 0, 0, 0.05);
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            margin: 0; padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+            background-color: var(--bg-color);
+            
+            background-image: url('/assets/deep-space.webp'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--text-color);
+            overflow: hidden;
+            height: 100vh;
+            display: flex; flex-direction: column;
+            transition: color 0.3s;
+        }
+
+        
+        #meteor-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
+
+        
+        .app-header {
+            z-index: 20; display: flex; align-items: center; justify-content: space-between;
+            padding: 15px 20px; 
+            background: var(--nav-bg);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border);
+        }
+        .brand { display: flex; align-items: center; gap: 12px; }
+        .bot-logo {
+            width: 40px; height: 40px; border-radius: 12px; object-fit: cover;
+            box-shadow: 0 0 15px var(--accent-glow);
+        }
+        .brand-text h2 { margin: 0; font-size: 16px; font-weight: 700; }
+        .brand-text span { font-size: 11px; color: var(--text-sec); }
+        .theme-toggle { background: transparent; border: none; font-size: 20px; cursor: pointer; color: var(--text-color); }
+
+        
+        .main-container { flex: 1; position: relative; overflow: hidden; z-index: 10; }
+        .page {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            overflow-y: auto; padding: 20px; padding-bottom: 100px;
+            opacity: 0; transform: translateX(20px); pointer-events: none;
+            transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .page.active { opacity: 1; transform: translateX(0); pointer-events: auto; }
+
+        
+        .glass-card {
+            background: var(--card-bg); border: 1px solid var(--border);
+            backdrop-filter: blur(12px); border-radius: 16px;
+            padding: 20px; margin-bottom: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .form-input, .form-textarea, .form-select {
+            width: 100%; padding: 12px; margin-bottom: 10px;
+            background: var(--input-bg); border: 1px solid var(--border);
+            border-radius: 10px; color: var(--text-color); font-size: 14px;
+            outline: none; transition: 0.2s;
+        }
+        .form-input:focus { border-color: var(--accent); }
+
+        .action-btn {
+            width: 100%; padding: 12px; border-radius: 10px; border: none;
+            background: var(--accent); color: white; font-weight: 600; cursor: pointer;
+            box-shadow: 0 4px 10px var(--accent-glow);
+        }
+        .action-btn:active { transform: scale(0.98); }
+        .action-btn.danger { background: var(--error); box-shadow: none; }
+        .action-btn.secondary { background: transparent; border: 1px solid var(--border); color: var(--text-color); box-shadow: none; }
+
+        
+        .plan-tabs {
+            display: flex; gap: 8px; margin-bottom: 20px;
+            background: rgba(0,0,0,0.2); padding: 5px; border-radius: 16px;
+            border: 1px solid var(--border);
+        }
+        .plan-tab {
+            flex: 1; padding: 10px; text-align: center; cursor: pointer;
+            border-radius: 12px; font-weight: 600; font-size: 13px;
+            transition: 0.2s; color: var(--text-sec);
+        }
+        .plan-tab.active { 
+            background: var(--accent); color: white; 
+            box-shadow: 0 4px 10px var(--accent-glow);
+        }
+        
+        
+        .grid-menu { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .grid-item {
+            background: var(--card-bg); border: 1px solid var(--border);
+            padding: 15px; border-radius: 12px; text-align: center; cursor: pointer;
+            font-weight: 600; font-size: 14px; transition: 0.2s;
+        }
+        .grid-item:active { transform: scale(0.95); background: var(--accent); }
+
+        .module-item {
+            background: var(--card-bg); border: 1px solid var(--border);
+            border-radius: 12px; margin-bottom: 10px; overflow: hidden;
+        }
+        .mod-head {
+            padding: 15px; font-weight: 600; display: flex; justify-content: space-between;
+            background: rgba(255,255,255,0.02); cursor: pointer;
+        }
+        .mod-body {
+            padding: 15px; display: none; font-size: 13px; line-height: 1.6;
+            border-top: 1px solid var(--border); color: var(--text-sec);
+        }
+
+        
+        .feature-tabs-wrapper {
+            display: flex; overflow-x: auto; gap: 10px; margin-bottom: 20px;
+            padding-bottom: 5px; scrollbar-width: none;
+        }
+        .feature-tab-btn {
+            background: var(--card-bg); border: 1px solid var(--border);
+            color: var(--text-sec); padding: 8px 16px; border-radius: 20px;
+            font-size: 13px; font-weight: 600; white-space: nowrap; cursor: pointer;
+        }
+        .feature-tab-btn.active {
+            background: var(--accent); color: white; border-color: var(--accent);
+            box-shadow: 0 4px 12px var(--accent-glow);
+        }
+        .feature-content { display: none; animation: fadeIn 0.3s; }
+        .feature-content.active { display: block; }
+
+        
+        .list-item {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 12px; border-bottom: 1px solid var(--border); font-size: 14px;
+        }
+        .list-item:last-child { border-bottom: none; }
+        .switch { position: relative; display: inline-block; width: 44px; height: 24px; }
+        .switch input { opacity: 0; width: 0; height: 0; }
+        .slider {
+            position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0;
+            background-color: var(--toggle-bg); transition: .3s; border-radius: 34px;
+        }
+        .slider:before {
+            position: absolute; content: ""; height: 18px; width: 18px;
+            left: 3px; bottom: 3px; background-color: white; transition: .3s; border-radius: 50%;
+        }
+        input:checked + .slider { background-color: var(--accent); }
+        input:checked + .slider:before { transform: translateX(20px); }
+
+        
+        .lang-item {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 15px; border-bottom: 1px solid var(--border); cursor: pointer;
+        }
+        .lang-item.selected { background: rgba(99, 102, 241, 0.1); }
+        .lang-check { color: var(--accent); opacity: 0; }
+        .lang-item.selected .lang-check { opacity: 1; }
+
+        
+        .chat-container {
+            display: flex; flex-direction: column; height: 350px;
+            background: var(--input-bg); border-radius: 12px; border: 1px solid var(--border);
+            overflow: hidden; margin-bottom: 15px;
+        }
+        .chat-history {
+            flex: 1; overflow-y: auto; padding: 15px; display: flex; flex-direction: column; gap: 10px;
+        }
+        .chat-bubble {
+            max-width: 85%; padding: 10px 14px; border-radius: 12px; font-size: 13px; line-height: 1.4;
+            word-wrap: break-word;
+        }
+        .chat-user { align-self: flex-end; background: var(--accent); color: white; border-bottom-right-radius: 2px; }
+        .chat-bot { align-self: flex-start; background: var(--card-bg); border: 1px solid var(--border); border-bottom-left-radius: 2px; }
+        .chat-input-area {
+            display: flex; padding: 10px; background: var(--card-bg); border-top: 1px solid var(--border); gap: 10px;
+        }
+        .chat-input-area textarea {
+            overflow-y: auto;
+            line-height: 1.4;
+        }
+
+        .chat-input-area textarea::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .chat-input-area textarea::-webkit-scrollbar-thumb {
+            background: var(--border);
+            border-radius: 2px;
+        }
+        .action-btn.secondary:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        
+        .chat-bubble div[style*="font-size:9px"] {
+            opacity: 0.6;
+        }
+
+        
+        .price-display {
+            font-size: 24px; font-weight: 800; color: var(--accent);
+            text-align: center; margin: 20px 0;
+        }
+        .qty-control { display: flex; gap: 10px; align-items: center; }
+        .qty-btn { width: 40px; height: 40px; background: var(--input-bg); border: 1px solid var(--border); color: var(--text-color); border-radius: 8px; cursor: pointer; }
+
+        
+        .navbar {
+            z-index: 100; background: var(--nav-bg); 
+            backdrop-filter: blur(20px); border-top: 1px solid var(--border); 
+            display: flex; justify-content: space-around;
+            padding: 10px 0; position: fixed; bottom: 0; left: 0; right: 0;
+            padding-bottom: calc(10px + env(safe-area-inset-bottom));
+        }
+        .nav-item {
+            display: flex; flex-direction: column; align-items: center;
+            color: var(--text-sec); font-size: 10px; gap: 5px;
+            cursor: pointer; transition: 0.2s; width: 25%; font-weight: 500;
+        }
+        .nav-item.active { color: var(--accent); }
+        .nav-icon { font-size: 20px; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        .loader { text-align: center; padding: 20px; font-size: 12px; color: var(--text-sec); }
+        
+        .error-message {
+            text-align: center; color: var(--error); padding: 30px 10px;
+            background: rgba(239, 68, 68, 0.1); border-radius: 12px;
+            border: 1px solid var(--error);
+        }
+        .ai-image-item {
+            transition: transform 0.2s;
+        }
+        .ai-image-item:hover {
+            transform: scale(1.03);
+        }
+
+        .ai-image-item img {
+            cursor: pointer;
+        }
+
+        
+        .ai-image-item button:hover {
+            opacity: 0.9;
+        }
+
+        
+        @media (max-width: 480px) {
+            #ai-images-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+        }
+        .religi-subtab, .primbon-subtab {
+            display: none;
+            animation: fadeIn 0.3s;
+        }
+
+        .religi-subtab.active, .primbon-subtab.active {
+            display: block;
+        }
+
+        
+        audio {
+            border-radius: 10px;
+            background: var(--input-bg);
+        }
+
+        audio::-webkit-media-controls-panel {
+            background: var(--input-bg);
+        }
+
+        audio::-webkit-media-controls-play-button,
+        audio::-webkit-media-controls-volume-slider {
+            filter: invert(1);
+        }
+
+        
+        .grid-surah {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 5px;
+            margin-top: 10px;
+        }
+
+        .surah-item {
+            padding: 8px;
+            background: rgba(0,0,0,0.1);
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .surah-item:hover {
+            background: rgba(99, 102, 241, 0.2);
+        }
+
+        
+        @media (max-width: 480px) {
+            .grid-surah {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        .toggle-controls {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .toggle-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 5px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .toggle-row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 5px;
+        }
+
+        .toggle-item {
+            flex: 1;
+            background: rgba(0,0,0,0.1);
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+        }
+
+        .toggle-note {
+            font-size: 11px;
+            color: var(--text-sec);
+            margin-top: 5px;
+            margin-bottom: 0;
+        }
+
+        .ai-model-btn {
+            padding: 8px 5px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 11px;
+        }
+
+        .ai-model-btn.active {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+            box-shadow: 0 2px 8px var(--accent-glow);
+        }
+
+        .ai-model-btn:hover:not(.active) {
+            background: rgba(255,255,255,0.05);
+        }
+
+        .ai-model-btn i {
+            display: block;
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+        .voice-option {
+            padding: 10px;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .voice-option.active {
+            background: var(--accent);
+            color: white;
+            border-color: var(--accent);
+        }
+
+        .voice-emoji {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .voice-name {
+            font-size: 11px;
+            font-weight: bold;
+        }
+        @media (max-width: 480px) {
+            .ai-model-btn {
+                font-size: 10px;
+                padding: 6px 3px;
+            }
+            
+            .ai-model-btn i {
+                font-size: 12px;
+            }
+            
+            #voice-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="meteor-canvas"></canvas>
+
+    <!-- LOGIN MODAL -->
+    <div id="login-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:9999; justify-content:center; align-items:center;">
+        <div class="glass-card" style="width:80%; text-align:center;">
+            <h3>Login</h3>
+            <p>Masukkan ID Telegram Anda.</p>
+            <input type="number" id="manual-user-id" class="form-input" placeholder="ID User">
+            <button class="action-btn" onclick="manualLogin()">Masuk</button>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <div class="app-header">
+        <div class="brand">
+            <img src="/assets/LOGO_BOT.jpg" class="bot-logo" onerror="this.src='https://via.placeholder.com/40'">
+            <div class="brand-text">
+                <h2 id="page-title">Fitur</h2>
+                <span id="display-user-id">ID: ...</span>
+            </div>
+        </div>
+        <button id="theme-btn" class="theme-toggle" onclick="toggleTheme()">🌙</button>
+    </div>
+
+    <div class="main-container">
+        
+        <!-- PAGE 0: DOCS -->
+        <div id="page-0" class="page">
+             <div id="loader-0" class="loader">Please wait...</div>
+             
+             <!-- Plan Filter -->
+             <div class="plan-tabs">
+                <div class="plan-tab active" onclick="filterDocs('lite')">Lite</div>
+                <div class="plan-tab" onclick="filterDocs('basic')">Basic</div>
+                <div class="plan-tab" onclick="filterDocs('pro')">Pro</div>
+            </div>
+
+             <div id="docs-content" style="display:none;">
+                 <div id="category-list" class="grid-menu"></div>
+                 <div id="module-view" style="display:none;">
+                    <button id="btn-back-cat" class="action-btn secondary" onclick="backToCategories()" style="margin-bottom:15px;">⬅ Kembali</button>
+                    <div id="module-list"></div>
+                 </div>
+             </div>
+        </div>
+
+        <!-- PAGE 1: FEATURES (LUXURY TABS) -->
+        <div id="page-1" class="page active">
+            
+            <div id="feature-error" class="error-message" style="display:none;"></div>
+
+            <div id="feature-container">
+                <div class="feature-tabs-wrapper">
+                    <div class="feature-tab-btn active" onclick="switchFeatureTab('autoreply')">Auto Reply</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('clone')">Clone Akun</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('pmpermit')">PM Permit</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('gruplogs')">Logs</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('autoread')">Auto Read</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('afk')">AFK</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('autobc')">Auto Broadcast</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('autofw')">Auto Forward</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('ai')">Chat AI</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('ai_image')">AI Image</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('ai_audio')">AI Audio</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('religi')">Religi</div>
+                    <div class="feature-tab-btn" onclick="switchFeatureTab('primbon')">Primbon</div>
+                </div>
+
+                <!-- TAB: AUTO REPLY -->
+                <div id="feat-autoreply" class="feature-content active">
+                    <div class="glass-card">
+                        <div class="list-item">
+                            <span>Auto Reply (Clone)</span>
+                            <label class="switch"><input type="checkbox" id="sw-autorep" onchange="toggleSimpleFeat('autorep')"><span class="slider"></span></label>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="feat-clone" class="feature-content">
+                    <div class="glass-card">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                            <span style="font-weight:bold;">Clone Akun</span>
+                            <label class="switch">
+                                <input type="checkbox" id="sw-clone" onchange="toggleClone()">
+                                <span class="slider"></span>
+                            </label>
+                        </div>
+                        
+                        <div id="clone-form" style="display:none;">
+                            <div style="margin-bottom:15px;">
+                                <label style="font-size:13px; font-weight:bold;">Username Target</label>
+                                <input type="text" id="clone-username" class="form-input" placeholder="@username atau username tanpa @">
+                                <p style="font-size:11px; color:var(--text-sec); margin-top:5px;">
+                                    Masukkan username akun yang ingin di-clone
+                                </p>
+                            </div>
+                            
+                            <div style="display:flex; gap:10px;">
+                                <button class="action-btn" onclick="executeClone()" id="btn-clone">
+                                    <i class="fa fa-copy"></i> Clone Sekarang
+                                </button>
+                                <button class="action-btn secondary" onclick="restoreClone()" id="btn-restore">
+                                    <i class="fa fa-undo"></i> Restore
+                                </button>
+                            </div>
+                            
+                            <div id="clone-status" style="margin-top:15px; padding:10px; background:rgba(0,0,0,0.2); border-radius:8px; display:none;">
+                                <p style="margin:0; font-size:12px;" id="clone-status-text"></p>
+                            </div>
+                        </div>
+                        
+                        <div id="clone-info" style="margin-top:10px; font-size:12px; color:var(--text-sec);">
+                            <p><i class="fa fa-info-circle"></i> Fitur clone akan menyalin:</p>
+                            <ul style="margin:5px 0; padding-left:20px;">
+                                <li>Nama & Bio</li>
+                                <li>Foto profil</li>
+                                <li>Premium status (emoji, warna)</li>
+                            </ul>
+                            <p><i class="fa fa-warning"></i> Data asli akan disimpan untuk restore.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: PM PERMIT (ENHANCED) -->
+                <div id="feat-pmpermit" class="feature-content">
+                    <div class="glass-card">
+                        <div class="list-item">
+                            <span>PMPermit Status</span>
+                            <label class="switch"><input type="checkbox" id="sw-pmpermit" onchange="togglePMAction('toggle')"><span class="slider"></span></label>
+                        </div>
+                        <div class="list-item">
+                            <span>Auto Approve</span>
+                            <label class="switch"><input type="checkbox" id="sw-pmautook" onchange="togglePMAction('toggle_autook')"><span class="slider"></span></label>
+                        </div>
+                        <div class="list-item">
+                            <span>Inline Button</span>
+                            <label class="switch"><input type="checkbox" id="sw-pminline" onchange="togglePMAction('toggle_inline')"><span class="slider"></span></label>
+                        </div>
+                    </div>
+
+                    <div class="glass-card">
+                        <h4>Pesan PM</h4>
+                        <textarea id="pm-text" class="form-textarea" placeholder="Pesan balasan otomatis..."></textarea>
+                        <div style="display:flex; gap:10px;">
+                            <button class="action-btn" onclick="setPMText()">Simpan</button>
+                            <button class="action-btn danger" onclick="resetPMText()">Reset</button>
+                        </div>
+                    </div>
+
+                    <div class="glass-card">
+                        <h4>Limit Warn</h4>
+                        <div style="display:flex; gap:10px; align-items:center;">
+                            <input type="number" id="pm-warn" class="form-input" style="margin-bottom:0;" placeholder="5">
+                            <button class="action-btn" style="width:auto;" onclick="setPMWarn()">Set</button>
+                            <button class="action-btn danger" style="width:auto;" onclick="resetPMWarn()">Reset</button>
+                        </div>
+                    </div>
+
+                    <div class="glass-card">
+                        <h4>Force Subscribe (Channel)</h4>
+                        <input type="text" id="pm-fsub" class="form-input" placeholder="@channelusername">
+                        <div style="display:flex; gap:10px;">
+                            <button class="action-btn" onclick="setPMFsub()">Simpan</button>
+                            <button class="action-btn danger" onclick="resetPMFsub()">Hapus</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: GROUP LOGS -->
+                <div id="feat-gruplogs" class="feature-content">
+                    <div class="glass-card">
+                        <div class="list-item">
+                            <span>Group Logs</span>
+                            <label class="switch"><input type="checkbox" id="sw-gruplog" onchange="toggleGrupLog()"><span class="slider"></span></label>
+                        </div>
+                        <!-- Chat Container for Logs Result -->
+                        <div id="gruplog-result-container" class="chat-container" style="display:none; height:auto; margin-top:10px;">
+                            <div id="gruplog-chat-history" class="chat-history" style="padding:10px;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: AUTO READ -->
+                <div id="feat-autoread" class="feature-content">
+                    <div class="glass-card">
+                        <div class="list-item">
+                            <span>All (Semua)</span>
+                            <label class="switch"><input type="checkbox" id="sw-autoread_all" onchange="toggleSimpleFeat('autoread_all')"><span class="slider"></span></label>
+                        </div>
+                        <div class="list-item">
+                            <span>Private Messages</span>
+                            <label class="switch"><input type="checkbox" id="sw-autoread_pm" onchange="toggleSimpleFeat('autoread_pm')"><span class="slider"></span></label>
+                        </div>
+                        <div class="list-item">
+                            <span>Groups</span>
+                            <label class="switch"><input type="checkbox" id="sw-autoread_gc" onchange="toggleSimpleFeat('autoread_gc')"><span class="slider"></span></label>
+                        </div>
+                        <div class="list-item">
+                            <span>Channels</span>
+                            <label class="switch"><input type="checkbox" id="sw-autoread_ch" onchange="toggleSimpleFeat('autoread_ch')"><span class="slider"></span></label>
+                        </div>
+                        <div class="list-item">
+                            <span>Bots</span>
+                            <label class="switch"><input type="checkbox" id="sw-autoread_bot" onchange="toggleSimpleFeat('autoread_bot')"><span class="slider"></span></label>
+                        </div>
+                        <div class="list-item">
+                            <span>Mentions</span>
+                            <label class="switch"><input type="checkbox" id="sw-autoread_mention" onchange="toggleSimpleFeat('autoread_mention')"><span class="slider"></span></label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: AFK -->
+                <div id="feat-afk" class="feature-content">
+                    <div class="glass-card">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                            <span style="font-weight:bold;">Status AFK</span>
+                            <label class="switch"><input type="checkbox" id="sw-afk" onchange="toggleAFK()"><span class="slider"></span></label>
+                        </div>
+                        <textarea id="afk-reason" class="form-textarea" placeholder="Masukkan alasan AFK..."></textarea>
+                        <p style="font-size:11px; color:var(--text-sec);">Isi alasan sebelum mengaktifkan.</p>
+                    </div>
+                </div>
+
+                <!-- TAB: AUTO BROADCAST -->
+                <div id="feat-autobc" class="feature-content">
+                    <div class="glass-card">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                            <span style="font-weight:bold;">Auto Broadcast</span>
+                            <label class="switch"><input type="checkbox" id="sw-autobc" onchange="toggleAutoBC()"><span class="slider"></span></label>
+                        </div>
+                        <textarea id="autobc-text" class="form-textarea" placeholder="Tulis pesan broadcast baru..."></textarea>
+                        <button class="action-btn" onclick="addAutoBC()">Tambah Pesan</button>
+                    </div>
+
+                    <div class="glass-card">
+                        <h4 style="margin-top:0;">Daftar Pesan</h4>
+                        <div id="autobc-list">
+                            <p class="loader">Memuat daftar...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: AUTO FORWARD -->
+                <div id="feat-autofw" class="feature-content">
+                    <div class="glass-card">
+                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                            <span style="font-weight:bold;">Auto Forward</span>
+                            <label class="switch"><input type="checkbox" id="sw-autofw" onchange="toggleAutoFW()"><span class="slider"></span></label>
+                        </div>
+                        <input type="text" id="autofw-link" class="form-input" placeholder="Link Pesan (t.me/c/...)">
+                        <button class="action-btn" onclick="setAutoFW()">Set Link</button>
+                    </div>
+                    <div class="glass-card">
+                        <p style="font-size:13px; margin:0;">Current Link:</p>
+                        <code id="current-autofw-link" style="display:block; word-break:break-all; color:var(--accent); margin-top:5px;">None</code>
+                    </div>
+                </div>
+
+                <!-- TAB: CHAT AI -->
+                <div id="feat-ai" class="feature-content">
+                    <div class="glass-card" style="padding:10px;">
+                        <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+                            <select id="ai-model" class="form-select" style="margin-bottom:0; flex: 1;">
+                                <option value="chatgpt">ChatGPT</option>
+                                <option value="gemini">Gemini</option>
+                                <option value="blackbox">Blackbox</option>
+                                <option value="deepseek">DeepSeek</option>
+                                <option value="metaai">MetaAI</option>
+                                <option value="bing">Bing Chat</option>
+                            </select>
+                            <button class="action-btn secondary" id="btn-clear-ai-chat" style="width: auto; padding: 0 15px;">
+                                <i class="fa fa-trash"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="chat-container">
+                            <div id="ai-chat-history" class="chat-history">
+                                <div class="chat-bubble chat-bot" style="background: var(--accent); color: white; text-align: center;">
+                                    <i class="fa fa-robot"></i> Pilih model AI dan mulai chat
+                                </div>
+                            </div>
+                            <div class="chat-input-area">
+                                <textarea id="ai-input" class="form-input" style="margin:0; resize:none; min-height:40px; max-height:120px;" placeholder="Tanya sesuatu..." rows="1"></textarea>
+                                <button class="action-btn" style="width:auto;" onclick="sendAIChat()">
+                                    <i class="fa fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 10px; text-align: center;">
+                            <button class="action-btn secondary" onclick="resetAIChat()" style="width: auto; padding: 5px 15px; font-size: 11px;">
+                                <i class="fa fa-broom"></i> Clear All Chats
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="feat-ai_image" class="feature-content">
+                    <div class="glass-card">
+                        <h4 style="margin-top:0;">AI Image Generator</h4>
+                        <p style="font-size:12px; color:var(--text-sec); margin-bottom:15px;">
+                            Pilih model AI untuk generate gambar
+                        </p>
+                        
+                        <!-- Model Selection -->
+                        <div style="margin-bottom:15px;">
+                            <label style="font-size:12px; font-weight:bold; color:var(--text-sec);">Pilih Model:</label>
+                            <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap:5px; margin-top:5px;">
+                                <div class="ai-model-btn active" data-model="bing" onclick="selectAIModel('bing')">
+                                    <i class="fa fa-microsoft"></i>
+                                    <span>Bing AI</span>
+                                </div>
+                                <div class="ai-model-btn" data-model="cai" onclick="selectAIModel('cai')">
+                                    <i class="fa fa-robot"></i>
+                                    <span>CharacterAI</span>
+                                </div>
+                                <div class="ai-model-btn" data-model="blackbox" onclick="selectAIModel('blackbox')">
+                                    <i class="fa fa-box"></i>
+                                    <span>BlackBox</span>
+                                </div>
+                                <div class="ai-model-btn" data-model="realistic" onclick="selectAIModel('realistic')">
+                                    <i class="fa fa-image"></i>
+                                    <span>Realistic</span>
+                                </div>
+                                <div class="ai-model-btn" data-model="startnest" onclick="selectAIModel('startnest')">
+                                    <i class="fa fa-star"></i>
+                                    <span>Startnest</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Model Info -->
+                        <div id="model-info" style="margin-bottom:15px; padding:10px; background:rgba(0,0,0,0.2); border-radius:8px; font-size:11px;">
+                            <div style="display:flex; align-items:center; gap:5px;">
+                                <i class="fa fa-info-circle" style="color:var(--accent);"></i>
+                                <span id="current-model-info">Bing AI - Generate 4 gambar berkualitas tinggi</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Prompt Input -->
+                        <div style="margin-bottom:15px;">
+                            <textarea 
+                                id="ai-image-prompt" 
+                                class="form-textarea" 
+                                placeholder="Deskripsikan gambar yang ingin dibuat... (contoh: 'a cute cat wearing sunglasses on the beach')"
+                                rows="3"
+                            ></textarea>
+                        </div>
+                        
+                        <!-- Generate Button -->
+                        <button class="action-btn" onclick="generateAIImage()" id="btn-generate-ai-image">
+                            <i class="fa fa-magic"></i> Generate Image
+                        </button>
+                        
+                        <!-- Loading Indicator -->
+                        <div id="ai-image-loading" style="display:none; text-align:center; padding:20px;">
+                            <div style="display:inline-block; padding:10px 20px; background:var(--card-bg); border-radius:10px;">
+                                <i class="fa fa-spinner fa-spin" style="margin-right:10px;"></i>
+                            </div>
+                        </div>
+                        
+                        <!-- Results Container -->
+                        <div id="ai-image-results" style="margin-top:20px; display:none;">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                                <h5 style="margin:0;">Hasil Generate</h5>
+                                <button class="action-btn secondary" onclick="clearAIImages()" style="width:auto; padding:5px 10px;">
+                                    <i class="fa fa-trash"></i> Clear
+                                </button>
+                            </div>
+                            <div id="ai-images-grid" style="display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:10px;"></div>
+                        </div>
+                        
+                        <!-- Error Message -->
+                        <div id="ai-image-error" style="display:none; margin-top:15px; padding:10px; background:rgba(239,68,68,0.1); border-radius:8px; border:1px solid var(--error);">
+                            <p style="margin:0; color:var(--error); font-size:12px;" id="ai-image-error-text"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="feat-ai_audio" class="feature-content">
+                    <div class="glass-card" style="padding:10px;">
+                        <!-- Voice Selection -->
+                        <div style="margin-bottom:15px;">
+                            <label style="font-size:12px; font-weight:bold; color:var(--text-sec);">Pilih Suara:</label>
+                            <div id="ai-voice-grid" style="display:grid; grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); gap:5px; margin-top:5px;"></div>
+                        </div>
+                        
+                        <!-- Chat Container -->
+                        <div class="chat-container">
+                            <div id="ai-audio-chat-history" class="chat-history">
+                                <div class="chat-bubble chat-bot" style="background: var(--accent); color: white; text-align: center;">
+                                    <i class="fa fa-volume-up"></i> AI Audio Chat<br>
+                                    <small>Ketik pesan Anda dan AI akan merespons dengan audio</small>
+                                </div>
+                            </div>
+                            <div class="chat-input-area">
+                                <input type="text" id="ai-audio-input" class="form-input" style="margin:0;" placeholder="Ketik pesan untuk AI...">
+                                <button class="action-btn" style="width:auto;" onclick="sendAudioChat()">
+                                    <i class="fa fa-paper-plane"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Current Audio Response -->
+                        <div id="current-audio-response" style="margin-top:10px; display:none;">
+                            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;">
+                                <span style="font-size:12px; font-weight:bold;">Respons Audio:</span>
+                                <button class="action-btn secondary" onclick="clearCurrentAudio()" style="width:auto; padding:3px 8px; font-size:10px;">
+                                    <i class="fa fa-times"></i>
+                                </button>
+                            </div>
+                            <div id="ai-audio-player"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB: TOOLS -->
+                <div id="feat-religi" class="feature-content">
+                    <div class="glass-card">
+                        <h4 style="margin-top:0;">Pencarian Religi</h4>
+                        
+                        <!-- Tabs untuk pilihan fitur -->
+                        <div style="display:flex; gap:10px; margin-bottom:15px;">
+                            <button class="feature-tab-btn active" style="flex:1;" onclick="switchReligiTab('quran')">Al-Qur'an</button>
+                            <button class="feature-tab-btn" style="flex:1;" onclick="switchReligiTab('alkitab')">Alkitab</button>
+                        </div>
+                        
+                        <!-- Sub-tab: AL-QUR'AN -->
+                        <div id="religi-quran" class="religi-subtab active">
+                            <div style="margin-bottom:15px; background:var(--card-bg); padding:10px; border-radius:10px; border:1px solid var(--border);">
+                                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;">
+                                    <span style="font-size:13px; font-weight:bold;">Tampilkan:</span>
+                                </div>
+                                <div style="display:flex; gap:10px;">
+                                    <div class="list-item" style="flex:1; border:none; padding:8px;">
+                                        <span>Teks Latin</span>
+                                        <label class="switch">
+                                            <input type="checkbox" id="toggle-latin" checked onchange="toggleDisplaySetting('latin')">
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="list-item" style="flex:1; border:none; padding:8px;">
+                                        <span>Terjemahan</span>
+                                        <label class="switch">
+                                            <input type="checkbox" id="toggle-translation" checked onchange="toggleDisplaySetting('translation')">
+                                            <span class="slider"></span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <p style="font-size:11px; color:var(--text-sec); margin-top:5px; margin-bottom:0;">
+                                    <i class="fa fa-info-circle"></i> Nonaktifkan untuk fokus pada ayat suci
+                                </p>
+                            </div>
+                            
+                            <div class="chat-container" style="height:350px;">
+                                <div id="quran-chat-history" class="chat-history">
+                                    <div class="chat-bubble chat-bot">
+                                        <div style="text-align:center; padding:20px;">
+                                            <i class="fa fa-star" style="color:gold; font-size:24px;"></i><br>
+                                            <b style="font-size:16px;">Al-Qur'an Digital</b><br>
+                                            <small>Klik tombol di bawah untuk melihat daftar surah</small><br>
+                                            <div style="margin-top:15px; color:var(--accent);">
+                                                <i class="fa fa-info-circle"></i> 114 Surah tersedia dengan audio
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="chat-input-area" style="justify-content:center;">
+                                    <button class="action-btn" onclick="showAllSurah()" style="width:auto; padding:8px 20px;">
+                                        <i class="fa fa-list"></i> Lihat Daftar Surah
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Sub-tab: ALKITAB -->
+                        <div id="religi-alkitab" class="religi-subtab">
+                            <div class="chat-container" style="height:300px;">
+                                <div id="alkitab-chat-history" class="chat-history">
+                                    <div class="chat-bubble chat-bot">
+                                        <div style="text-align:center;">
+                                            <i class="fa fa-book" style="color:#4CAF50;"></i>
+                                            <b>Alkitab Digital</b><br>
+                                            <small>Masukkan kata kunci untuk mencari ayat</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="chat-input-area">
+                                    <input type="text" id="alkitab-input" class="form-input" style="margin:0;" placeholder="Cari ayat...">
+                                    <button class="action-btn" style="width:auto;" onclick="searchAlkitab()">
+                                        <i class="fa fa-search"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab: PRIMBON -->
+                <div id="feat-primbon" class="feature-content">
+                    <div class="glass-card">
+                        <h4 style="margin-top:0;">Primbon & Ramalan</h4>
+                        
+                        <!-- Tabs untuk pilihan fitur -->
+                        <div style="display:flex; gap:10px; margin-bottom:15px;">
+                            <button class="feature-tab-btn active" style="flex:1;" onclick="switchPrimbonTab('zodiak')">Zodiak</button>
+                            <button class="feature-tab-btn" style="flex:1;" onclick="switchPrimbonTab('tafsir')">Tafsir Mimpi</button>
+                        </div>
+                        
+                        <!-- Sub-tab: ZODIAK -->
+                        <div id="primbon-zodiak" class="primbon-subtab active">
+                            <div style="margin-bottom:15px;">
+                                <label style="font-size:12px; color:var(--text-sec);">Pilih Zodiak:</label>
+                                <select id="zodiak-select" class="form-select" onchange="getZodiakInfo()">
+                                    <option value="">-- Pilih Zodiak --</option>
+                                    <option value="aries">♈ Aries</option>
+                                    <option value="taurus">♉ Taurus</option>
+                                    <option value="gemini">♊ Gemini</option>
+                                    <option value="cancer">♋ Cancer</option>
+                                    <option value="leo">♌ Leo</option>
+                                    <option value="virgo">♍ Virgo</option>
+                                    <option value="libra">♎ Libra</option>
+                                    <option value="scorpio">♏ Scorpio</option>
+                                    <option value="sagittarius">♐ Sagittarius</option>
+                                    <option value="capricorn">♑ Capricorn</option>
+                                    <option value="aquarius">♒ Aquarius</option>
+                                    <option value="pisces">♓ Pisces</option>
+                                </select>
+                            </div>
+                            
+                            <div id="zodiak-result" class="glass-card" style="display:none; background:rgba(255,215,0,0.1); border:1px solid gold;">
+                                <div id="zodiak-content"></div>
+                            </div>
+                        </div>
+                        
+                        <!-- Sub-tab: TAFSIR MIMPI -->
+                        <div id="primbon-tafsir" class="primbon-subtab">
+                            <div class="chat-container" style="height:300px;">
+                                <div id="tafsir-chat-history" class="chat-history">
+                                    <div class="chat-bubble chat-bot">
+                                        <div style="text-align:center;">
+                                            <i class="fa fa-moon" style="color:#9C27B0;"></i>
+                                            <b>Tafsir Mimpi</b><br>
+                                            <small>Ceritakan mimpi anda untuk mendapatkan tafsiran</small>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="chat-input-area">
+                                    <input type="text" id="tafsir-input" class="form-input" style="margin:0;" placeholder="Deskripsi mimpi...">
+                                    <button class="action-btn" style="width:auto;" onclick="searchTafsir()">
+                                        <i class="fa fa-search"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PAGE 2: LANGS -->
+        <div id="page-2" class="page">
+            <div id="languages-list" class="glass-card" style="padding:0;"></div>
+        </div>
+
+        <!-- PAGE 3: BUY -->
+        <div id="page-3" class="page">
+            <div class="glass-card">
+                <div id="plan-description-box" style="font-size:13px; color:var(--text-sec); margin-bottom:15px; background:rgba(0,0,0,0.2); padding:10px; border-radius:10px;"></div>
+                
+                <div id="payment-form">
+                    <label style="font-size:13px; font-weight:bold;">Paket</label>
+                    <select id="plan-select" class="form-select" onchange="calcPrice()">
+                        <option value="lite">Lite</option>
+                        <option value="basic">Basic</option>
+                        <option value="is_pro">Pro</option>
+                    </select>
+
+                    <label style="font-size:13px; font-weight:bold;">Durasi (Bulan)</label>
+                    <div class="qty-control" style="margin-bottom:15px;">
+                        <button class="qty-btn" onclick="changeMonth(-1)">-</button>
+                        <input type="number" id="month-input" class="form-input" value="1" min="1" readonly style="text-align:center; margin:0;">
+                        <button class="qty-btn" onclick="changeMonth(1)">+</button>
+                    </div>
+                    
+                    <div style="border-top:1px dashed var(--border); padding-top:10px; font-size:13px;">
+                        <div style="display:flex; justify-content:space-between;">
+                            <span>Harga</span><span id="display-base-price">Rp 0</span>
+                        </div>
+                        <div style="display:flex; justify-content:space-between; color:var(--success);">
+                            <span>Diskon</span><span id="display-discount">- Rp 0</span>
+                        </div>
+                    </div>
+
+                    <div class="price-display" id="display-total">Rp 0</div>
+                    <button id="pay-btn" class="action-btn" onclick="createPayment()">Buat QRIS</button>
+                </div>
+
+                <div id="qris-container" style="display:none; text-align:center; margin-top:20px;">
+                    <div id="qrcode" style="background:white; padding:10px; display:inline-block; border-radius:10px;"></div>
+                    <p style="font-size:12px; margin-top:10px;">Scan QRIS di atas untuk membayar.</p>
+                    <button class="action-btn secondary" onclick="checkPaymentManual()">Cek Status</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="nav-item" onclick="switchPage(0)">
+            <i class="fa fa-book nav-icon"></i><span>Docs</span>
+        </div>
+        <div class="nav-item active" onclick="switchPage(1)">
+            <i class="fa fa-rocket nav-icon"></i><span>Fitur</span>
+        </div>
+        <div class="nav-item" onclick="switchPage(2)">
+            <i class="fa fa-globe nav-icon"></i><span>Bahasa</span>
+        </div>
+        <div class="nav-item" onclick="switchPage(3)">
+            <i class="fa fa-shopping-cart nav-icon"></i><span>Beli</span>
+        </div>
+    </div>
+
+    <script>
+        const tg = window.Telegram.WebApp;
+        tg.expand();
+        let userId = tg.initDataUnsafe.user ? tg.initDataUnsafe.user.id : 0;
+        let allModules = [];
+        let uiStrings = {};
+        let currentLang = 'gaul';
+        let currentReligiTab = 'quran';
+        let currentPrimbonTab = 'zodiak';
+        let surahAudioCache = {};
+        let aiChatHistories = {
+            chatgpt: [],
+            gemini: [],
+            blackbox: [],
+            deepseek: [],
+            metaai: [],
+            bing: []
+        };
+        let currentAIImageModel = 'bing';
+        let displaySettings = {
+            showLatin: true,
+            showTranslation: true
+        };
+        let audioChatHistory = [];
+        let currentAudioVoice = 'alloy';
+        let audioVoices = [];
+
+
+        function checkUserLogin() {
+            if (userId === 0) document.getElementById('login-modal').style.display = 'flex';
+            else initializeApp();
+        }
+        function manualLogin() {
+            const val = document.getElementById('manual-user-id').value;
+            if(val) { userId = parseInt(val); document.getElementById('login-modal').style.display = 'none'; initializeApp(); }
+        }
+
+        function initializeApp() {
+            document.getElementById('display-user-id').innerText = `ID: ${userId}`;
+            
+
+            fetch(`/api/get_help?user_id=${userId}`)
+            .then(r => r.json())
+            .then(data => {
+                if(data.status === 'success') {
+                    allModules = data.modules;
+                    uiStrings = data.ui_strings;
+                    currentLang = data.user_lang;
+                    document.getElementById('plan-description-box').innerHTML = data.plan_description;
+                    document.getElementById('btn-clear-ai-chat').onclick = function() {
+                        const currentModel = document.getElementById('ai-model').value;
+                        clearAIChatForModel(currentModel);
+                    };
+                    const defaultModel = document.getElementById('ai-model').value;
+                    updateAIChatDisplay(defaultModel);
+                    
+                    if(document.getElementById('page-0').classList.contains('active')) filterDocs('lite');
+                    if(document.getElementById('page-2').classList.contains('active')) loadLangs();
+                    selectAIModel('bing');
+                    loadAudioVoices();
+                    loadDisplaySettings();
+                    updateUIStrings();
+                    calcPrice();
+                }
+            });
+            loadFeaturesStatus();
+        }
+
+        function updateUIStrings() {
+            if(!uiStrings) return;
+            const titles = [uiStrings.title_docs, uiStrings.title_features, uiStrings.title_langs, uiStrings.title_buy];
+            const activeIdx = Array.from(document.querySelectorAll('.page')).findIndex(p => p.classList.contains('active'));
+            if(activeIdx >= 0) document.getElementById('page-title').innerText = titles[activeIdx];
+            
+            document.getElementById('nav-text-docs').innerText = uiStrings.nav_docs;
+            document.getElementById('nav-text-feat').innerText = uiStrings.nav_feat;
+            document.getElementById('nav-text-lang').innerText = uiStrings.nav_lang;
+            document.getElementById('nav-text-buy').innerText = uiStrings.nav_buy;
+            document.getElementById('btn-back-cat').innerText = uiStrings.btn_back;
+            document.getElementById('glass-note').innerHTML = uiStrings.feat_note;
+            document.getElementById('plan-description-box').innerHTML = planDesc;
+            
+            document.getElementById('lbl-plan').innerText = uiStrings.pay_select_plan;
+            document.getElementById('lbl-duration').innerText = uiStrings.pay_duration;
+            document.getElementById('lbl-price').innerText = uiStrings.pay_price;
+            document.getElementById('lbl-disc').innerText = uiStrings.pay_discount;
+            document.getElementById('pay-btn').innerText = uiStrings.pay_btn;
+            document.getElementById('lbl-scan-inst').innerText = uiStrings.pay_scan_instruction;
+            document.getElementById('check-pay-btn').innerText = uiStrings.pay_check_btn;
+            
+            const sel = document.getElementById('plan-select');
+            sel.options[0].text = uiStrings.plan_lite;
+            sel.options[1].text = uiStrings.plan_basic;
+            sel.options[2].text = uiStrings.plan_pro;
+            calcPrice();
+        }
+
+
+        function switchPage(idx) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById(`page-${idx}`).classList.add('active');
+            document.querySelectorAll('.nav-item').forEach((n, i) => {
+                if(i === idx) n.classList.add('active'); else n.classList.remove('active');
+            });
+
+            if(idx === 0) filterDocs('lite');
+            if(idx === 1) loadFeaturesStatus();
+            if(idx === 2) loadLangs();
+            
+            updateUIStrings();
+        }
+
+        function switchFeatureTab(tabName) {
+            document.querySelectorAll('.feature-tab-btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.feature-content').forEach(c => c.classList.remove('active'));
+            
+            const tabs = ['autoreply', 'clone', 'pmpermit', 'gruplogs', 'autoread', 'afk', 'autobc', 'autofw', 'ai', 'ai_image', 'ai_audio', 'religi', 'primbon'];
+            const btns = document.querySelectorAll('.feature-tab-btn');
+            btns[tabs.indexOf(tabName)].classList.add('active');
+            
+            document.getElementById(`feat-${tabName}`).classList.add('active');
+            if (tabName === 'religi') {
+                switchReligiTab('quran');
+            } else if (tabName === 'primbon') {
+                switchPrimbonTab('zodiak');
+            }
+        }
+
+
+        function filterDocs(planLevel) {
+            document.getElementById('loader-0').style.display='none';
+            document.getElementById('docs-content').style.display='block';
+            
+
+            document.querySelectorAll('.plan-tab').forEach(t => {
+                if(t.innerText.toLowerCase().includes(planLevel.replace('is_',''))) t.classList.add('active');
+                else t.classList.remove('active');
+            });
+
+            let filtered = [];
+            if (planLevel === 'lite') filtered = allModules.filter(m => m.plan === 'lite');
+            else if (planLevel === 'basic') filtered = allModules.filter(m => m.plan === 'lite' || m.plan === 'basic');
+            else filtered = allModules;
+
+
+            const cats = {};
+            filtered.forEach(m => {
+                 if(!cats[m.category]) cats[m.category] = [];
+                 cats[m.category].push(m);
+            });
+
+            const catContainer = document.getElementById('category-list');
+            catContainer.innerHTML = "";
+            Object.keys(cats).sort().forEach(c => {
+                const btn = document.createElement('div');
+                btn.className = 'grid-item';
+                btn.innerText = c;
+                btn.onclick = () => showModules(cats[c]);
+                catContainer.appendChild(btn);
+            });
+            backToCategories();
+        }
+
+        function showModules(mods) {
+            document.getElementById('category-list').style.display = 'none';
+            document.getElementById('module-view').style.display = 'block';
+            const cont = document.getElementById('module-list');
+            cont.innerHTML = "";
+            mods.forEach(m => {
+                const el = document.createElement('div');
+                el.className = "module-item";
+                el.innerHTML = `
+                    <div class="mod-head" onclick="toggleMod(this)">
+                        <span>${m.name}</span><i class="fa fa-chevron-down"></i>
+                    </div>
+                    <div class="mod-body">${m.help}</div>
+                `;
+                cont.appendChild(el);
+            });
+        }
+        function toggleMod(el) {
+            const body = el.nextElementSibling;
+            const icon = el.querySelector('i');
+            if(body.style.display === 'block') {
+                body.style.display = 'none'; icon.className = 'fa fa-chevron-down';
+            } else {
+                body.style.display = 'block'; icon.className = 'fa fa-chevron-up';
+            }
+        }
+        function backToCategories() {
+            document.getElementById('module-view').style.display = 'none';
+            document.getElementById('category-list').style.display = 'grid';
+        }
+
+
+        function loadFeaturesStatus() {
+            fetch(`/api/get_features_status?user_id=${userId}`)
+            .then(r => r.json())
+            .then(data => {
+
+                if(data.status === 'forbidden') {
+                    document.getElementById('feature-container').style.display = 'none';
+                    document.getElementById('feature-error').style.display = 'block';
+                    document.getElementById('feature-error').innerText = data.message;
+                    return;
+                }
+                document.getElementById('feature-container').style.display = 'block';
+                document.getElementById('feature-error').style.display = 'none';
+
+
+                document.getElementById('sw-autoread_all').checked = data.autoread.all;
+                document.getElementById('sw-autoread_pm').checked = data.autoread.pm;
+                document.getElementById('sw-autoread_gc').checked = data.autoread.gc;
+                document.getElementById('sw-autoread_ch').checked = data.autoread.ch;
+                document.getElementById('sw-autoread_bot').checked = data.autoread.bot;
+                document.getElementById('sw-autoread_mention').checked = data.autoread.mention;
+
+
+                const cloneStatus = data.clone.status;
+                document.getElementById('sw-clone').checked = cloneStatus;
+                
+                if (cloneStatus) {
+                    document.getElementById('clone-form').style.display = 'block';
+                    document.getElementById('btn-clone').innerHTML = '<i class="fa fa-sync"></i> Clone Ulang';
+                    document.getElementById('clone-info').innerHTML = '<p style="color:var(--success);"><i class="fa fa-check-circle"></i> Saat ini dalam mode clone. Klik Restore untuk kembali ke akun asli.</p>';
+                } else {
+                    document.getElementById('clone-form').style.display = 'block';
+                }
+
+
+                document.getElementById('sw-autorep').checked = data.autorep;
+                
+
+                document.getElementById('sw-pmpermit').checked = data.pmpermit.status;
+                document.getElementById('sw-pmautook').checked = data.pmpermit.autook;
+                document.getElementById('sw-pminline').checked = data.pmpermit.inline;
+                document.getElementById('pm-text').value = data.pmpermit.text;
+                document.getElementById('pm-warn').value = data.pmpermit.warn;
+                document.getElementById('pm-fsub').value = data.pmpermit.fsub;
+
+
+                document.getElementById('sw-gruplog').checked = data.gruplog;
+
+
+                document.getElementById('sw-afk').checked = data.afk.status;
+                document.getElementById('afk-reason').value = data.afk.reason;
+
+
+                document.getElementById('sw-autobc').checked = data.autobc.status;
+                renderAutoBCList(data.autobc.list);
+
+
+                document.getElementById('sw-autofw').checked = data.autofw.status;
+                document.getElementById('current-autofw-link').innerText = data.autofw.link || "None";
+            });
+        }
+
+        function toggleDisplaySetting(type) {
+            const checkbox = document.getElementById(`toggle-${type}`);
+            if (type === 'latin') {
+                displaySettings.showLatin = checkbox.checked;
+            } else if (type === 'translation') {
+                displaySettings.showTranslation = checkbox.checked;
+            }
+            
+
+            localStorage.setItem('quranDisplaySettings', JSON.stringify(displaySettings));
+        }
+
+
+        function loadDisplaySettings() {
+            const saved = localStorage.getItem('quranDisplaySettings');
+            if (saved) {
+                displaySettings = JSON.parse(saved);
+                document.getElementById('toggle-latin').checked = displaySettings.showLatin;
+                document.getElementById('toggle-translation').checked = displaySettings.showTranslation;
+            }
+        }
+
+        function resetDisplaySettings() {
+            if (confirm("Reset pengaturan tampilan ke default?")) {
+                displaySettings = {
+                    showLatin: true,
+                    showTranslation: true
+                };
+                
+                document.getElementById('toggle-latin').checked = true;
+                document.getElementById('toggle-translation').checked = true;
+                
+                localStorage.setItem('quranDisplaySettings', JSON.stringify(displaySettings));
+            }
+        }
+
+        function selectAIModel(model) {
+            currentAIImageModel = model;
+            
+
+            document.querySelectorAll('.ai-model-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.model === model) {
+                    btn.classList.add('active');
+                }
+            });
+            
+
+            const modelInfo = {
+                'bing': 'Bing AI - Generate 4 gambar berkualitas tinggi',
+                'cai': 'CharacterAI Image - Generate gambar dengan AI karakter',
+                'blackbox': 'BlackBox Image - Generate gambar dengan model blackbox',
+                'realistic': 'Realistic Image - Generate gambar realistis',
+                'startnest': 'Startnest - Generate gambar dengan model startnest'
+            };
+            
+            document.getElementById('current-model-info').textContent = modelInfo[model] || 'Pilih model AI untuk generate gambar';
+        }
+
+        function loadAudioVoices() {
+            audioVoices = [
+                { id: 'alloy', name: 'Alloy', emoji: '🔊' },
+                { id: 'echo', name: 'Echo', emoji: '📢' },
+                { id: 'fable', name: 'Fable', emoji: '📖' },
+                { id: 'onyx', name: 'Onyx', emoji: '⚫' },
+                { id: 'nova', name: 'Nova', emoji: '⭐' },
+                { id: 'shimmer', name: 'Shimmer', emoji: '✨' },
+                { id: 'coral', name: 'Coral', emoji: '🐠' },
+                { id: 'verse', name: 'Verse', emoji: '🎵' },
+                { id: 'ballad', name: 'Ballad', emoji: '🎶' },
+                { id: 'ash', name: 'Ash', emoji: '🌋' },
+                { id: 'sage', name: 'Sage', emoji: '🌿' },
+                { id: 'amuch', name: 'Amuch', emoji: '🔮' },
+                { id: 'dan', name: 'Dan', emoji: '👨' },
+                { id: 'elan', name: 'Elan', emoji: '🚀' }
+            ];
+            
+            const voiceGrid = document.getElementById('ai-voice-grid');
+            voiceGrid.innerHTML = '';
+            
+            audioVoices.forEach(voice => {
+                const voiceBtn = document.createElement('div');
+                voiceBtn.className = 'ai-model-btn';
+                voiceBtn.dataset.voice = voice.id;
+                voiceBtn.innerHTML = `
+                    <span style="font-size:16px;">${voice.emoji}</span>
+                    <span>${voice.name}</span>
+                `;
+                
+                if (voice.id === currentAudioVoice) {
+                    voiceBtn.classList.add('active');
+                }
+                
+                voiceBtn.onclick = () => selectAudioVoice(voice.id);
+                voiceGrid.appendChild(voiceBtn);
+            });
+        }
+
+        function selectAudioVoice(voiceId) {
+            currentAudioVoice = voiceId;
+            
+            document.querySelectorAll('#ai-voice-grid .ai-model-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.voice === voiceId) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+        function sendAudioChat() {
+            const input = document.getElementById('ai-audio-input');
+            const prompt = input.value.trim();
+            
+            if (!prompt) return;
+            
+
+            audioChatHistory.push({
+                role: 'user',
+                content: prompt,
+                timestamp: new Date(),
+                voice: currentAudioVoice
+            });
+            
+
+            updateAudioChatDisplay();
+            
+
+            input.value = "";
+            
+
+            addChatBubble('ai-audio-chat-history', 'AI sedang memproses...', 'chat-bot', 'temp-audio-loading');
+            
+
+            fetch('/api/ai/audio_chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    prompt: prompt,
+                    voice: currentAudioVoice
+                })
+            })
+            .then(r => r.json())
+            .then(data => {
+
+                const loadingEl = document.getElementById('temp-audio-loading');
+                if (loadingEl) loadingEl.remove();
+                
+                if (data.status === 'success') {
+
+                    audioChatHistory.push({
+                        role: 'assistant',
+                        content: prompt, // Simpan prompt asli
+                        audio_url: data.audio_url,
+                        timestamp: new Date(),
+                        voice: currentAudioVoice
+                    });
+                    
+
+                    updateAudioChatDisplay();
+                    
+
+                    displayAudioResponse(data.audio_url);
+                    
+                } else {
+
+                    addChatBubble('ai-audio-chat-history', `❌ ${data.message}`, 'chat-bot');
+                }
+            })
+            .catch(error => {
+                const loadingEl = document.getElementById('temp-audio-loading');
+                if (loadingEl) loadingEl.remove();
+                
+                addChatBubble('ai-audio-chat-history', `Error: ${error.message}`, 'chat-bot');
+            });
+        }
+
+        function displayAudioResponse(audioUrl) {
+            const container = document.getElementById('current-audio-response');
+            const playerDiv = document.getElementById('ai-audio-player');
+            
+            container.style.display = 'block';
+            
+            const voiceInfo = audioVoices.find(v => v.id === currentAudioVoice) || { name: currentAudioVoice, emoji: '🔊' };
+            
+            playerDiv.innerHTML = `
+                <div style="background:var(--card-bg); border:1px solid var(--border); border-radius:10px; padding:15px;">
+                    <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
+                        <div style="font-size:24px;">${voiceInfo.emoji}</div>
+                        <div>
+                            <div style="font-weight:bold;">Voice: ${voiceInfo.name}</div>
+                            <div style="font-size:11px; color:var(--text-sec);">AI Response</div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin:15px 0;">
+                        <audio controls autoplay style="width:100%;">
+                            <source src="${audioUrl}" type="audio/mpeg">
+                            Browser Anda tidak mendukung audio.
+                        </audio>
+                    </div>
+                    
+                    <div style="display:flex; gap:10px; margin-top:15px;">
+                        <button class="action-btn" onclick="downloadAudio('${audioUrl}', 'ai_response_${Date.now()}.mp3')" style="width:auto; padding:8px 15px; font-size:12px;">
+                            <i class="fa fa-download"></i> Download
+                        </button>
+                        <button class="action-btn secondary" onclick="shareAudio('${audioUrl}', 'AI Audio Response')" style="width:auto; padding:8px 15px; font-size:12px;">
+                            <i class="fa fa-share"></i> Share
+                        </button>
+                    </div>
+                </div>
+            `;
+            
+
+            container.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function playAudioFromHistory(index) {
+            const msg = audioChatHistory[index];
+            if (msg && msg.audio_url) {
+                displayAudioResponse(msg.audio_url);
+            }
+        }
+
+        function clearCurrentAudio() {
+            document.getElementById('current-audio-response').style.display = 'none';
+            document.getElementById('ai-audio-player').innerHTML = '';
+        }
+
+        function clearAudioChat() {
+            if (confirm("Hapus semua riwayat chat audio?")) {
+                audioChatHistory = [];
+                updateAudioChatDisplay();
+                clearCurrentAudio();
+                
+            }
+        }
+
+        function updateAudioChatDisplay() {
+            const chatHistory = document.getElementById('ai-audio-chat-history');
+            chatHistory.innerHTML = '';
+            
+
+            const header = document.createElement('div');
+            header.className = 'chat-bubble chat-bot';
+            header.style.cssText = 'background: var(--accent); color: white; text-align: center; font-size: 11px; padding: 5px 10px; margin-bottom: 10px;';
+            
+            const currentVoice = audioVoices.find(v => v.id === currentAudioVoice);
+            header.innerHTML = `<i class="fa fa-volume-up"></i> Audio Chat - Suara: ${currentVoice?.name || currentAudioVoice}`;
+            chatHistory.appendChild(header);
+            
+
+            audioChatHistory.forEach((msg, index) => {
+                const bubble = document.createElement('div');
+                bubble.className = `chat-bubble ${msg.role === 'user' ? 'chat-user' : 'chat-bot'}`;
+                
+                const timeStr = new Date(msg.timestamp).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                
+                if (msg.role === 'user') {
+                    bubble.innerHTML = `
+                        <div><i class="fa fa-user"></i> ${msg.content}</div>
+                        <div style="font-size:9px; opacity:0.7; margin-top:5px; text-align:right;">
+                            ${timeStr} • ${audioVoices.find(v => v.id === msg.voice)?.name || msg.voice}
+                        </div>
+                    `;
+                } else {
+                    bubble.innerHTML = `
+                        <div style="display:flex; align-items:center; gap:5px;">
+                            <i class="fa fa-robot"></i>
+                            <span>AI merespons dengan audio:</span>
+                        </div>
+                        <div style="margin-top:5px; font-style:italic; color:var(--accent);">
+                            "${msg.content}"
+                        </div>
+                        <div style="font-size:9px; opacity:0.7; margin-top:5px; text-align:left;">
+                            ${timeStr} • <button onclick="playAudioFromHistory(${index})" style="background:none; border:none; color:var(--accent); cursor:pointer; font-size:9px;">
+                                <i class="fa fa-play"></i> Putar Ulang
+                            </button>
+                        </div>
+                    `;
+                }
+                
+                chatHistory.appendChild(bubble);
+            });
+            
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+        }
+
+
+        function toggleClone() {
+            const state = document.getElementById('sw-clone').checked;
+            const cloneForm = document.getElementById('clone-form');
+            
+            if (state) {
+                cloneForm.style.display = 'block';
+            } else {
+
+                restoreClone();
+            }
+        }
+
+
+        function executeClone() {
+            const username = document.getElementById('clone-username').value.trim();
+            if (!username) {
+                return;
+            }
+            
+            const btn = document.getElementById('btn-clone');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> Memproses...';
+            btn.disabled = true;
+            
+            fetch('/api/feature/clone', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    user_id: userId,
+                    action: 'clone',
+                    target_username: username
+                })
+            })
+            .then(r => r.json())
+            .then(data => {
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+                
+                const statusDiv = document.getElementById('clone-status');
+                const statusText = document.getElementById('clone-status-text');
+                
+                if (data.status === 'success') {
+                    statusText.innerHTML = `<span style="color:var(--success);">✅ ${data.message}</span>`;
+                    statusDiv.style.display = 'block';
+                    document.getElementById('sw-clone').checked = true;
+                    document.getElementById('clone-info').innerHTML = '<p style="color:var(--success);"><i class="fa fa-check-circle"></i> Clone berhasil! Klik Restore untuk kembali ke akun asli.</p>';
+                } else {
+                    statusText.innerHTML = `<span style="color:var(--error);">❌ ${data.message}</span>`;
+                    statusDiv.style.display = 'block';
+                    document.getElementById('sw-clone').checked = false;
+                }
+                
+
+                setTimeout(() => {
+                    statusDiv.style.display = 'none';
+                }, 5000);
+            })
+            .catch(error => {
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+                tg.showAlert("Terjadi error: " + error);
+            });
+        }
+
+
+        function restoreClone() {
+            const btn = document.getElementById('btn-restore');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> Restoring...';
+            btn.disabled = true;
+            
+            fetch('/api/feature/clone', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    user_id: userId,
+                    action: 'restore'
+                })
+            })
+            .then(r => r.json())
+            .then(data => {
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+                
+                const statusDiv = document.getElementById('clone-status');
+                const statusText = document.getElementById('clone-status-text');
+                
+                if (data.status === 'success') {
+                    statusText.innerHTML = `<span style="color:var(--success);">✅ ${data.message}</span>`;
+                    statusDiv.style.display = 'block';
+                    document.getElementById('sw-clone').checked = false;
+                    document.getElementById('clone-username').value = '';
+                    document.getElementById('clone-info').innerHTML = `
+                        <p><i class="fa fa-info-circle"></i> Fitur clone akan menyalin:</p>
+                        <ul style="margin:5px 0; padding-left:20px;">
+                            <li>Nama & Bio</li>
+                            <li>Foto profil</li>
+                            <li>Premium status (emoji, warna)</li>
+                        </ul>
+                        <p><i class="fa fa-warning"></i> Data asli akan disimpan untuk restore.</p>
+                    `;
+                } else {
+                    statusText.innerHTML = `<span style="color:var(--error);">❌ ${data.message}</span>`;
+                    statusDiv.style.display = 'block';
+                }
+                
+
+                setTimeout(() => {
+                    statusDiv.style.display = 'none';
+                }, 5000);
+            })
+            .catch(error => {
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+                tg.showAlert("Terjadi error: " + error);
+            });
+        }
+
+        function toggleSimpleFeat(feat) {
+            const state = document.getElementById(`sw-${feat}`).checked;
+            fetch('/api/toggle_feature', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, feature: feat, state: state })
+            });
+        }
+
+
+        function togglePMAction(action) {
+            const state = document.getElementById(action === 'toggle' ? 'sw-pmpermit' : (action === 'toggle_inline' ? 'sw-pminline' : 'sw-pmautook')).checked;
+            fetch('/api/feature/pmpermit_config', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: action, value: state })
+            });
+        }
+        function setPMText() {
+            const val = document.getElementById('pm-text').value;
+            if(!val) return
+            fetch('/api/feature/pmpermit_config', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'set_text', value: val })
+            });
+        }
+        function resetPMText() {
+            fetch('/api/feature/pmpermit_config', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'reset_text' })
+            }).then(() => {
+                document.getElementById('pm-text').value = "";
+            });
+        }
+        function setPMWarn() {
+            const val = document.getElementById('pm-warn').value;
+            if(!val) return;
+            fetch('/api/feature/pmpermit_config', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'set_warn', value: val })
+            });
+        }
+        function resetPMWarn() {
+            fetch('/api/feature/pmpermit_config', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'reset_warn' })
+            }).then(() => {
+                document.getElementById('pm-warn').value = "5";
+            });
+        }
+        function setPMFsub() {
+            const val = document.getElementById('pm-fsub').value;
+            fetch('/api/feature/pmpermit_config', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'set_fsub', value: val })
+            });
+        }
+        function resetPMFsub() {
+            fetch('/api/feature/pmpermit_config', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'reset_fsub' })
+            }).then(() => {
+                document.getElementById('pm-fsub').value = "";
+            });
+        }
+
+
+        function toggleGrupLog() {
+            const state = document.getElementById('sw-gruplog').checked;
+            fetch('/api/feature/gruplog', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: state ? 'on' : 'off' })
+            }).then(r => r.json()).then(d => {
+                if(d.result) {
+                    const resContainer = document.getElementById('gruplog-result-container');
+                    const history = document.getElementById('gruplog-chat-history');
+                    
+                    resContainer.style.display = 'flex';
+                    history.innerHTML = ''; 
+                    
+                    const div = document.createElement('div');
+                    div.className = 'chat-bubble chat-bot';
+                    div.innerHTML = d.result;
+                    history.appendChild(div);
+
+                    if(d.result.includes("Please buy")) document.getElementById('sw-gruplog').checked = !state;
+                }
+            });
+        }
+
+        function toggleAFK() {
+            const state = document.getElementById('sw-afk').checked;
+            const reason = document.getElementById('afk-reason').value;
+            if(state && !reason) {
+                document.getElementById('sw-afk').checked = false; return;
+            }
+            fetch('/api/feature/afk', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: state ? 'on' : 'off', reason: reason })
+            });
+        }
+
+        function toggleAutoBC() {
+            const state = document.getElementById('sw-autobc').checked;
+            fetch('/api/feature/autobc/toggle', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, state: state })
+            }).then(r => r.json()).then(d => {
+                if(d.status === 'error') { tg.showAlert(d.message); document.getElementById('sw-autobc').checked = false; }
+            });
+        }
+        function addAutoBC() {
+            const text = document.getElementById('autobc-text').value;
+            if(!text) return;
+            fetch('/api/feature/autobc/add_text', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, text: text })
+            }).then(r => r.json()).then(d => {
+                if(d.status === 'success') {
+                    document.getElementById('autobc-text').value = "";
+                    loadFeaturesStatus();
+                } else tg.showAlert(d.message);
+            });
+        }
+        function renderAutoBCList(list) {
+            const container = document.getElementById('autobc-list');
+            container.innerHTML = "";
+            if(!list || list.length === 0) {
+                container.innerHTML = "<p style='text-align:center; font-size:12px; color:var(--text-sec)'>Belum ada pesan.</p>"; return;
+            }
+            list.forEach((item, idx) => {
+                const div = document.createElement('div');
+                div.className = "list-item";
+
+                const safeText = item.text.replace(/</g, "&lt;").substring(0, 30) + (item.text.length > 30 ? "..." : "");
+                div.innerHTML = `
+                    <span style="font-size:12px;">${idx+1}. ${safeText}</span>
+                    <button class="action-btn danger" style="width:auto; padding:5px 10px; font-size:11px;" onclick="delAutoBC(${item.num})">Hapus</button>
+                `;
+                container.appendChild(div);
+            });
+        }
+        function delAutoBC(idx) {
+            if(confirm("Hapus pesan ini?")) {
+                fetch('/api/feature/autobc/delete', {
+                    method: 'POST', headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ user_id: userId, index: idx })
+                }).then(() => loadFeaturesStatus());
+            }
+        }
+
+        function toggleAutoFW() {
+            const state = document.getElementById('sw-autofw').checked;
+            fetch('/api/feature/autofw', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'toggle', value: state })
+            }).then(r=>r.json()).then(d => {
+                if(d.status === 'error') { tg.showAlert(d.message); document.getElementById('sw-autofw').checked = false; }
+            });
+        }
+        function setAutoFW() {
+            const link = document.getElementById('autofw-link').value;
+            if(!link) return;
+            fetch('/api/feature/autofw', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, action: 'set', value: link })
+            }).then(() => {
+                document.getElementById('autofw-link').value = "";
+                loadFeaturesStatus();
+            });
+        }
+
+        function switchReligiTab(tabName) {
+            currentReligiTab = tabName;
+            
+            document.querySelectorAll('.religi-subtab').forEach(t => t.classList.remove('active'));
+            document.getElementById(`religi-${tabName}`).classList.add('active');
+            
+            const buttons = document.querySelectorAll('#feat-religi .feature-tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if ((tabName === 'quran' && btn.getAttribute('onclick')?.includes("'quran'")) ||
+                    (tabName === 'alkitab' && btn.getAttribute('onclick')?.includes("'alkitab'"))) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+
+
+        function switchPrimbonTab(tabName) {
+            currentPrimbonTab = tabName;
+            document.querySelectorAll('.primbon-subtab').forEach(t => t.classList.remove('active'));
+            document.getElementById(`primbon-${tabName}`).classList.add('active');
+            
+
+            const buttons = document.querySelectorAll('#feat-primbon .feature-tab-btn');
+            buttons.forEach(btn => {
+                if (btn.textContent.toLowerCase().includes(tabName)) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+        }
+
+
+        function searchSurah() {
+            const query = document.getElementById('quran-search').value.trim();
+            if (!query) {
+                return;
+            }
+            
+            addChatBubble('quran-chat-history', `Mencari: ${query}`, 'chat-user');
+            addChatBubble('quran-chat-history', 'Mencari surah...', 'chat-bot', 'loading-surah');
+            
+            fetch('/api/religi/quran', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    action: 'search',
+                    query: query
+                })
+            })
+            .then(r => r.json())
+            .then(data => {
+                document.getElementById('loading-surah')?.remove();
+                
+                if (data.status === 'success') {
+                    displaySurahInfo(data.data);
+                } else {
+                    addChatBubble('quran-chat-history', `❌ ${data.message}`, 'chat-bot');
+                }
+            })
+            .catch(error => {
+                document.getElementById('loading-surah')?.remove();
+                addChatBubble('quran-chat-history', `Error: ${error.message}`, 'chat-bot');
+            });
+        }
+
+
+        function displaySurahInfo(surah) {
+            const chatHistory = document.getElementById('quran-chat-history');
+            
+            const bubble = document.createElement('div');
+            bubble.className = 'chat-bubble chat-bot';
+            bubble.innerHTML = `
+                <div style="background:linear-gradient(135deg, #4CAF50, #2196F3); color:white; padding:10px; border-radius:8px; margin-bottom:10px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <div>
+                            <h4 style="margin:0; font-size:14px;">${surah.name_arabic}</h4>
+                            <small>${surah.name_latin}</small>
+                        </div>
+                        <div style="text-align:right;">
+                            <div style="font-size:24px; font-weight:bold;">${surah.number}</div>
+                            <small>Surah</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="font-size:12px;">
+                    <div><b>📍 Tempat Turun:</b> ${surah.place}</div>
+                    <div><b>📖 Jumlah Ayat:</b> ${surah.total_ayat}</div>
+                    <div><b>🎯 Arti:</b> ${surah.meaning}</div>
+                    <div style="margin-top:10px;"><b>📝 Deskripsi:</b></div>
+                    <div style="font-size:11px; color:var(--text-sec);">${surah.description.substring(0, 200)}...</div>
+                </div>
+                
+                <div style="margin-top:15px; display:flex; gap:10px;">
+                    <button class="action-btn secondary" onclick="getSurahDetail(${surah.number})" style="width:auto; padding:5px 10px; font-size:11px;">
+                        <i class="fa fa-book-open"></i> Baca Ayat
+                    </button>
+                    <button class="action-btn" onclick="getSurahAudio(${surah.number}, '${surah.name_latin}')" style="width:auto; padding:5px 10px; font-size:11px;">
+                        <i class="fa fa-play-circle"></i> Dengarkan
+                    </button>
+                </div>
+            `;
+            
+            chatHistory.appendChild(bubble);
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+        }
+
+
+        function getSurahDetail(surahNumber) {
+            addChatBubble('quran-chat-history', `Mengambil surah ${surahNumber}...`, 'chat-bot', 'loading-detail');
+            
+            fetch('/api/religi/quran', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    action: 'get_surah',
+                    surah_number: surahNumber
+                })
+            })
+            .then(r => r.json())
+            .then(data => {
+                document.getElementById('loading-detail')?.remove();
+                
+                if (data.status === 'success') {
+                    displaySurahDetail(data.data);
+                } else {
+                    addChatBubble('quran-chat-history', `❌ ${data.message}`, 'chat-bot');
+                }
+            });
+        }
+
+
+        function displaySurahDetail(data) {
+            const chatHistory = document.getElementById('quran-chat-history');
+            const surah = data.info;
+            const ayat = data.ayat;
+            
+            const bubble = document.createElement('div');
+            bubble.className = 'chat-bubble chat-bot';
+            
+
+            let ayatContent = '';
+            ayat.forEach((a, idx) => {
+                ayatContent += `
+                    <div style="margin-bottom:10px; padding:10px; background:rgba(0,0,0,0.1); border-radius:5px; border-left:3px solid #4CAF50;">
+                        <div style="display:flex; justify-content:space-between; font-size:11px; color:var(--text-sec);">
+                            <span>Ayat ${idx + 1}</span>
+                            <span>Juz ${a.meta?.juz || '?'}</span>
+                        </div>
+                        <div style="text-align:right; font-size:18px; font-family: 'Traditional Arabic', serif; margin:5px 0;">
+                            ${a.teksArab}
+                        </div>
+                        ${displaySettings.showLatin ? `
+                        <div style="font-size:12px;">
+                            <b>Latin:</b> ${a.teksLatin}
+                        </div>
+                        ` : ''}
+                        ${displaySettings.showTranslation ? `
+                        <div style="font-size:12px;">
+                            <b>Terjemahan:</b> ${a.teksIndonesia}
+                        </div>
+                        ` : ''}
+                    </div>
+                `;
+            });
+            
+            bubble.innerHTML = `
+                <div style="background:linear-gradient(135deg, #FF9800, #FF5722); color:white; padding:10px; border-radius:8px; margin-bottom:10px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <div>
+                            <h4 style="margin:0; font-size:14px;">${surah.name_arabic}</h4>
+                            <small>Surah ${surah.name_latin} - Ayat 1-${ayat.length}</small>
+                        </div>
+                        <div style="text-align:right; font-size:12px;">
+                            <div>${surah.place} • ${surah.total_ayat} Ayat</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Display Settings Indicator -->
+                <div style="margin-bottom:10px; padding:8px; background:rgba(0,0,0,0.2); border-radius:5px; font-size:11px; text-align:center;">
+                    <i class="fa fa-eye"></i> 
+                    Tampilan: ${displaySettings.showLatin ? 'Latin ✓' : 'Latin ✗'} | 
+                    ${displaySettings.showTranslation ? 'Terjemahan ✓' : 'Terjemahan ✗'}
+                </div>
+                
+                <div style="max-height:200px; overflow-y:auto; padding:5px;">
+                    ${ayatContent}
+                </div>
+                
+                <div style="margin-top:15px; display:flex; gap:10px;">
+                    <button class="action-btn" onclick="getSurahAudio(${surah.number}, '${surah.name_latin}')" style="width:auto; padding:5px 10px; font-size:11px;">
+                        <i class="fa fa-play-circle"></i> Dengarkan Audio
+                    </button>
+                    <button class="action-btn secondary" onclick="shareSurah(${surah.number})" style="width:auto; padding:5px 10px; font-size:11px;">
+                        <i class="fa fa-share"></i> Share
+                    </button>
+                </div>
+            `;
+            
+            chatHistory.appendChild(bubble);
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+        }
+
+
+        function getSurahAudio(surahNumber, surahName) {
+            addChatBubble('quran-chat-history', `Mengambil audio ${surahName}...`, 'chat-bot', 'loading-audio');
+            
+
+            if (surahAudioCache[surahNumber]) {
+                document.getElementById('loading-audio')?.remove();
+                playSurahAudio(surahAudioCache[surahNumber], surahName);
+                return;
+            }
+            
+            fetch('/api/religi/quran', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({
+                    action: 'get_audio',
+                    surah_number: surahNumber
+                })
+            })
+            .then(r => r.json())
+            .then(data => {
+                document.getElementById('loading-audio')?.remove();
+                
+                if (data.status === 'success') {
+
+                    surahAudioCache[surahNumber] = data.data;
+                    playSurahAudio(data.data, surahName);
+                } else {
+                    addChatBubble('quran-chat-history', `❌ ${data.message}`, 'chat-bot');
+                }
+            });
+        }
+
+
+        function playSurahAudio(audioData, surahName) {
+            const chatHistory = document.getElementById('quran-chat-history');
+            
+
+            const audioId = `audio-${Date.now()}`;
+            const bubble = document.createElement('div');
+            bubble.className = 'chat-bubble chat-bot';
+            bubble.innerHTML = `
+                <div style="background:linear-gradient(135deg, #2196F3, #9C27B0); color:white; padding:10px; border-radius:8px; margin-bottom:10px;">
+                    <div style="display:flex; align-items:center; gap:10px;">
+                        <i class="fa fa-music" style="font-size:20px;"></i>
+                        <div style="flex:1;">
+                            <div style="font-weight:bold;">${surahName}</div>
+                            <small>Qori: ${audioData.qori}</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin:10px 0;">
+                    <audio id="${audioId}" controls style="width:100%;">
+                        <source src="${audioData.url}" type="audio/mpeg">
+                        Browser Anda tidak mendukung audio.
+                    </audio>
+                </div>
+                
+                <div style="display:flex; gap:10px; margin-top:10px;">
+                    <button class="action-btn" onclick="downloadAudio('${audioData.url}', '${surahName}.mp3')" style="width:auto; padding:5px 10px; font-size:11px;">
+                        <i class="fa fa-download"></i> Download
+                    </button>
+                    <button class="action-btn secondary" onclick="shareAudio('${audioData.url}', '${surahName}')" style="width:auto; padding:5px 10px; font-size:11px;">
+                        <i class="fa fa-share"></i> Share
+                    </button>
+                </div>
+            `;
+            
+            chatHistory.appendChild(bubble);
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+            
+
+            setTimeout(() => {
+                const audioElement = document.getElementById(audioId);
+                if (audioElement) {
+                    audioElement.play().catch(e => console.log("Auto-play blocked:", e));
+                }
+            }, 500);
+        }
+
+
+        function downloadAudio(url, filename) {
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = filename;
+            link.target = '_blank';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+
+        function shareAudio(url, surahName) {
+            const shareUrl = `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(`Audio Surah ${surahName}`)}`;
+            window.open(shareUrl, '_blank');
+        }
+
+
+        function showAllSurah() {
+            addChatBubble('quran-chat-history', 'Mengambil daftar surah...', 'chat-bot', 'loading-list');
+            
+            fetch('/api/religi/quran', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ action: 'list_surah' })
+            })
+            .then(r => r.json())
+            .then(data => {
+                document.getElementById('loading-list')?.remove();
+                
+                if (data.status === 'success') {
+                    displaySurahList(data.data);
+                } else {
+                    addChatBubble('quran-chat-history', `❌ ${data.message}`, 'chat-bot');
+                }
+            });
+        }
+
+
+        function displaySurahList(surahList) {
+            const chatHistory = document.getElementById('quran-chat-history');
+            
+            const bubble = document.createElement('div');
+            bubble.className = 'chat-bubble chat-bot';
+            bubble.innerHTML = `
+                <div style="background:linear-gradient(135deg, #673AB7, #3F51B5); color:white; padding:10px; border-radius:8px; margin-bottom:10px;">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h4 style="margin:0; font-size:14px;">
+                            <i class="fa fa-list"></i> Daftar 114 Surah
+                        </h4>
+                        <small>${surahList.length} surah</small>
+                    </div>
+                </div>
+                
+                <div style="max-height:200px; overflow-y:auto; font-size:12px;">
+                    <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap:5px;">
+                        ${surahList.map(surah => `
+                            <div style="padding:8px; background:rgba(0,0,0,0.1); border-radius:5px; cursor:pointer;" 
+                                onclick="getSurahDetail(${surah.number})"
+                                title="${surah.meaning}">
+                                <div style="font-weight:bold;">${surah.number}. ${surah.name_latin}</div>
+                                <div style="font-size:10px; color:var(--text-sec);">
+                                    ${surah.name_arabic}<br>
+                                    ${surah.total_ayat} ayat • ${surah.place}
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+            
+            chatHistory.appendChild(bubble);
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+        }
+
+
+        function searchAlkitab() {
+            const query = document.getElementById('alkitab-input').value.trim();
+            if (!query) {
+                return;
+            }
+            
+            addChatBubble('alkitab-chat-history', query, 'chat-user');
+            addChatBubble('alkitab-chat-history', 'Mencari...', 'chat-bot', 'loading-alkitab');
+            
+            fetch('/api/tools/search', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ tool: 'alkitab', query: query })
+            })
+            .then(r => r.json())
+            .then(d => {
+                document.getElementById('loading-alkitab').remove();
+                addChatBubble('alkitab-chat-history', d.result, 'chat-bot', null, true);
+            });
+        }
+
+
+        function getZodiakInfo() {
+            const zodiak = document.getElementById('zodiak-select').value;
+            if (!zodiak) return;
+            
+            const resultDiv = document.getElementById('zodiak-result');
+            const contentDiv = document.getElementById('zodiak-content');
+            
+            resultDiv.style.display = 'block';
+            contentDiv.innerHTML = '<div style="text-align:center; padding:20px;"><i class="fa fa-spinner fa-spin"></i> Memuat...</div>';
+            
+            fetch('/api/tools/search', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ tool: 'zodiak', query: zodiak })
+            })
+            .then(r => r.json())
+            .then(d => {
+                contentDiv.innerHTML = `
+                    <div style="padding:15px;">
+                        ${d.result}
+                        <div style="margin-top:15px; text-align:center;">
+                            <small style="color:var(--text-sec);"><i class="fa fa-info-circle"></i> Informasi zodiak hari ini</small>
+                        </div>
+                    </div>
+                `;
+            })
+            .catch(() => {
+                contentDiv.innerHTML = '<div style="padding:15px; text-align:center;">❌ Gagal memuat data zodiak</div>';
+            });
+        }
+
+
+        function searchTafsir() {
+            const query = document.getElementById('tafsir-input').value.trim();
+            if (!query) {
+                return;
+            }
+            
+            addChatBubble('tafsir-chat-history', query, 'chat-user');
+            addChatBubble('tafsir-chat-history', 'Mencari tafsir...', 'chat-bot', 'loading-tafsir');
+            
+            fetch('/api/tools/search', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ tool: 'tafsir', query: query })
+            })
+            .then(r => r.json())
+            .then(d => {
+                document.getElementById('loading-tafsir').remove();
+                addChatBubble('tafsir-chat-history', d.result, 'chat-bot', null, true);
+            });
+        }
+
+
+        function sendAIChat() {
+            const input = document.getElementById('ai-input');
+            const prompt = input.value.trim();
+            const model = document.getElementById('ai-model').value;
+            
+            if(!prompt) return;
+
+
+            aiChatHistories[model].push({
+                role: 'user',
+                content: prompt,
+                timestamp: new Date()
+            });
+            
+
+            updateAIChatDisplay(model);
+            
+
+            input.value = "";
+            
+
+            addChatBubble('ai-chat-history', 'Mengetik...', 'chat-bot', 'temp-ai-loading');
+            
+
+            fetch('/api/ai/chat', {
+                method: 'POST', 
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ model: model, prompt: prompt })
+            }).then(r => r.json()).then(d => {
+
+                const loadingEl = document.getElementById('temp-ai-loading');
+                if (loadingEl) loadingEl.remove();
+                
+
+                aiChatHistories[model].push({
+                    role: 'assistant',
+                    content: d.result,
+                    timestamp: new Date()
+                });
+                
+
+                updateAIChatDisplay(model);
+            });
+        }
+
+
+        function updateAIChatDisplay(model) {
+            const chatHistory = document.getElementById('ai-chat-history');
+            chatHistory.innerHTML = '';
+            
+
+            const header = document.createElement('div');
+            header.className = 'chat-bubble chat-bot';
+            header.style.cssText = 'background: var(--accent); color: white; text-align: center; font-size: 11px; padding: 5px 10px; margin-bottom: 10px;';
+            header.innerHTML = `<i class="fa fa-robot"></i> Mode: ${getModelDisplayName(model)}`;
+            chatHistory.appendChild(header);
+            
+
+            aiChatHistories[model].forEach((msg, index) => {
+                const bubble = document.createElement('div');
+                bubble.className = `chat-bubble ${msg.role === 'user' ? 'chat-user' : 'chat-bot'}`;
+                
+
+                const timeStr = new Date(msg.timestamp).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                
+                bubble.innerHTML = `
+                    ${msg.role === 'assistant' ? msg.content : msg.content}
+                    <div style="font-size:9px; opacity:0.7; margin-top:5px; text-align:${msg.role === 'user' ? 'right' : 'left'}">
+                        ${timeStr}
+                    </div>
+                `;
+                
+                chatHistory.appendChild(bubble);
+            });
+            
+
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+        }
+
+
+        function getModelDisplayName(model) {
+            const names = {
+                'chatgpt': 'ChatGPT',
+                'gemini': 'Gemini',
+                'blackbox': 'Blackbox',
+                'deepseek': 'DeepSeek',
+                'metaai': 'MetaAI',
+                'bing': 'Bing Chat'
+            };
+            return names[model] || model;
+        }
+        document.getElementById('ai-input').addEventListener('input', function() {
+            this.style.height = 'auto';
+            this.style.height = Math.min(this.scrollHeight, 120) + 'px';
+        });
+
+        document.getElementById('ai-input').addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendAIChat();
+            }
+        });
+
+        document.getElementById('ai-model').addEventListener('change', function() {
+            const model = this.value;
+            updateAIChatDisplay(model);
+            
+
+            const clearBtn = document.getElementById('btn-clear-ai-chat');
+            if (clearBtn) {
+                clearBtn.onclick = () => clearAIChatForModel(model);
+            }
+        });
+
+
+        function clearAIChatForModel(model) {
+            if (confirm(`Hapus semua riwayat chat untuk ${getModelDisplayName(model)}?`)) {
+                aiChatHistories[model] = [];
+                updateAIChatDisplay(model);
+            }
+        }
+
+
+        function resetAIChat() {
+            if (confirm("Hapus semua riwayat chat dari semua model AI?")) {
+                aiChatHistories = {
+                    chatgpt: [],
+                    gemini: [],
+                    blackbox: [],
+                    deepseek: [],
+                    metaai: [],
+                    bing: []
+                };
+                
+                const currentModel = document.getElementById('ai-model').value;
+                updateAIChatDisplay(currentModel);
+            }
+        }
+
+
+        function addChatBubble(containerId, text, className, id = null, isHTML = false) {
+            const container = document.getElementById(containerId);
+            const bubble = document.createElement('div');
+            bubble.className = `chat-bubble ${className}`;
+            if (id) bubble.id = id;
+            if (isHTML) bubble.innerHTML = text;
+            else bubble.innerText = text;
+            container.appendChild(bubble);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function generateAIImage() {
+            const prompt = document.getElementById('ai-image-prompt').value.trim();
+            if (!prompt) {
+                return;
+            }
+            
+            const generateBtn = document.getElementById('btn-generate-ai-image');
+            const errorDiv = document.getElementById('ai-image-error');
+            const resultsDiv = document.getElementById('ai-image-results');
+            const modelName = getAIModelDisplayName(currentAIImageModel);
+            
+            errorDiv.style.display = 'none';
+            generateBtn.disabled = true;
+            generateBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> Processing...';
+            
+
+            const requestData = {
+                model: currentAIImageModel,
+                prompt: prompt
+            };
+            
+            fetch('/api/ai/generate_image', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(requestData)
+            })
+            .then(r => r.json())
+            .then(data => {
+                generateBtn.disabled = false;
+                generateBtn.innerHTML = '<i class="fa fa-magic"></i> Generate Image';
+                
+                if (data.status === 'success') {
+
+                    displayAIImages(data.images, data.prompt, modelName);
+                    resultsDiv.style.display = 'block';
+                    
+
+                    resultsDiv.scrollIntoView({ behavior: 'smooth' });
+                    
+                } else {
+
+                    errorDiv.style.display = 'block';
+                    document.getElementById('ai-image-error-text').innerText = data.message;
+                }
+            })
+            .catch(error => {
+                generateBtn.disabled = false;
+                generateBtn.innerHTML = '<i class="fa fa-magic"></i> Generate Image';
+                
+                errorDiv.style.display = 'block';
+                document.getElementById('ai-image-error-text').innerText = `Error: ${error.message}`;
+            });
+        }
+
+        function getAIModelDisplayName(model) {
+            const names = {
+                'bing': 'Bing AI',
+                'cai': 'CharacterAI',
+                'blackbox': 'BlackBox',
+                'realistic': 'Realistic',
+                'startnest': 'Startnest'
+            };
+            return names[model] || model;
+        }
+
+        function displayAIImages(images, prompt, modelName) {
+            const grid = document.getElementById('ai-images-grid');
+            grid.innerHTML = '';
+            
+
+            const header = document.createElement('div');
+            header.style.cssText = 'grid-column: 1 / -1; text-align: center; padding: 5px; background: var(--input-bg); border-radius: 5px; margin-bottom: 5px; font-size: 11px;';
+            header.innerHTML = `<i class="fa fa-robot"></i> Model: ${modelName}`;
+            grid.appendChild(header);
+            
+            images.forEach((img, index) => {
+                const imgContainer = document.createElement('div');
+                imgContainer.className = 'ai-image-item';
+                imgContainer.style.cssText = `
+                    position: relative;
+                    border-radius: 8px;
+                    overflow: hidden;
+                    background: var(--input-bg);
+                    border: 1px solid var(--border);
+                `;
+                
+
+                const imgElement = document.createElement('img');
+                imgElement.src = img.base64 || img.url;
+                imgElement.alt = `${modelName} Image ${index + 1}`;
+                imgElement.style.cssText = `
+                    width: 100%;
+                    height: 150px;
+                    object-fit: cover;
+                    display: block;
+                `;
+                
+
+                const overlay = document.createElement('div');
+                overlay.style.cssText = `
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: rgba(0,0,0,0.7);
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    opacity: 0;
+                    transition: opacity 0.3s;
+                    gap: 5px;
+                    padding: 10px;
+                `;
+                
+                overlay.onmouseenter = () => overlay.style.opacity = '1';
+                overlay.onmouseleave = () => overlay.style.opacity = '0';
+                
+
+                const downloadBtn = document.createElement('button');
+                downloadBtn.innerHTML = '<i class="fa fa-download"></i> Save';
+                downloadBtn.style.cssText = `
+                    background: var(--accent);
+                    color: white;
+                    border: none;
+                    border-radius: 5px;
+                    padding: 5px 10px;
+                    font-size: 11px;
+                    cursor: pointer;
+                    width: 80px;
+                `;
+                downloadBtn.onclick = (e) => {
+                    e.stopPropagation();
+                    downloadImage(img.url, `${modelName.toLowerCase()}_image_${index + 1}.jpg`);
+                };
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+                overlay.appendChild(downloadBtn);
+
+                
+                imgContainer.appendChild(imgElement);
+                imgContainer.appendChild(overlay);
+                grid.appendChild(imgContainer);
+            });
+        }
+
+
+        function downloadImage(imageUrl, filename) {
+
+            const link = document.createElement('a');
+            link.href = imageUrl;
+            link.download = filename;
+            link.target = '_blank';
+            
+
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            
+        }
+
+
+        function shareToTelegram(imageUrl, caption) {
+            try {
+                tg.sendData(JSON.stringify({
+                    action: 'send_image',
+                    image_url: imageUrl,
+                    caption: caption || 'AI Generated Image'
+                }));
+                
+            } catch (error) {
+
+                const encodedCaption = encodeURIComponent(caption || 'Check out this AI generated image!');
+                const shareUrl = `https://t.me/share/url?url=${encodeURIComponent(imageUrl)}&text=${encodedCaption}`;
+                window.open(shareUrl, '_blank');
+            }
+        }
+
+
+        function clearAIImages() {
+            document.getElementById('ai-images-grid').innerHTML = '';
+            document.getElementById('ai-image-results').style.display = 'none';
+        }
+
+
+        function saveToGallery(imageData) {
+            if (tg && tg.saveToGallery) {
+
+                const byteString = atob(imageData.split(',')[1]);
+                const mimeString = imageData.split(',')[0].split(':')[1].split(';')[0];
+                const ab = new ArrayBuffer(byteString.length);
+                const ia = new Uint8Array(ab);
+                
+                for (let i = 0; i < byteString.length; i++) {
+                    ia[i] = byteString.charCodeAt(i);
+                }
+                
+                const blob = new Blob([ab], { type: mimeString });
+                
+
+                tg.saveToGallery(blob, 'ai_generated_image.jpg');
+            } else {
+                tg.showAlert("Fitur save to gallery tidak tersedia di browser ini.");
+            }
+        }
+
+
+        function loadLangs() {
+            fetch('/api/get_languages').then(r=>r.json()).then(d => {
+                const c = document.getElementById('languages-list');
+                c.innerHTML = "";
+                d.languages.forEach(l => {
+                    const el = document.createElement('div');
+                    el.className = "lang-item";
+                    if(l.code === currentLang) el.classList.add('selected');
+                    el.innerHTML = `
+                        <span>${l.name}</span>
+                        <i class="fa fa-check-circle lang-check"></i>
+                    `;
+                    el.onclick = () => {
+                        fetch('/api/set_language', {
+                            method:'POST', headers:{'Content-Type':'application/json'},
+                            body:JSON.stringify({user_id:userId, lang_code:l.code})
+                        }).then(()=> location.reload());
+                    };
+                    c.appendChild(el);
+                });
+            });
+        }
+
+
+        let currentTrxId = null;
+        let checkInterval = null;
+
+        function changeMonth(d) {
+            const inp = document.getElementById('month-input');
+            let v = parseInt(inp.value) + d;
+            if(v < 1) v = 1;
+            inp.value = v;
+            calcPrice();
+        }
+        function calcPrice() {
+            const plan = document.getElementById('plan-select').value;
+            const month = parseInt(document.getElementById('month-input').value);
+            let p = 0;
+            if (plan === 'lite') p = 10000;
+            else if (plan === 'basic') p = 20000;
+            else if (plan === 'is_pro') p = 30000;
+            
+            const base = p * month;
+            let disc = 0;
+            if (month >= 12) disc = 50000;
+            else if (month >= 5) disc = 15000;
+            
+            const total = Math.max(0, base - disc);
+            document.getElementById('display-base-price').innerText = `Rp ${base.toLocaleString('id-ID')}`;
+            document.getElementById('display-discount').innerText = `- Rp ${disc.toLocaleString('id-ID')}`;
+            document.getElementById('display-total').innerText = `Rp ${total.toLocaleString('id-ID')}`;
+        }
+        function createPayment() {
+            const plan = document.getElementById('plan-select').value;
+            const month = parseInt(document.getElementById('month-input').value);
+            const btn = document.getElementById('pay-btn');
+            btn.disabled = true; btn.innerText = "Memproses...";
+            
+            fetch('/api/create_payment', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ user_id: userId, plan: plan, month: month })
+            }).then(r=>r.json()).then(d => {
+                btn.disabled = false; btn.innerText = uiStrings.pay_btn || "Buat QRIS";
+                if(d.status === 'success') {
+                    currentTrxId = d.trx_id;
+                    document.getElementById('payment-form').style.display = 'none';
+                    document.getElementById('qris-container').style.display = 'block';
+                    document.getElementById('qrcode').innerHTML = "";
+                    new QRCode(document.getElementById("qrcode"), { text: d.qr_string, width: 200, height: 200 });
+                    startCheckInterval();
+                } else tg.showAlert(d.message);
+            });
+        }
+        function startCheckInterval() {
+            if(checkInterval) clearInterval(checkInterval);
+            checkInterval = setInterval(checkPayment, 3000);
+        }
+        function checkPayment() {
+            if(!currentTrxId) return;
+            fetch('/api/check_payment', {
+                method: 'POST', headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ trx_id: currentTrxId })
+            }).then(r=>r.json()).then(d => {
+                if(d.status === 'paid') {
+                    clearInterval(checkInterval);
+                    tg.showAlert("Pembayaran Berhasil!");
+                    setTimeout(() => location.reload(), 2000);
+                } else if(d.status === 'expired') {
+                    clearInterval(checkInterval);
+                    tg.showAlert("QRIS Expired");
+                }
+            });
+        }
+        function checkPaymentManual() { checkPayment(); }
+
+
+        function toggleTheme() {
+            const curr = document.documentElement.getAttribute('data-theme');
+            const next = curr === 'light' ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', next);
+            document.getElementById('theme-btn').innerText = next === 'dark' ? '🌙' : '☀️';
+        }
+
+        const canvas = document.getElementById('meteor-canvas');
+        const ctx = canvas.getContext('2d');
+        let meteors = [];
+        function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        class Meteor {
+            constructor() { this.reset(); }
+            reset() {
+                this.x = Math.random() * canvas.width * 1.5;
+                this.y = Math.random() * -canvas.height;
+                this.length = Math.random() * 80 + 20;
+                this.speed = Math.random() * 4 + 2;
+                this.size = Math.random() * 2 + 1;
+                this.opacity = Math.random() * 0.8 + 0.2;
+            }
+            draw() {
+                ctx.beginPath();
+                ctx.moveTo(this.x, this.y);
+                ctx.lineTo(this.x - this.length, this.y + this.length);
+                ctx.strokeStyle = `rgba(255, 255, 255, ${this.opacity})`;
+                ctx.lineWidth = this.size;
+                ctx.lineCap = 'round'; ctx.stroke();
+            }
+            update() {
+                this.x -= this.speed; this.y += this.speed;
+                if (this.y > canvas.height + this.length) this.reset();
+            }
+        }
+        for(let i=0; i<30; i++) meteors.push(new Meteor());
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            meteors.forEach(m => { m.draw(); m.update(); });
+            requestAnimationFrame(animate);
+        }
+        animate();
+
+        checkUserLogin();
+        if (tg && tg.onEvent) {
+            tg.onEvent('webAppDataReceived', (data) => {
+                try {
+                    const parsed = JSON.parse(data);
+                    if (parsed.action === 'image_saved') {
+                        tg.showAlert("Gambar berhasil disimpan!");
+                    }
+                } catch (e) {
+                    console.log("Error parsing web app data:", e);
+                }
+            });
+        }
+    </script>
+</body>
+</html>

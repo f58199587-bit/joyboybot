@@ -1,0 +1,2996 @@
+name: 🇸🇦 Arabic
+natively: العربية
+
+authors:
+  - kenapasinan
+  - kynandevs
+
+valid_user: "{0}<b>يجب تحديد مستخدم (إما بالرد أو باسم المستخدم/المعرف)!</b>"
+need_meet: "{0}<b>يجب أن نلتقي قبل التفاعل!!</b>"
+go_heal: "{0}<b>اذهب للعلاج الآن!</b>"
+user_is_dev: "{0}<b>المستخدم: {1}|{2} هو مطور!!</b>"
+error: "{0}<b>حدث خطأ: {1}</b>"
+cberror: "{0}حدث خطأ: {1}"
+cbmediacaption_tolong: "ساعد في قص الوسائط واضبطها مرة أخرى!!"
+cbalert_text_tolong: "نص التنبيه طويل جدًا، يرجى إبقائه أقل من 200 حرف."
+cbmessage_not_found: "الرسالة غير موجودة"
+reply_needed: "{0}<b>تحتاج إلى الرد على رسالة!</b>"
+reply_format_button: "{0}<b>يرجى الرد على رسالة بتنسيق الزر الصحيح!</b>\n\nمثال:\nنص هنا `[زر 1|https://example.com] [زر 2|https://example2.com]`"
+reply_member: "{0}<b>تحتاج إلى الرد على عضو!</b>"
+only_admins: "{0}<b>هذا الأمر للمشرفين فقط!</b>"
+only_private: "{0}<b>لا يمكن استخدام هذا الأمر إلا في الدردشات الخاصة!</b>"
+only_groups: "{0}<b>لا يمكن استخدام هذا الأمر إلا في المجموعات!</b>"
+only_seller: "{0}<b>هذا الأمر للبائعين فقط!</b>"
+floodwait: "{0}<b>FloodWait انتظار `{1}` ثانية!</b>"
+cbfloodwait: "{0}FloodWait انتظار `{1}` ثانية!"
+is_member: "{0}<b>المستخدم عضو بالفعل!</b>"
+valid_command: "{0}<b>يرجى تقديم أمر صالح!</b>"
+reply_media: "{0}<b>تحتاج إلى الرد على رسالة وسائط (صورة أو فيديو)!</b>"
+reply_photo: "{0}<b>تحتاج إلى الرد على رسالة صورة!</b>"
+reply_video: "{0}<b>تحتاج إلى الرد على رسالة فيديو!</b>"
+reply_audio: "{0}<b>تحتاج إلى الرد على رسالة صوتية!</b>"
+reply_stickers: "{0}<b>تحتاج إلى الرد على رسالة ملصق!</b>"
+reply_stick_pack: "{0} **رد على ملصق لإضافته للحزمة**"
+reply_qrcode: "{0}<b>تحتاج إلى الرد على صورة رمز الاستجابة السريعة (QR)!</b>"
+reply_document: "{0}<b>يرجى الرد على مستند!!</b>"
+reply_text: "{0}<b>يرجى الرد على نص الرسالة أو التسمية التوضيحية</b>"
+reply_sticker_animated: "{0}<b>يرجى الرد على ملصق متحرك أو ملصق فيديو</b>"
+reply_db: "{0}<b>يرجى الرد على ملف ينتهي بـ .db أو الرد على ملف نسخ احتياطي zip.</b>"
+upload_by: "{0}<b>تم الرفع بواسطة:</b> {1}"
+cannot_send_media: "{0}<b>إرسال الوسائط معطل في هذه الدردشة!</b>"
+active: "{0}<b>مفعل</b>"
+deactive: "{0}<b>معطل</b>"
+chat_not_forum: "{0}<b>هذه الدردشة ليست منتدى!</b>"
+give_seconds: "{0}<b>يرجى تقديم عدد الثواني!</b>"
+on_off: "{0}<b>يرجى تقديم 'on' أو 'off'!</b>"
+give_prompt: "{0}<b>يرجى تقديم نص الموجه (prompt)!</b>"
+error_status: "{0}<b>حالة الخطأ: {1}</b>"
+ai_ask_with: "**<u>{0}</u>**\n<b>سؤال:</b>\n<blockquote>{1}</blockquote>\n\n**اكتب `stopped ask` لإنهاء المحادثة.**"
+ai_ask_with_2: "<b><u>{0}</u></b>\n<b>سؤال:\n<blockquote>{1}</blockquote>\n\nإجابة:\n</b>{2}\n\n**اكتب `stopped ask` لإنهاء المحادثة.**"
+conversation_ended: "**انتهت المحادثة.**"
+conversation_timeout: "**انتهت مهلة الجلسة!**\nتم إنهاء المحادثة لأنها وصلت إلى الحد الزمني 5 دقائق.\n\nاستخدم الأمر مرة أخرى لبدء محادثة جديدة."
+running_tasks: "{0}<i>المهمة {1} قيد التشغيل #<code>{2}</code>\nاكتب <code>{3}cancel {2}</code> لإلغاء المهام!</i>"
+proses_msg: "{0}<b>جارٍ معالجة طلبك، يرجى الانتظار...</b>"
+cbproses_msg: "{0}جارٍ معالجة طلبك، يرجى الانتظار..."
+provide_cancel_tasks: "{0}**يرجى تقديم معرف المهمة للإلغاء.\nاكتب `{1}tasks` لعرض قائمة المهام قيد التشغيل.**"
+no_active_tasks: "{0}<b>لم يتم العثور على مهام نشطة بالمعرف {1}!</b>"
+ended_task: "{0}<b>انتهت المهمة: #`{1}`</b>"
+chat_must_integer: "{0}<b>يجب أن يكون معرف الدردشة عددًا صحيحًا!</b>"
+max_characters: "{0}<b>الحد الأقصى للأحرف هو 4096 ولا أكثر!</b>"
+unsupported_type: "{0}<b>نوع الملف غير مدعوم!</b>"
+tasks_timeout: "{0}<b>انتهت مهلة المهمة للمعرف {1}!</b>"
+profile_updated: "{0}<b>تم تحديث الملف الشخصي بنجاح!</b>"
+sukses_join_group: "{0}<b>تم الانضمام بنجاح إلى المجموعة الخاصة</b>"
+sukses_join_group_batch: "{0}<b>اكتملت عملية الانضمام<b>\n\nتم الانضمام بنجاح: {1}\n\nمنضم بالفعل: {2}\n\nفشل: {3}"
+no_link_found: "{0}**لم يتم العثور على روابط!**"
+join_progres: "{0}<b>محاولة الانضمام إلى المجموعة {1}/{2}...\nالرابط: `{3}`</b>"
+sending_media: "{0}<b>جارٍ إرسال {1}...</b>"
+media_to_text: "{0}<b>الوسائط:</b> <a href='{1}'>اضغط هنا</a>\n<b>النتيجة:</b> `{2}`"
+sticker_webp_only: "{0}<b>يرجى الرد على ملصق غير متحرك وليس ملصق فيديو.</b>"
+valid_mmf: "{0}<b>يرجى استخدام الأمر: `{1} النص العلوي;النص السفلي`</b>"
+result_text: "{0}<b>النتيجة:</b>\n\n<code>{1}</code>"
+quotly_color: "{0}<b>قائمة الألوان لـ quotly:</b>"
+max_quotly_msg: "{0}<b>الحد الأقصى 10 رسائل</b>"
+empty_text: "{0}<b>لا يمكن أن يكون النص فارغًا</b>"
+give_lang: "{0}<b>يرجى تقديم رمز اللغة، مثال: `{1} ar`</b>"
+langs_setto: "{0}<b>تم تغيير لغة الترجمة بنجاح إلى: {1}-{2}</b>"
+limit_audio: "{0}<b>حجم الصوت كبير جدًا! الحد الأقصى لحجم الوسائط هو {1}.</b>"
+limit_video: "{0}<b>حجم الفيديو كبير جدًا! الحد الأقصى لحجم الوسائط هو {1}.</b>"
+limit_duration_audio: "{0}<b>مدة الصوت طويلة جدًا! الحد الأقصى لمدة الوسائط هو 3 ساعات.</b>"
+file: "ملف"
+give_url: "{0}<b>يرجى إعطائي رابط ويب صالح.</b>"
+give_url_telegram: "{0}<b>يرجى إعطائي رابط تيليجرام صالح</b>"
+error_tgs: "{0}<b>خطأ، يرجى تجربة ملصق آخر.</b>"
+download_msg: "{0}<b>يرجى الانتظار، جاري محاولة تنزيل {1}...</b>"
+no_task_running: "{0}**لا توجد مهمة قيد التشغيل!**"
+list_task_header: "<b>قائمة المهام:\n\n</b>"
+task_item: "<b>{0}. <code>{1}</code></b>\n"
+give_number: "{0}<b>يرجى إعطاء رقم صحيح وليس نصًا</b>"
+group_call_dead: "{0}**لا توجد محادثة صوتية/فيديو نشطة في هذه المجموعة. تأكد من بدء المحادثة الصوتية.**"
+preparing: "جارٍ التحضير..."
+file_not_found: "{0}<b>فشلت العملية لعدم العثور على الملف.</b>"
+download_file_info: |
+  **💡 معلومات {0}**
+
+  **🏷 الاسم: **{1} أو
+  **🧭 المدة: **{2}
+  **⚡ تم التنزيل بواسطة: **{3}
+dont_click_not_member: "اذهب إلى @{0} واشترِ الاشتراك!!"
+cbtasks_not_found: "هذه المهمة اكتملت أو تم إلغاؤها."
+cbdata_not_found: "البيانات غير موجودة، يبدو أنها قديمة. يرجى تكرار الطلب!!"
+btn_link_msg: "رابط الرسالة"
+btn_order_bot: "قم بالشراء من هنا"
+cb_order_bot: "عذراً يا أخي!! لا يمكنك استخدام هذه الميزة إذا لم تقم بشرائها\nاضغط على الزر أدناه إذا كنت تريد شراءها."
+cb_only_member: "أوه لا، هذه الميزة لأعضاء بوت المستخدم فقط"
+iq_google_search: "🔍 بحث Google - اكتب: google [استعلام]"
+iq_lk21_search: "🔍 بحث LK21 - اكتب: lk21 [استعلام]"
+iq_otaku_search: "🔍 بحث Otaku - اكتب: otaku [استعلام]"
+iq_yt_search: "🔍 بحث YouTube - اكتب: youtube [استعلام]"
+iq_tt_search: "🔍 بحث Tiktok - اكتب: tiktok [استعلام]"
+iq_spot_search: "🔍 بحث Spotify - اكتب: spot [استعلام]"
+iq_pin_search: "🔍 بحث Pinterest - اكتب: pint [استعلام]"
+my_owner: "👤 المالك الخاص بي"
+btn_cancel_tasks: "🚫 إلغاء المهمة {0}"
+btn_close: "🗑 إغلاق"
+btn_user_link: "👤 رابط المستخدم"
+btn_user_bio: "🖇 نبذة المستخدم"
+btn_chat_link: "💬 رابط الدردشة"
+btn_chat_bio: "🖇 نبذة الدردشة"
+btn_chatgpt_text: "وضع Chatgpt النصي"
+btn_chatgpt_audio: "وضع Chatgpt الصوتي"
+btn_next: "➡️ التالي"
+btn_link_web: "📮 الرابط"
+btn_back: "🔙 رجوع"
+btn_bckcat: "🔙 رجوع للفئة"
+btn_refresh: "🔄 تحديث"
+btn_addplaylist: "✚ قائمة التشغيل"
+btn_delplaylist: "🗑 قائمة التشغيل"
+btn_ctrl_stream: "⚙️ تحكم"
+btn_search_inline: "🔍 بحث مرة أخرى"
+btn_preview_aud: "🎧 معاينة"
+btn_play_audio: "🎧 تشغيل الصوت"
+btn_play_video: "📹 تشغيل الفيديو"
+btn_play_next: "❯"
+btn_play_prev: "❮"
+plan_lite: "⚡ خطة لايت"
+plan_basic: "🧩 خطة أساسية"
+plan_pro: "💎 خطة برو"
+
+buat_userbot: "✨ ابدأ إنشاء بوت مستخدم"
+buat_ulang_userbot: "✨ إعادة إنشاء بوت المستخدم"
+lanjut_buat_userbot: "✅ متابعة إنشاء بوت المستخدم"
+call_admins: "💬 تواصل مع المشرفين"
+btn_token: "🔑 المطالبة بالضمان"
+btn_rial: "🕰 تجربة يوزربوت"
+btn_reset_emoji: "🔄 إعادة تعيين الرموز التعبيرية"
+btn_reset_prefix: "🔄 إعادة تعيين البادئة"
+btn_restart_ubot: "🔄 إعادة تشغيل بوت المستخدم"
+btn_reset_text: "🔄 إعادة تعيين النص"
+btn_bahasa: "⚙️ إعدادات اللغة"
+btn_bulan: "{0} شهر"
+btn_confirm_pay: "💰 تأكيد ودفع"
+btn_aggre: "📃 قرأت وأوافق"
+btn_my_phone: "☎️ جهات اتصالي"
+btn_openmic: "🎙 فتح الميكروفون"
+btn_mutemic: "🔇 كتم الميكروفون"
+btn_lvc: "❌ مغادرة المحادثة الصوتية"
+btn_listos: "👥 المستمعون"
+btn_vctitle: "✏️ تعيين العنوان"
+cq_noacvc: "لا توجد محادثة صوتية نشطة في {0}"
+cq_micopn: "تم فتح الميكروفون في {0} {1}"
+cq_micmute: "تم كتم الميكروفون في {0} {1}"
+cq_lvc: "غادر المحادثة الصوتية في {0} {1}"
+btn_formatting: "تنسيق"
+btn_fillings: "الحشوات"
+btn_pause: "⏸️ إيقاف مؤقت"
+btn_skip: "⏭️ تخطي"
+btn_stop: "⏹️ إيقاف"
+btn_resume: "▶️ استئناف"
+btn_dln: "📥 راسلني خاص"
+btn_use_token: "🔑 استخدام الرموز المميزة"
+btn_revoke_token: "🔄 إبطال الرمز المميز"
+btn_yes: "✅ نعم، المطالبة برمز الضمان"
+btn_no: "❌ إلغاء الأمر"
+inline_player:
+  msg_play: |
+    <blockquote>📌 **العنوان:** {0}
+    ⏱️ **المدة:** {1}
+    📚 **النتيجة:** 1/{2}
+    </blockquote>
+  msg_playlist: |
+    <blockquote>📌 **العنوان:** {0}
+    ⏱️ **المدة:** {1}
+    📚 **إجمالي قائمة التشغيل:** 1/{2}
+    </blockquote>
+inline_spot_search:
+  msg_result2: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 الفنان:</b> {1}
+    <b>⏱️ المدة:</b> {2}
+    <b>📊 الشعبية:</b> {3}
+  msg_result: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 الفنان:</b> {1}
+    <b>💿 الألبوم:</b> {2}
+    <b>⏱️ المدة:</b> {3}
+    <b>📅 تاريخ الإصدار:</b> {4}
+  preview_avail: "<b>🎧 المعاينة:</b> متاحة\n\n"
+  preview_notavail: "<b>🎧 المعاينة:</b> غير متاحة\n\n"
+inline_pin_search:
+  btn_viewpin: "📌 عرض الدبوس"
+  btn_viewboard: "📁 عرض اللوحة"
+  btn_pinner: "👤 صاحب الدبوس" 
+  msg_result: |
+    <blockquote expandable>
+    <b>📌 {0}</b>
+
+    <b>👤 صاحب الدبوس:</b> {1} (@{2})
+    <b>📊 المتابعين:</b> {3}
+    <b>📁 اللوحة:</b> {4} ({5} دبابيس)
+    <b>❤️ التفاعلات:</b> {6}
+    <b>📅 تم الإنشاء:</b> {7}
+    <b>🔗 النوع:</b> {8}
+  desc: "<b>📝 الوصف:</b> {0}"
+inline_tiktok_search: 
+  btn_wm: "💧 تحميل بعلامة مائية"
+  btn_no_wm: "🎬 تحميل بدون علامة مائية"
+  msg_result: |
+    <blockquote expandable>
+    <b>📱 {0}</b>
+    <b>👤 المؤلف:</b> {1} (@{2})
+    <b>⏱️ المدة:</b> {3}
+    <b>👁️ المشاهدات:</b> {4}
+    <b>❤️ الإعجابات:</b> {5}
+    <b>💬 التعليقات:</b> {6}
+    <b>🔄 المشاركات:</b> {7}
+    <b>🎵 الموسيقى:</b> {7} - {8}
+
+    <i>مشغل بواسطة @{9}</i></blockquote>
+inline_error_fallback:
+  title: "🚫 فشل البحث {0}"
+  msg: "⚠️ يا إلهي، يرجى المحاولة لاحقًا، ربما الخادم معطل."
+inline_google_search:
+  msg: |
+    الوصف: {0}
+    
+    <blockquote><b>GoogleSearch - @{1}</blockquote></b>
+  btn_url: "🌐 فتح الموقع"
+inline_lk21: 
+  tv_series: "مسلسل تلفزيوني"
+  movie: "فيلم"
+  msg_result: |
+    <blockquote>"
+    <b>🎬 {0}</b>
+    <b>➜ النوع:</b> {1} {2}
+    <b>➜ السنة:</b> {3}
+    <b>➜ الجودة:</b> {4}
+    <b>➜ الصفحة:</b> <a href='{5}'>LK21</a>
+    <b>➜ التحميل:</b> <a href='{6}'>اضغط هنا</a>
+
+    <i>مشغل بواسطة @{7}</i>
+    </blockquote>
+  btn_view: "🎬 عرض التفاصيل"
+  btn_dl: "📥 تحميل"
+inline_yt_search:
+  btn_watch: "🎥 مشاهدة على YouTube"
+  btn_dl_vid: "🎬 تحميل"
+  btn_dl_aud: "🎵 تحميل"
+  add_result: |
+    <blockquote>🎬 **{0}**
+
+    📺 **القناة:** `{1}`
+    ⏱️ **المدة:** `{2}`
+    👁️ **المشاهدات:** `{3}`
+
+    🔗 **<a href="{4}">الرابط هنا</a>**
+
+    __🎯 النتائج {5} من YouTube__</blockquote>
+inline_streaming: 
+  msg_stream: |
+    <blockquote expandable>
+    <b>{0} قيد التشغيل {1}</b>
+
+    <b>العنوان: {2}</b>
+    <b>الرافع: {3}</b>
+    <b>المدة: <code>{4}</code></b>
+    <b>بواسطة: {5}</b>
+    </blockquote>
+inline_bmkg: |
+    <blockquote expandable>
+    <b>🔔 #أحدث_زلزال_تلقائي</b>
+
+    📅 <b>التاريخ:</b> <code>{0}</code>
+    🕒 <b>الساعة:</b> <code>{1}</code>
+    📍 <b>الموقع:</b> <code>{2}</code>
+    📌 <b>الإحداثيات:</b> <code>{3}</code>
+    💥 <b>الشدة:</b> <code>{4}</code>
+    📏 <b>العمق:</b> <code>{5}</code>
+    🌊 <b>الاحتمال:</b> <code>{6}</code>
+    😵 <b>المحسوس:</b> <code>{7}</code>
+    </blockquote>
+inline_chord: 
+    header: "<blockquote expandable><b>🎸 نتائج الكوردات</b>\n\n"
+    msg: |
+      <b>{0}. {1}</b>
+      🎤 {2}
+      🔗 <a href=\"{3}\">فتح الكورد</a>
+inline_font: "<b>يرجى اختيار الخطوط:</b>"
+inline_bola: "<b>اختر تاريخًا لعرض مباريات كرة القدم:</b>"
+cb_bola_match: "مباريات كرة القدم في {0}\n\n"
+inline_apk_moddy: |
+    **العنوان:** {0}
+    **التقييم:** {1} | {2}%
+    **النوع:** {3}
+inline_apkan1: |
+    **العنوان:** {0}
+    **المطور:** {1}
+    **التقييم:** {2} | {3}%
+    **النوع:** {4}
+inline_news: |
+    <blockquote expandable>
+    **العنوان:** {0}
+    **تم الرفع:** {1}
+    **المحتوى:** {2}
+    </blockquote>
+inline_comic: |
+    **العنوان:** {0}
+    **الفصول:** {1}
+    **الرابط:** {2}
+    **تم الرفع:** {3}
+inline_donghua: |
+    **العنوان:** {0}
+    **الحلقة:** {1}
+    **الرابط:** {2}
+inline_anime: |
+    **العنوان:** {0}
+    **الحلقة:** {1}
+    **الإصدار:** {2}
+    **الرابط:** <a href='{3}'>هنا</a>
+inline_help_func:
+    title: "أوامر Inline"
+    desc: "مساعدة متعلقة باستخدام Inline."
+    input_msg: "اضغط على زر للبدء."
+    source_code: "كود المصدر"
+    buy_source_code: "راسل المالك إذا كنت تريد شراءه"
+    here_my_owner: "هنا المالك الخاص بي، يمكنك التواصل معه بالنقر على الزر أدناه."
+inline_running_tasks: "<b>المهمة قيد التشغيل #<code>{0}</code>. انقر فوق الزر لإلغاء المهمة!</b>"
+inline_set_topic:
+    inline_title: "حدد موضوعًا لسلسلة الرسائل"
+    topic_list: "<blockquote expandable><b>قائمة المواضيع {0}\nيرجى تحديد موضوع لتنظيمه:\n</b>"
+    total_topic: "\n\n<b>إجمالي المواضيع: {0}</b></blockquote>"
+inline_info: 
+    info_msg_user: |
+      <blockquote expandable><b>معلومات المستخدم:</b>
+        <b>الاسم:</b> <b><a href='tg://user?id={0}'>{1} {2}</a></b>
+            <b>المعرف:</b> <code>{3}</code>
+            <b>معرف DC:</b> {4}
+            <b>تاريخ الإنشاء:</b> {5}
+            <b>بوت:</b> {6}
+            <b>محظور عالميًا:</b> {7}
+            <b>مميز:</b> {8}
+    info_msg_chat: |
+      <blockquote expandable><b>معلومات الدردشة:</b>
+        <b>الاسم:</b> <b><a href='https://t.me/c/{0}'>{1}</a></b>
+            <b>معرف DC:</b> {2}
+            <b>المعرف:</b> <code>{3}</code>
+    info_same_group: "      <b>مجموعة_مشتركة:</b> {0}\n"
+    info_join_date: "      <b>تاريخ_الانضمام:</b> {0}\n"
+    info_chat_react: "      <b>التفاعلات:</b> {0}\n"
+    info_chat_online: "      <b>عدد_المتصلين:</b> {0}\n"
+    info_chat_pinned: "      <b>مثبت:</b> <b><a href='{0}'>رسالة مثبتة</a></b>\n"
+    info_chat_linked: "      <b>دردشة_مرتبطة:</b> <b><a href='https://t.me/c/{0}/1'>دردشة مرتبطة</a></b>\n"
+inline_chatgpt: "**يرجى اختيار نموذج للذكاء الاصطناعي:**"
+inline_alive: 
+    status_admin: "[مشرفون]"
+    status_seller: "[بائع]"
+    status_member: "[عضو]"
+    inline_msg: |
+      <blockquote><b>{0}</b>
+          <b>الحالة:</b> {1} 
+          <b>معرف DC:</b> <code>{2}</code>
+          <b>خطة_البوت:</b> **{3}**
+          <b>بينغ DC:</b> <code>{4} مللي ثانية</code>
+          <b>مضاد_الخاص:</b> <code>{5}</code>
+          <b>المستخدمون:</b> <code>{6} مستخدم</code>
+          <b>المجموعات:</b> <code>{7} مجموعة</code>
+          <b>بوتات_المستخدم:</b> <code>{8} بوت</code>
+          <b>وقت_التشغيل:</b> <code>{9}</code>
+          <b>ينتهي:</b> <code>{10}</code>
+      </blockquote>
+setplan_valid: "{0}<b>استخدم التنسيق: `{1} user_id/username plan`</b>\n<b>مثال:</b> `{1} @username is_pro`"
+setplan_validplan: "{0}<b>يرجى تقديم الخطة `lite` أو `basic` أو `is_pro`.</b>"
+setplan_sukses: "{0}<b>تم تعيين خطة المستخدم {1} من: `{2}` إلى `{3}`.</b>"
+give_akses_valid: "{0}<b>استخدم التنسيق: `{1} [user_id/username - أشهر]`</b>"
+akses_already_have: "{0}<b>المستخدم بالمعرف: {1} لديه حق الوصول بالفعل!</b>"
+akses_sukses: "{0}<b>تم منح وصول {1} لـ {2}!! يرجى الذهاب إلى @{3}</b>"
+akses_none: "{0}<b>البيانات غير موجودة.</b>"
+unprem_sukses: "{0} <b>تمت إزالة {1} بنجاح</b>"
+restart: "<b>✅ تم إيقاف البوت بنجاح. جاري محاولة إعادة تشغيل بوت المستخدم!!</b>"
+update_restart: "<blockquote expandable>{0}</blockquote>\n\n♻️ <i>جارٍ إعادة التشغيل لتحميل التغييرات...</i>"
+eval_sukses: "{0}{1}<b>الإدخال:</b>\n<pre language='python'>{2}</pre>\n<b>الإخراج:</b>\n<pre language='python'>{3}</pre>\nوقت التنفيذ: {4} "
+eval_execute: "{0}<i>جارٍ معالجة تقييم pyrogram..</i>"
+execute_timeout: "<b>انتهت المهلة!!</b>"
+execute_sukses: "\n{0}<b>اكتمل الأمر في `{1}` ثانية.</b>"
+shell_execute: "{0}__جارٍ تنفيذ الصدفة {1}...__"
+restore_sukses: "<blockquote>{0}<b>تم استعادة قاعدة البيانات بنجاح، انتظر لحظة ليعيد البوت التشغيل.</blockquote></b>"
+db_not_found: "{0}**لا يوجد ملف .db في الملف.**"
+contact_admins: "يرجى كتابة الرسالة التي تريد نقلها مع هاشتاج #ask ويرجى انتظار رد المشرف."
+deleted_user: "<b> ✅ {0} تم حذفه من قاعدة البيانات</b>"
+status_text_expired: "منتهية الصلاحية"
+remaining_text_expired: "**انتهت الصلاحية منذ {0} يوم**"
+status_text_day_0: "اليوم الأخير"
+remaining_text_day_0: "**المتبقي {0} ساعة**"
+status_text_day_3: "تنتهي قريبًا"
+status_text_aktif: "نشط"
+remaining_text_aktif: "**المتبقي {0} يوم**"
+start_msg: |
+  <b>✨ مرحبًا، {0}!</b>
+
+  <b>🤖 أنا <u>[{1}](https://t.me/{2})</u> مساعد ذكي سيساعدك في إنشاء بوتات المستخدم بسهولة وسرعة.
+
+  🎯 <b>ميزات ممتازة:</b>
+
+  • 📱 <b>متعدد العملاء</b> - تشغيل عدة بوتات مستخدم في وقت واحد
+  • 🌐 <b>متعدد اللغات</b> - متاح بعدة لغات
+  • ⚡ <b>أداء عالي</b> - سريع وفعال
+  • 🛠️ <b>إعداد سهل</b> - تكوين بسيط
+  • 🔄 <b>تحديث تلقائي</b> - محدث دائمًا</b>
+start_msg_member: |
+  <b>🎉 مرحبًا، {0}! أهلاً بعودتك!</b> 👋
+
+  <b>━━━━━━━━━━━━━━━━━━━━</b>
+
+  <b>📊 <u>حالة حسابك</u></b>
+
+  <b>🏷️ <u>معلومات الحزمة:</u></b>
+  ├ <b>الخطة:</b> <code>{1}</code>
+  ╰ <b>البادئة:</b> <code>{2}</code>
+
+  <b>⏳ <u>الوقت النشط:</u></b>
+  ├ <b>الحالة:</b> {3} <code>{4}</code>
+  ╰ <b>الوقت المتبقي:</b> {5}
+
+  <b>🔐 <u>رمز الحساب:</u></b>
+  <code>{6}</code>
+category_text: |
+  <b>╭─   📁 الفئة: <u>{0}</u></b> 
+  <b>├ 👤 المستخدم: {1}</b> 
+  <b>├ {2}</b> 
+  <b>├ 🔰 البادئة:</b> <code>{3}</code>
+  <b>╰ 📦 الوحدات:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>حدد الوحدة أدناه</b>
+plan_help: |
+  <b>╭─   👤 المستخدم: {0}</b>
+  <b>├ {1}</b>
+  <b>├ 🔰 البادئة:</b> <code>{2}</code>
+  <b>├ 📦 الإضافات:</b> <code>{3}</code>
+  <b>╰ 🗂️ الفئات:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>اختر الفئة:</b>
+see_markdown: "{0}**يرجى مراجعة التنسيق في المساعدة المضمنة**"
+help_media_set: "{0}<b>تم تعيين وسائط المساعدة إلى: {1}"
+help_suggestion: "{0}<b><code>{1}</code> غير موجود، هل تقصد <code>{2}</code>؟</b>"
+help_not_found: "{0}<b><code>{1}</code> غير موجود</b>"
+find_category: "{0}<b>لم يتم العثور على وحدات في الفئة <code>{1}</code></b>"
+found_category: |
+  <b>الفئة {0}</b>
+
+  <b>الوحدات المتاحة ({1}):</b>
+final_category: "\n**استخدم <code>{0}help &lt;اسم_الوحدة&gt;</code> لرؤية مساعدة مفصلة لكل وحدة.**"
+alive_media_disable: "{0}**تم تعطيل وسائط التشغيل.**"
+reset_text_done: "{0}<b>تمت إعادة تعيين النص المخصص الخاص بك</b>"
+reset_emoji_done: "{0}<b>تمت إعادة تعيين الرموز التعبيرية المخصصة الخاصة بك!!</b>"
+reset_prefix_done: "{0}<b>تمت إعادة تعيين البادئة الخاصة بك إلى: `{1}` .</b>"
+restart_ubot_done: "{0}<b>تمت إعادة تشغيل بوت المستخدم {1} {2} | {3}.</b>"
+request_bot: "يرجى استخدام الأمر /request عن طريق الرد على رسالة نصية أو وسائط مع تعليق. واشرح الميزات التي تريدها بالتفصيل لتسهيل الأمر على المشرف."
+request_bot_sukses: "تم إرسال تقريرك بنجاح. يرجى انتظار رد من المشرف."
+lapor_bug: "يرجى استخدام الأمر /bug أثناء الرد على رسائل خطأ نصية أو رسائل وسائط مع تعليقات."
+lapor_bug_sukses: "تم إرسال تقريرك بنجاح. يرجى انتظار رد من المشرف."
+download_pmbot: "📥 **جارٍ التنزيل...**\n\n⏳ قد يستغرق هذا بضع دقائق..."
+policy_message: |
+  <b>🤖 {0} -السياسات والشروط</b>
+
+  <b>💫 سياسة الاسترداد</b>
+  • يحق لك استرداد الأموال في غضون 48 ساعة من الشراء
+  • الاسترداد صالح فقط إذا لم تكن قد استخدمت الخدمة
+  • استخدام أي ميزة يلغي الحق في الاسترداد
+
+  <b>🛟 دعم العملاء</b>
+  • الدليل الكامل متاح في هذا البوت
+  • معلومات مخاطر بوت المستخدم: [اقرأ هنا](https://telegra.ph/RESIKO-USERBOT-08-09)
+  • الشراء = الموافقة على جميع المخاطر
+
+  <b>✅ التالي</b>
+    • اضغط 📃 <b>أوافق</b> لمواصلة الشراء
+    • اضغط 🏠 <b>القائمة الرئيسية</b> للعودة
+payment_text: |
+  <blockquote><b>قبل متابعة الدفع، يرجى تحديد المدة أولاً.
+
+  السعر شهريًا: <code>{0}</code>
+
+  🎁 الخصم: <code>{1}</code>
+  🔖 السعر الإجمالي: <code>{2}</code>
+  🗓️ فترة النشاط: <code>{3} أشهر</code>
+  🛒 الخطة: <code>{4}</code>
+
+  🎉 خصومات متاحة عند الشراء:
+    • 5 أشهر أو أكثر: IDR 25,000 (حتى 25%)
+    • 12 شهرًا أو أكثر: IDR 80,000 (حتى 33%)
+
+  ✅ انقر فوق زر التأكيد أدناه لإجراء الدفع.</b></blockquote>
+chose_plan: |
+  **⚡ خطة لايت**
+        <blockquote expandable>
+        الوصول إلى حوالي 20 ميزة أساسية خفيفة ومناسبة للمبتدئين.
+        تحقق من تفاصيل الميزة على زر ⚡ خطة لايت.
+        يمكن أن يتغير عدد الميزات وفقًا لتطور المطور.
+        </blockquote>
+
+  **🧩 خطة أساسية**
+        <blockquote expandable>
+        استمتع بالوصول إلى حوالي 50 ميزة متفوقة تلبي المتطلبات القياسية.
+        تحقق من جميع الميزات على زر 🧩 خطة أساسية.
+        يمكن أن تزيد الميزات أو تنقص وفقًا لتطوير المطور.
+        </blockquote>
+
+  **💎 خطة برو**
+        <blockquote expandable>
+        افتح جميع القدرات مع حوالي 90 ميزة مميزة كاملة جدًا!
+        شاهد قائمة الميزات الكاملة على زر 💎 خطة برو.
+        ستستمر الميزات في التطور ويمكن أن تتغير وفقًا لقرارات المطور.
+        </blockquote>
+
+  **يرجى اختيار خطة قبل إجراء الدفع!**
+max_create_ubot: |
+  <b>❌ لا يمكن إنشاء بوت مستخدم!</b>
+  <b>📚 لأنه وصل إلى الحد المحدد: {0}</b>
+  <b>👮‍♂ يرجى الاتصال بالمشرفين. </b>
+cant_create_user_expired: "**فترة نشاطك `{0}` تجاوزت الحد الزمني المحدد، لذا لا يمكنك تثبيت بوت المستخدم مرة أخرى\n\nيرجى إجراء دفعة أخرى لتثبيت بوت المستخدم!!**"
+phone_ask: "<blockquote><b>يرجى النقر فوق زر <u>اتصل بي</u> لإرسال رقم هاتف تيليجرام الخاص بك.</b></blockquote>"
+sending_otp: "<b><blockquote>جارٍ إرسال رمز OTP...</blockquote></b>"
+check_otp: "<b><blockquote>يرجى التحقق من رمز OTP من <a href=tg://openmessage?user_id=777000>حساب تيليجرام الرسمي</a>. أرسل رمز OTP هنا بعد قراءة التنسيق أدناه.</b>\n\nإذا كان رمز OTP هو <code>12345</code> يرجى <b>[إضافة مسافة]</b> أرسله هكذا <code>1 2 3 4 5</code>.</blockquote></b>"
+canceled_proses: "<blockquote><b>تم إلغاء العملية.</b></blockquote>"
+wrong_otp: "<b>❌ رمز OTP غير صحيح. حاول مرة أخرى.</b>"
+expired_otp: "<b>❌ انتهت صلاحية رمز OTP. يرجى تكرار العملية.</b>"
+input_2step: "<b><blockquote>قام حسابك بتفعيل التحقق بخطوتين. يرجى إرسال كلمة المرور.</blockquote></b>"
+wrong_v2l: "<b>❌ كلمة المرور (V2L) التي أدخلتها خاطئة!!. يرجى إدخالها بشكل صحيح.</b>"
+using_yourself: "<blockquote><b>استخدم حسابك الخاص، وليس حساب شخص آخر!!</b></blockquote>"
+userbot_activate: |
+  <blockquote expandable><b>🔥 {0} تم التنشيط بنجاح
+
+  ➡️ الحساب: <a href=tg://openmessage?user_id={1}>{2} {3}</a>
+  ➡️ المعرف: <code>{4}</code>
+  ➡️ الخطة: <b>{5}</b>
+  ➡️ البادئات: {6}
+  ➡️ الرمز المميز: <code>{7}</code>
+  ➡️ الفترة النشطة: {8}</b></blockquote>
+
+  <blockquote><b>يستخدم الرمز المميز الخاص بك للمطالبة بضمان Ubot، 
+  إذا كنت تريد تبديل الحسابات أو تم حظر حسابك بواسطة تيليجرام.
+  يرجى تخزين الرمز المميز الخاص بك بأمان.</b></blockquote>
+text_markdown: "**لعرض تنسيق markdown يرجى النقر فوق الزر أدناه.**"
+text_formatting: |
+    > **تنسيق Markdown**
+    > يمكنك تنسيق رسائلك باستخدام **عريض**، _مائل_، --تسطير--، ~~يتوسطه خط~~، والمزيد.
+    >
+    > `<code>codeword</code>`: تُستخدم علامات الاقتباس العكسية للخطوط ذات العرض الثابت. تظهر كـ: `code word`.
+    >
+    > `<i>italic</i>`: يُستخدم التسطير للخطوط المائلة. تظهر كـ: __italicized words__.
+    >
+    > `<b>bold</b>`: تُستخدم النجمة للخطوط العريضة. تظهر كـ: **bold words**.
+    >
+    > `<u>underline</u>`: يجعل النص --مسطرًا--.
+    >
+    > `<strike>strike</strike>`: تُستخدم التيلدا للنص الذي يتوسطه خط. تظهر كـ: ~~strikethrough~~.
+    >
+    > `<spoiler>spoiler</spoiler>`: تُستخدم الخطوط العمودية المزدوجة للمفسدين. تظهر كـ: ||spoiler||.
+    >
+    > `[hyperlink](example)`: هذا هو التنسيق المستخدم للارتباطات التشعبية.
+    >
+    > `<blockquote>quote text</blockquote>`: هذا هو التنسيق لـ > نص مقتبس >
+    >
+    > `Hello Here [Button 1|https://link.com]` : هذا هو التنسيق المستخدم لإنشاء الزر.
+    > `Hello Here [Button 1|t.me/kynansupport][Button 2|t.me/kontenfilm|same]` : سيؤدي هذا إلى إنشاء أزرار جنبًا إلى جنب.
+    >
+    > يمكنك أيضًا إنشاء زر callback_data باستخدام `cb_` في البداية
+    > إذا كنت تريد عمل نسخة من النص، استخدم Hello Here `[Click To Copy|copy:1234]`
+    > مثال على callback `Hello Here [Button 1|data][Button 2|data|same]`
+    >
+    > يمكنك أيضًا إنشاء زر إجابة رد اتصال بعلامة `alert:` في البداية
+    > مثال على إجابة رد الاتصال `Hello Here [Button 1|alert: Bad click][Button 2|alert: Don't click but boong|same]`
+    >
+    > يمكنك أيضًا إنشاء نص قابل للطي بأزرار
+    > مثال `<blockquote expandable>I am NavyUbot developed by @kenpanan and I am the 3rd generation userbot after KN-Userbot I am more perfect than the previous generation because I was created with flexibility as a priority</blockquote> [Owner|https://t.me/kenapanan]`
+text_fillings: |
+  <blockquote expandable>
+  <b>الحشوات</b>
+  
+  يمكنك أيضًا تخصيص محتوى رسالتك ببيانات سياقية.
+  <b>الحشوات المدعومة:</b>
+  
+  <code>{first}</code>: الاسم الأول للمستخدم.
+  <code>{last}</code>: اسم العائلة للمستخدم.
+  <code>{fullname}</code>: الاسم الكامل للمستخدم.
+  <code>{username}</code>: اسم المستخدم للمستخدم. إذا لم يكن لديه، سيتم ذكر المستخدم.
+  <code>{mention}</code>: يذكر المستخدم باسمه الأول.
+  <code>{id}</code>: معرف المستخدم.
+  <code>{date}</code>: التاريخ
+  <code>{day}</code>: اليوم
+  <code>{month}</code>: الشهر
+  <code>{year}</code>: السنة
+  <code>{hour}</code>: الساعة
+  <code>{minute}</code>: الدقيقة.</blockquote>
+new_titlevc_ask: "**أرسل لي العنوان الجديد للمحادثة الصوتية في {0}**\n\n__لديك دقيقتان لإرسال العنوان، سيتم إلغاء هذا الطلب بعد دقيقتين.__"
+cq_canged_vctitle: "تم تغيير عنوان المحادثة الصوتية إلى '{0}' من {1}"
+chat_restricted: "{0}<b>الدردشة مقيدة {1}!</b>\n"
+chat_slowmode: "{0}<b>الدردشة في الوضع البطيء {1} ثانية، {2}!</b>\n"
+chat_forbidden: "{0}<b>الدردشة محظورة {1}!</b>\n"
+chat_send_plain: "{0}<b>لا يمكن إرسال رسالة نصية عادية إلى الدردشة {1}!</b>\n"
+user_banned_channel: "{0}<b>المستخدم محظور في القناة {1}!</b>\n"
+chat_acceptable: "{0}<b>الدردشة غير مقبولة {1}!</b>\n"
+chat_inline_disabled: "{0}<b>الدردشة عطلت التضمين (inline) {1}!</b>\n"
+kick: "{0}<b>تم طرد المستخدم {1}</b>"
+unban: "{0}<b>تم رفع الحظر: {1}!</b>"
+ban: "{0}<b>تم حظر المستخدم {1}</b>"
+unpin: "{0}<b>تم إلغاء تثبيت [هذه]({1}) الرسالة!</b>"
+pin: "{0}<b>تم تثبيت [هذه]({1}) الرسالة!</b>"
+mute: "{0}<b>تم كتم المستخدم {1}!</b>"
+unmute: "{0}<b>تم إلغاء كتم المستخدم {1}!</b>"
+promote: "{0}<b>تمت ترقية المستخدم {1}!</b>"
+demote: "{0}<b>تم تخفيض المستخدم {1}!</b>"
+ban_ghosts: "{0}<b>تم حظر الحسابات المحذوفة بنجاح: `{1}`، فشل: `{2}`!</b>"
+no_ghosts: "{0}<b>لا توجد حسابات محذوفة هنا!</b>"
+reported: "{0}<b>تم الإبلاغ للمشرفين، المستخدم: {1}!</b>"
+group_desc: "{0}<b>يرجى تقديم مواصفات الأمر! `{1}group [desc, title, media]` [نص هنا أو رد على النص]!</b>\n\nمثال: `{1}group desc مرحبًا في مجموعتنا!`"
+title_changed: "{0}<b>تم تغيير عنوان المجموعة إلى:</b> {1}"
+desc_changed: "{0}<b>تم تغيير وصف المجموعة إلى:</b>\n{1}"
+media_changed: "{0}<b>تم تغيير صورة المجموعة!</b>"
+need_user_title: "{0}<b>يرجى تقديم مستخدم وعنوان! مثال: `{1}title [username أو رد] [عنوان جديد]`</b>"
+user_title_set: "{0}<b>تم تعيين عنوان المستخدم بنجاح: {1} `{2}` إلى: `{3}`</b>"
+autobc_need_text: "{0}<b>يرجى تقديم نص البث أو الرد على رسالة!</b>"
+autobc_turned: "{0}<b>تم تحويل البث التلقائي {1}!</b>"
+autobc_saved: "{0}<b>تم حفظ رسالة البث التلقائي!</b>"
+autobc_delay: "{0}<b>تم تعيين تأخير البث التلقائي إلى `{1}` ثانية!</b>"
+autobc_del_need_value: "{0}<b>يرجى إعطاء رقم أو 'all' لحذف الكل!</b>"
+autobc_deleted_all: "{0}<b>تم حذف جميع رسائل البث التلقائي!</b>"
+autobc_deleted: "{0}<b>تم حذف رسالة البث التلقائي في الفهرس `{1}`!</b>"
+autobc_empty: "{0}<b>لم يتم العثور على رسائل بث تلقائي!</b>"
+autobc_list: "{0}<b>رسائل البث التلقائي الخاصة بك:</b>\n\n"
+autobc_not_running: "لا يوجد بث بعد!"
+autobc_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> حالة البث التلقائي:\n\n<emoji id=5316727448644103237>👤</emoji> الحالة: {0}\n<emoji id=5260535596941582167>🗓️</emoji> المجموعات: {1}\n<emoji id=5258419835922030550>⌛</emoji> التأخير: {2} ثانية\n<emoji id=5296385246579670377>📑</emoji> الرسائل المحفوظة: {3} رسالة\n<emoji id=5260687119092817530>🔃</emoji> الجولات: {4} مرات\n<emoji id=5199457120428249992>⏰</emoji> آخر بث: {5}__</b></blockquote>"
+autobc_limit: "{0}<b>تم تحويل الحد التلقائي {1}.</b>"
+autobc_topic_need_value: "{0}<b>أعطني معرف الدردشة أو رابط الدعوة ويجب أن تكون قد انضممت بالفعل إلى الدردشة.\nمثال: `{1} topic -10032472835` أو `{1} topic https://t.me/+C1v5xvq318dlNDMx`.</b>"
+autofw_need_link: "{0}**يرجى إضافة رابط قبل تعيينه للتشغيل!!**\n**مثال:** `{1} add https://t.me/kynansupport/1884`"
+autofw_turned: "{0}<b>تم تحويل التوجيه التلقائي {1}!</b>"
+autofw_saved: "{0}<b>تم حفظ التوجيه التلقائي!</b>"
+autofw_delay: "{0}<b>تم تعيين تأخير التوجيه التلقائي إلى `{1}` ثانية!</b>"
+autofw_deleted: "{0}<b>تم حذف رسالة التوجيه التلقائي!</b>"
+autofw_empty: "{0}<b>لم يتم العثور على رسالة توجيه تلقائي!</b>"
+autofw_found: "{0}<b>هذا هو رابط التوجيه التلقائي gcast الخاص بك: {1}</b>"
+autofw_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> حالة التوجيه التلقائي:\n\n<emoji id=5316727448644103237>👤</emoji> الحالة: {0}\n<emoji id=5260535596941582167>🗓️</emoji> المجموعات: {1}\n<emoji id=5258419835922030550>⌛</emoji> التأخير: {2} ثانية\n<emoji id=5296385246579670377>📑</emoji> الرسائل المحفوظة: {3}\n<emoji id=5260687119092817530>🔃</emoji> الجولات: {4} مرات\n<emoji id=5199457120428249992>⏰</emoji> آخر توجيه: {5}__</b></blockquote>"
+autoread_time_set: "{0}<b>تم تعيين وقت القراءة التلقائية إلى `{1}` ثانية!</b>"
+autoread_turned: "{0}<b>تم تحويل نوع القراءة التلقائية {1} إلى {2}!</b>"
+autoread_time: "{0}<b>وقت القراءة: `{1}` ثانية</b>"
+autoread_status: "{0}**حالة القراءة التلقائية**\n"
+valid_bc_command: "{0}<code>{1}</code> <b>[group, private, all أو db, topic]</b>"
+error_bc: "{0}**خطأ {1}:**\n"
+broadcast_sent_error: "<blockquote expandable><b>{0}نجح البث</b>\n\n<b>{1}نجاح: {2}</b>\n<b>{3}فشل: {4}</b>\n<b>{5}النوع: {6}</b>\n<b>{7}معرف المهمة: `{8}`</b>\n<b>{9}{10}</b>\n\n<b>اكتب <code>{11}bc-error</code> لعرض الفشل في البث.</b></blockquote>"
+broadcast_sent: "<blockquote expandable><b>{0}نجح البث</b>\n\n<b>{1}نجاح: {2}</b>\n<b>{3}فشل: {4}</b>\n<b>{5}النوع: {6}</b>\n<b>{7}معرف المهمة: `{8}`</b>\n<b>{9}{10}</b></blockquote>"
+no_errors_found: "{0}<b>لم يتم العثور على أخطاء في ملف السجل.</b>"
+broadcast_log: "{0}<b>سجل أخطاء البث:</b>\n\n<blockquote expandable>{1}</blockquote>"
+broadcast_no_db: "{0}<b>ليس لديك broadcastdb !! يرجى كتابة `{1}add-bcdb` في المجموعة أو المستخدم.</b>"
+addbl_success: "{0}<b>تمت إضافة الدردشة إلى القائمة السوداء: {1}!</b>"
+is_addbl: "{0}<b>الدردشة موجودة بالفعل في القائمة السوداء: {1}!</b>"
+removebl_success: "{0}<b>تمت إزالة الدردشة من القائمة السوداء: {1}!</b>"
+is_not_addbl: "{0}<b>الدردشة ليست في القائمة السوداء: {1}!</b>"
+delbl_all: "{0}<b>تم حذف جميع الدردشات من {1}!</b>"
+bl_empty: "{0}<b>لا توجد دردشات في القائمة السوداء!</b>"
+bl_list: "{0}<b>دردشات القائمة السوداء الخاصة بك {1}:</b>\n\n"
+is_bcdb: "{0}<b>الدردشة موجودة بالفعل في Broadcastdb: {1}!</b>"
+not_bcdb: "{0}<b>الدردشة ليست في broadcastdb: {1}</b>"
+add_bcdb: "{0}<b>تمت إضافة هذه الدردشة إلى broadcastdb: {1}!</b>"
+remove_bcdb: "{0}<b>تمت إزالة هذه الدردشة من broadcastdb: {1}!</b>"
+bcdb_empty: "{0}<b>Broadcastdb الخاص بك فارغ!</b>"
+bcdb_list: "{0}<b>دردشات Broadcastdb الخاصة بك {1}:</b>\n\n"
+valid_spam_command: "{0}<b>الاستخدام `{1}{2}` [الكمية] {3}[نص/رد نص]`</b>"
+chatbot_turned: "{0}<b>تم تحويل Chatbot {1}!</b>"
+lock_types: "**أنواع القفل المتاحة:**\n- `all` = الكل\n- `msg` = الرسائل\n- `media` = الوسائط، مثل الصور والفيديو.\n- `polls` = استطلاعات الرأي\n- `invite` = إضافة مستخدمين للمجموعة\n- `pin` = تثبيت الرسائل\n- `info` = تغيير معلومات المجموعة\n- `webprev` = معاينة صفحات الويب\n- `inline` = البوتات المضمنة\n- `games` = بوتات الألعاب\n- `stickers` = الملصقات\n- `topic` = إدارة المواضيع\n- `gifs` = صور متحركة\n- `audio` = صوتيات\n- `document` = مستندات\n- `photo` = صور\n- `plain` = نص عادي\n- `video_note` = ملاحظة فيديو\n- `video` = فيديو\n- `voice` = رسائل صوتية"
+lock_need_type: "{0}<b>يرجى تقديم نوع {1}!</b>"
+lock_invalid_type: "{0}<b>أنواع {1} غير صالحة: {2}!</b>\n<>استخدم <code>{3}locktypes</code> للحصول على أنواع {1}."
+unlocked: "{0}مفتوح"
+locked: "{0}مغلق"
+lock_msg_all: "{0} **كل الأذونات من هذه الدردشة!**"
+lock_changed: "{0} <b>{1}</b> لهذه الدردشة."
+lock_show_perm: "<b>{0}أذونات الدردشة:</b>\n\n<b>إدارة الموضوع:</b> {1}\n<b>معاينة صفحة الويب:</b> {2}\n<b>تغيير المعلومات:</b> {3}\n<b>دعوة مستخدمين:</b> {4}</b>\n<b>تثبيت الرسائل:</b> {5}\n<b>إرسال الرسائل:</b> {6}\n<b>إرسال الوسائط:</b> {7}\n<b>إرسال الملصقات:</b> {8}\n<b>إرسال الاستطلاعات:</b> {9}\n<b>إرسال الصور المتحركة:</b> {10}\n<b>إرسال الألعاب:</b> {11}\n<b>إرسال مضمن:</b> {12}\n<b>إرسال الصوتيات:</b> {13}\n<b>إرسال المستندات:</b> {14}\n<b>إرسال الصور:</b> {15}\n<b>إرسال نص عادي:</b> {16}\n<b>إرسال ملاحظة فيديو:</b> {17}\n<b>إرسال فيديو:</b> {18}\n<b>إرسال رسالة صوتية:</b> {19}"
+getmute_empty: "{0}<b>لم يتم العثور على قيود!</b>"
+getmute_list: "{0}<b>الدردشات المقيدة:</b>\n\n{1}"
+valid_leave_command: "{0}**يرجى تحديد الأمر!**\n**مثال: `{1}` [group, channel, mute أو global].**"
+leave_mute_sukses: "{0}<b>تمت مغادرة {1} دردشات مكتومة بنجاح!</b>"
+leave_command_sukses: "{0}<b>تمت مغادرة {1} بنجاح من الدردشات {2} فشل {3}!</b>"
+isbl_leave: "{0}<b>ChatID {1} موجود بالفعل في القائمة السوداء للمغادرة!</b>"
+notbl_leave: "{0}<b>ChatID {1} ليس في القائمة السوداء للمغادرة!</b>"
+bl_leave_added: "{0}<b>تمت إضافة ChatID {1} إلى القائمة السوداء للمغادرة!</b>"
+bl_leave_delete: "{0}<b>تمت إزالة ChatID {1} من القائمة السوداء للمغادرة!</b>"
+bl_leave_all: "{0}<b>تم حذف جميع الدردشات بنجاح من القائمة السوداء للمغادرة!</b>"
+bl_leave_empty: "{0}<b>القائمة السوداء للمغادرة فارغة!</b>"
+bl_leave_list: "{0}<b>دردشات القائمة السوداء للمغادرة الخاصة بك:</b>\n\n"
+endchat_done: "{0}<b>تم إنهاء الدردشة {1} بنجاح!</b>"
+create_need_type: "{0}<b>يرجى الاستخدام: `{1} gc` لإنشاء مجموعة، أو `{1} ch` لإنشاء قناة.</b>"
+create_success: "{0}<b>تم إنشاء {1} بنجاح: [{2}]({3})</b>"
+getlink_success: "{0}<b>تم إنشاء رابط الدعوة!</b>\n\n<b>معرف الدردشة:</b> `{1}`\n<b>حد الأعضاء:</b> `{2}`\n<b>الرابط:</b> {3}"
+chat_member_count: "{0}<b>إجمالي الأعضاء في المجموعة: {1} هو `{2}` عضو.</b>"
+chat_online_count: "{0}<b>يوجد حاليًا `{1}` عضو متصل في المجموعة: {2}.</b>"
+chat_msg_count: "{0}<b>إجمالي الرسائل المرسلة بواسطة {1} في {2} هو `{3}` رسالة.</b>"
+invite_added: "{0}<b>تمت دعوة {1} بنجاح!</b>"
+invite_error: "{0}<b>لا يمكن الدعوة بسبب:</b>\n\n"
+invite_not_mutual: "<b>لا يمكن دعوة {0}، المستخدم ليس جهة اتصال متبادلة!</b>\n"
+invite_private: "<b>لا يمكن دعوة {0}، إعدادات خصوصية المستخدم لا تسمح بإضافته إلى المجموعات/القنوات!</b>\n"
+invite_peerflood: "<b>لا يمكن دعوة {0}، خطأ PeerFloodError: طلبات كثيرة جدًا!</b>\n"
+invite_success: "{0}<b>تمت دعوة المستخدم بنجاح: `{1}`، فشل: `{2}` من {3}</b>"
+valid_inviteall: "{0}<b>يرجى تقديم مواصفات الأمر! `{1} [chat_id]` أو `https://t.me/xxxxxxxx`</b>"
+inviteall_invalid_source: "{0}<b>دردشة المصدر غير صالحة: {1}!\nيجب أن تكون دردشة المصدر مجموعة أو مجموعة خارقة أو قناة.</b>"
+inviteall_proses: "{0}<b>دعوة الأعضاء من {1} إلى {2}، يرجى الانتظار...</b>"
+inviteall_done: "{0}<b>اكتملت دعوة الأعضاء من {1} إلى {2}!\nإجمالي الأعضاء: `{3}`\nنجح: `{4}`\nتم التخطي: `{5}`</b>"
+delmute_added: "{0}<b>المستخدم: {1} تمت إضافته إلى حذف الكتم!</b>"
+delmute_deleted_all: "{0}<b>تمت إزالة جميع مستخدمي حذف الكتم!</b>"
+delmute_deleted: "{0}<b>رقم المستخدم: {1} تمت إزالته من حذف الكتم!</b>"
+delmute_empty: "{0}<b>لم يتم العثور على مستخدمي حذف الكتم!</b>"
+delmute_list: "{0}<b>مستخدمو حذف الكتم:</b>\n\n"
+invalid_tr_format: "{0}**استخدام غير صالح! استخدم:**\n• `{1} [target_lang]` (رد على الرسالة)\n• `{1} [text]`\n• `{1} [text] [target_lang]`"
+vromver_result: "{0}<blockquote expandable>**حالة الخطأ:** {1}\n**رسالة الحالة:** {2}\n**صوت <a href='{3}'>الوسائط</a>:** <a href='{4}'>هنا</a>\n**آلات <a href='{5}'>الوسائط</a>:** <a href='{6}'>هنا</a></blockquote>"
+copy_sukses: "{0}<b>اكتمل النسخ.\nإجمالي الروابط المعالجة: {1}\nتم النسخ بنجاح: {2}\nالرسائل التي تم تخطيها: {3}</b>"
+valid_location: "{0}<b>يرجى إعطائي موقعًا صالحًا، مثال: `{1} Bali`</b>"
+cuaca_result: "🌤️ **الطقس الحالي**\n\n📍 الموقع: `{0}`\n📍 الإحداثيات: `{1}, {2}`\n🌡️ درجة الحرارة: `{3}`\n💧 الرطوبة: `{4}`\n☁️ الطقس: `{5}` — `{6}`\n🌬️ الرياح: `{7}`\n📈 ضغط الهواء: `{8}`"
+message_id: "<b>معرف الرسالة</b>: <code>{0}</code>\n"
+message_usrid: "<b>معرفك</b>: <code>{0}</code>\n"
+message_chatid: "<b>معرف الدردشة</b>: <code>{0}</code>\n"
+reply_section_header: "\n<b>معلومات الرسالة المردود عليها:</b>\n"
+reply_message_id: "<b>├ معرف الرسالة:</b> <code>{0}</code>\n"
+reply_user_id: "<b>├ معرف المستخدم:</b> <code>{0}</code>\n"
+emoji_id: "<b>╰ معرف الرموز التعبيرية:</b> <code>{0}</code>\n"
+photo_file_id: "<b>╰ معرف ملف الصورة:</b> <code>{0}</code>\n"
+video_file_id: "<b>╰ معرف ملف الفيديو:</b> <code>{0}</code>\n"
+sticker_file_id: "<b>╰ معرف ملف الملصق:</b> <code>{0}</code>\n"
+gif_file_id: "<b>╰ معرف ملف GIF:</b> <code>{0}</code>\n"
+document_file_id: "<b>╰ معرف ملف المستند:</b> <code>{0}</code>\n"
+mentioned_group: "\n<b>معرف المجموعة المذكورة:</b> <code>{0}</code>\n"
+mentioned_channel: "\n<b>معرف القناة المذكورة:</b> <code>{0}</code>\n"
+mentioned_user: "\n<b>معرف المستخدم المذكور:</b> <code>{0}</code>\n"
+mentioned_bot: "\n<b>معرف البوت المذكور:</b> <code>{0}</code>\n"
+current_emojis: |
+  <b>رموزك التعبيرية الحالية:</b>
+  ├ Ping: {ping}
+  ├ Msg: {msg}
+  ├ Success: {sukses}
+  ├ Failed: {gagal}
+  ├ Process: {proses}
+  ├ Warn: {warn}
+  ├ Block: {block}
+  ├ Owner: {owner}
+  ├ Uptime: {uptime}
+  ├ Robot: {robot}
+  ├ Clip: {klip}
+  ├ Net: {net}
+  ├ Up: {up}
+  ├ Down: {down}
+  ├ Speed: {speed}
+  ╰ Profile: {profil}
+setemoji_format: "{0}<b>يرجى استخدام التنسيق: <code>{1} [استعلام] [قيمة]</code></b>"
+provide_on_off: "{0}<b>يرجى إعطائي قيمة on أو off.</b>"
+invalid_on_off: "{0}<b>يرجى إعطائي قيمة on أو off.</b>"
+emoji_already_enabled: "{0}<b>الرموز التعبيرية مفعلة بالفعل.</b>"
+emoji_enabled: "{0}<b>تم تفعيل الرموز التعبيرية.</b>"
+emoji_already_disabled: "{0}<b>الرموز التعبيرية معطلة بالفعل.</b>"
+emoji_disabled: "{0}<b>تم تعطيل الرموز التعبيرية.</b>"
+query_not_found: "{0}<b>لم يتم العثور على الاستعلام!</b>"
+emoji_set: "{0}<b>تم تعيين الرمز التعبيري {1} بنجاح إلى:</b> {2}"
+emoji_set_with_id: "{0}<b>تم تعيين الرمز التعبيري {1} بنجاح إلى:</b> <emoji id={2}>{3}</emoji>"
+premium_required: "{0}<b>يرجى الاشتراك في تيليجرام بريميوم أولاً.</b>"
+reply_premium_emoji: "{0}<b>يرجى الرد على رمز تعبيري مميز.</b>"
+not_premium_user: "{0}<b>أنت لست مستخدم تيليجرام بريميوم.</b>"
+status_emoji_set: "{0}<b>تم تعيين رمز الحالة التعبيري بنجاح إلى: <emoji id={1}>😭</emoji></b>"
+mail_no_query: "{0}**يرجى إعطاء الاستعلام. مثال: `{1} gen` (لإنشاء بريد) أو `{1} otp` (للحصول على otp)**"
+mail_generated: "{0}**إليك بريدك المؤقت**\n\n**البريد الإلكتروني**: {1}\n**المعرف**: `{2}`"
+mail_no_id: "{0}**يرجى إعطاء معرف البريد المؤقت!!**"
+mail_inbox: "{0}**البريد الإلكتروني**: {1}\n**المعرف**: `{2}`\n**البريد الوارد**: {3}"
+mail_item: " - **بريد {idx}**:\n**المرسل**: {sender}\n**من**: {from_addr}\n**الموضوع**: {subject}\n**الرسالة**: {message}\n**تم الاستلام**: <t:{received}:F>\n"
+fake_action_usage: |
+  **الاستخدام:** `{0} <إجراء> [المدة]`
+
+  **الإجراءات المتاحة:**\n{1}
+
+  **مثال:**
+  `fake typing 60` - الكتابة لمدة 60 ثانية
+  `fake record_voice` - تسجيل صوت (الافتراضي 3600 ثانية)
+  `fake upload_photo 120` - تحميل صورة لمدة دقيقتين
+action_not_supported: "{0}**الإجراء غير مدعوم:** `{1}`\n\n{2}**الإجراءات المتاحة:**\n{3}"
+invalid_duration_range: "{0}**يجب أن تكون المدة بين 1-86400 ثانية!**"
+failed_start_task: "{0}**فشل بدء المهمة:** {1}"
+fake_action_started: |
+  {0}**بدأ الإجراء المزيف**
+
+  **الإجراء:** `{1}`
+  **المدة:** `{2}` ثانية
+  **معرف المهمة:** `{3}`
+
+  اكتب `{4}cancel {3}` للإيقاف!
+fake_tweet_format: |
+  **{0}**تنسيق غير صحيح!**
+  مثال:
+  {1} (رد على الرسائل)
+  {1}  @target (رد على الرسائل)
+  {1}  @target نص
+fake_ig_format: |
+  **{0}**تنسيق غير صحيح!**
+  مثال:
+  {1} (رد على تعليق الصورة)
+  {1}  @target (رد على تعليق الصورة)
+already_gbanned: "{0}<b>المستخدم: {1} موجود بالفعل في {2}</b>"
+not_gbanned: "{0}<b>المستخدم: {1} لم يتم حظره عالميًا</b>"
+gbanned_result: |  
+  <blockquote expandable>
+  <b>{0}النوع: {1}</b>
+
+  <b>{2}نجاح: {3}</b>
+  <b>{4}فشل: {5}</b>
+  <b>{6}معرف المهمة: `{7}`</b>
+  <b>{8}المستخدم: {9}</b>
+  </blockquote>
+gbanlist_empty: "{0}**{1} فارغ**"
+gbanlist: "{0}**{1} مستخدمون:**\n\n"
+vidsplit_value: "{0}**استخدام الأمر: `{1} 10` (رد على الفيديو)**"
+vidsplit_sukses: "{0}**تم إرسال {1} وسائط بنجاح\n\n{2}"
+vidstick_format: "{0}<b>استخدم التنسيق:</b>\n<code>{1} (رد على الرسالة)</code>"
+vid_addtext: "{0}<b>استخدم التنسيق:</b>\n<code>{1} نص علوي;نص سفلي</code>\n\n**مثال:**: `{1} KynanDevs;NSDevs`"
+vid_trim_format: "{0}<b>استخدم التنسيق:</b>\n<code>{1} (رد على الفيديو) وقت البدء;وقت الانتهاء</code>\n\n**مثال:** <code>{1} 10;20</code>"
+vid_speed_format: "{0}<b>استخدم التنسيق:</b>\n<code>{1} (رد على الفيديو) السرعة</code>\n\n**مثال:** <code>{1} 5</code>"
+metai_results: "{0}**تم إرسال {1} وسائط بنجاح**\n📸 صور: `{2}` | 🎥 فيديوهات: `{3}`\n{4}"
+ttdl_result: "{0}**تم إرسال {1} وسائط بنجاح\n📸 صور: `{2}` | 🎥 فيديوهات: `{3}` | 🎙 صوت: `{4}`**\n{5}"
+notes_need_name: "{0}**يرجى الرد على الرسالة وإعطاء اسم للملاحظة**"
+note_name_exist: "{0}**الملاحظة {1} موجودة بالفعل!**"
+note_added: "{0}**تم حفظ الملاحظة {1}!!**"
+note_notfound: "{0}**الملاحظة {1} غير موجودة!**"
+note_give_name: "{0}**يرجى إعطاء اسم الملاحظة!**"
+notes_empty: "{0}**ليس لديك أي ملاحظات!**"
+notes_list: "{0}**قائمة الملاحظات:**\n\n"
+notes_name: "**• الاسم: `{0}` | النوع: `{1}`**\n"
+note_name_to_delete: "{0}**أي ملاحظة تريد حذفها؟**"
+note_deletedall_sukses: "{0}**تم حذف جميع الملاحظات بنجاح!**"
+note_sukses_delete: "{0}**تم حذف الملاحظة `{1}` بنجاح.**"
+note_gagal_delete: "{0}**الملاحظة `{1}` غير موجودة!**"
+pmpermit_msg: "مرحبًا {mention} 👋. لا ترسل رسائل عشوائية وإلا سيتم حظرك!!"
+pmpermit_button:
+  join_here: "🔗 انضم هنا"
+  block_report: "🚫 حظر وإبلاغ"
+  warn: "⚠️ تحذير {0} من {1} !!"
+  approve: "✅ موافقة"
+  disapprove: "❌ رفض"
+pmpermit_seto: "{0}**تم تعيين PMPermit {1} إلى: {2}**"
+pmpermit_already_on: "{0}**PMPermit مفعل بالفعل."
+pmpermit_already_off: "{0}**PMPermit معطل بالفعل."
+pmpermit_dis_all: "{0}**تم حذف جميع المستخدمين في قاعدة بيانات الموافق عليها بنجاح.**"
+pmpermit_disa: "{0}**تم حذف {1} في قاعدة بيانات الموافق عليها بنجاح.**"
+pmpermit_get: "{0}<b>PMPermit {1}:</b> {2}"
+pmpermit_approve_empty: "{0}<b>موافقة PMPermit فارغة!</b>"
+pmpermit_fsub_query: |
+  {0}**يرجى إعطاء الاستعلام `username أو chat_id` لتفعيل fsub أو `off` لتعطيل fsub.**
+  **مثال:**
+  `{1} fsub @kynansupport` (تفعيل pmpermit fsub إلى @kynansupport)
+  `{1} fsub off` (تعطيل pmpermit fsub)
+pmpermit_already_approve: "{0}**المستخدم موافق عليه بالفعل.**"
+pmpermit_already_disa: "{0}**المستخدم مرفوض بالفعل لإرسال رسالة**"
+pmpermit_approve: "{0}**تمت الموافقة على المستخدم لإرسال رسالة.**" 
+pmpermit_disapprove: "{0}**تم رفض المستخدم لإرسال رسالة**"
+pmpermit_blocked: "{0}**تم اكتشاف رسائل عشوائية، {1}تم حظر المستخدم تلقائيًا!**"
+cq_pmpermit_warn: "⚠️ لديك فرصة {0}/{1} ❗\n\nإذا أصررت على إرسال الرسائل بشكل مستمر، فسيتم ⛔ حظرك تلقائيًا وسنبلغ 📢 عن حسابك كرسائل عشوائية"
+recording_is_aktif: "{0}**يوجد بالفعل تسجيل نشط في هذه المجموعة.**"
+recording_joined: "{0}**انضم إلى دردشة صوتية جماعية وابدأ التسجيل...**"
+recording_started: |
+  <emoji id=4926956800005112527>🔴</emoji> **بدأ التسجيل**!
+
+  <emoji id=5452165780579843515>📁</emoji> **الملف:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **بدأ بواسطة: {2}**
+  <emoji id=5258258882022612173>⏱</emoji> **البدء:** {3}
+
+  **استخدم `{4}record stop` للإيقاف.**
+recording_stopped: "{0}**إيقاف التسجيل...**"
+recording_file_empty: "{0}**توقف التسجيل، لكن الملف صغير جدًا أو فارغ: {1}**."
+recording_complete: |
+  {0}**اكتمل التسجيل**!
+
+  <emoji id=5452165780579843515>📁</emoji> **الملف:** `{1}_{2}.mp3`
+  <emoji id=5258258882022612173>⏱</emoji> **المدة:** {3}
+  <emoji id=5257965810634202885>💾</emoji> **الحجم:** {4} ميجابايت
+  <emoji id=5258260149037965799>📁</emoji> **الموقع:** `{5}`
+recording_caption: "<emoji id=5260652149469094137>🎙</emoji> **التسجيلات {0}**\n<emoji id=5258258882022612173>⏱</emoji> **المدة:** {1}"
+recording_stopped_error: "{0}**توقف التسجيل، لكن الملف غير موجود. تأكد من أن الدردشة الصوتية بها صوت نشط."
+recording_no_files: "<emoji id=5452165780579843515>📁</emoji> **لا توجد ملفات تسجيل محفوظة.**"
+recording_file_list: "<emoji id=5452165780579843515>📁</emoji> **قائمة ملفات التسجيل**:\n\n"
+recording_no_aktif: "{0}**لا توجد تسجيلات نشطة في هذه المجموعة.**"
+recording_status: |
+  <emoji id=4926956800005112527>🔴</emoji> **التسجيل نشط**
+
+  <emoji id=5452165780579843515>📁</emoji> **الملف:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **بدأ بواسطة: {2}**
+  <emoji id=5258258882022612173>⏱</emoji> **المدة:** {3}
+  <emoji id=5258260149037965799>📁</emoji> **الإخراج:** `{4}`
+saweria_valid_cmd: |
+  {0}**يرجى إعطائي استعلامًا صالحًا: `login`، `qris`**
+  **مثال:**
+  `{0} login` (رد على الرسالة بتنسيق البريد الإلكتروني واسم المستخدم saweria)
+  `{0} qris 5000 شراء قهوة`
+saweria_login_format: "{0}**الاستخدام:** `{1} login (رد على الرسالة بالتنسيق: email@.com username)`"
+saweria_need_login: "{0}**يرجى تسجيل الدخول أولاً باستخدام الأمر `{1} login`.**"
+saweri_qris_valid: "{0}**الاستخدام:** `{1} qris 5000 شراء قهوة`"
+saweria_wait_pay: |
+  <b>📃「 انتظار الدفع 」</b>
+
+  <blockquote expandable><b><i>{0}العنصر: `{1}`
+  {2}السعر: `{3}`
+  {4}إجمالي الدفع: `{5}`
+  {6}تنتهي الصلاحية في: `{7}`
+
+  امسح QRIS أعلاه للدفع.</i></b></blockquote>
+
+  <blockquote>© الدفع التلقائي @{8}</blockquote>
+payment_timeout: "{0}<b><i>تم إلغاء الدفع بسبب انتهاء المهلة.</i></b>"
+saweria_pay_receive: |
+  <blockquote><b><i>{0}تم استلام الدفع!
+
+  {1}العنصر: `{2}`
+  {3}السعر: `{4}`
+  {5}الإجمالي المدفوع: `{6}`</i></b></blockquote>
+alkitab_word_notfound: "{0}**لم يتم العثور على نتائج للكلمة:** `{1}`"
+alkitab_word_found: "{0}<b>نتائج البحث:</b>\n\n{1}"
+khodam_result: |
+  {0}<b>هذا هو الخدام <code>{1}</code>:
+  
+  <blockquote expandable><code>{2}</blockquote></code>
+  
+  {3} تم الفحص بواسطة: {4}
+kbbi_result: "**نتيجة KBBI:**\n\n"
+kbbi_desc: "**الوصف:**\n"
+kbbi_other_word: "**كلمات أساسية أخرى:**\n"
+kbbi_base: "**الكلمة الأساسية:**\n"
+pastebin: "{0}<b>نجح <a href='{1}'>الرابط</a></b>"
+artinama: |
+  <blockquote expandable>**🔍 معنى الاسم: {0}**
+
+  <b>📖 {1}</b>
+  </blockquote>"
+zodiak_need_query: "{0}**يرجى إعطاء اسم البرج\n\n<code>{1}</code>**"
+zodiak_example: |
+  {0} <b>البرج غير موجود!</b>
+
+  <b>قائمة الأبراج:</b>
+  <code>{1}</code>
+zodiak_result: |
+  <blockquote expandable>
+
+  <b>♈ البرج:</b> {0}
+  <b>🔢 رقم الحظ:</b> {1}
+  <b>🌸 رائحة الحظ:</b> {2}
+  <b>🪐 الكوكب الحاكم:</b> {3}
+  <b>🌼 زهرة الحظ:</b> {4}
+  <b>🎨 لون الحظ:</b> {5}
+  <b>💎 حجر الحظ:</b> {6}
+  <b>🌪️ العنصر:</b> {7}
+  
+  <b>❤️ هيا البرج والشخصية الشخصية:<blockquote>{8}</blockquote>
+  </blockquote>"
+tafsir_mimpi_noresult: "<i>(لا يوجد تفسير مباشر لهذا الحلم.)</i>"
+tafsir_mimpi_result: |
+  <b>🌙 تفسير الأحلام</b>
+
+  <b>🔑 الكلمة المفتاحية:</b> {0}
+  <b>📊 الإجمالي الموجود:</b> {1}
+
+  <b>📖 نتائج التفسير:</b>
+  {2}
+
+  <b>💡 الحل:</b>
+  <blockquote expandable>{3}</blockquote>
+sosmedl: |
+  {0}<b>يرجى إعطاء رابط!</b>
+  **مثال:** 
+
+  `{1} https://open.spotify.com/track/0pmyq5KBXP3agRdxl1SZXx?si=3k3nnok6QtCkMF-XRzBo5w`
+  `{1} https://x.com/eskacangkhu/status/1921732123213398212?t=72ASOxnYYvYCltwOHzuXrw&s=19`
+  `{1} https://youtube.com/`
+vctools_result: |
+  <b>أدوات الدردشة الصوتية
+  الدردشة: <code>{0}</code>
+  المعرف: <code>{1}</code></b>
+vctools_participant_mute: "🔇 مكتوم" 
+vctools_participant_speak: "🔊 يتحدث"
+vctools_no_participant: "لا يوجد مشاركون في {0}"
+cbvctools_listeners: |
+  <b>مستمعو الدردشة الصوتية:
+
+  الدردشة: <code>{0}</code>.
+  الإجمالي: <code>{1}</code> أشخاص.
+  العنوان: <code>{2}</code>
+
+  المشاركون:
+  {3}</b>
+cq_stream_pause: "تم إيقاف البث مؤقتًا."
+cq_stream_resume: "تم استئناف البث."
+cq_stream_stop: "تم إيقاف البث."
+cq_stream_noqueue: "لا يوجد المزيد من البث في قائمة الانتظار."
+cq_stream_is_addplst: "موجود بالفعل في قائمة التشغيل الخاصة بك"
+cq_stream_addplst: "تمت الإضافة إلى قائمة التشغيل الخاصة بك"
+cq_stream_noplst: "هذه الأغنية ليست في قائمة التشغيل الخاصة بك"
+cq_stream_delplst: "تم الحذف من قائمة التشغيل"
+cq_dlpm: "انقر فوق الزر أدناه للتنزيل في الخاص:"
+cq_no_result: "لا توجد نتائج أخرى"
+cq_first_result: "هذه هي النتيجة الأولى"
+cq_msplayer: "<blockquote>📌 **العنوان:** {0}\n⏱️ **المدة:** {1}\n📚 **النتيجة:** {2}/{3}</blockquote>" 
+cq_msplyer_play: |
+  <blockquote expandable>
+  <b>{0} قيد التشغيل {1}</b>
+
+  <b>العنوان: {2}</b>
+  <b>المدة: <code>{3}</code></b>
+  <b>مطلوب بواسطة: {4}</b>
+  </blockquote>
+cq_add_queue: "<b>تمت الإضافة إلى قائمة الانتظار #{0}:</b> {1} | {2}"
+cq_add_len_queue: "{0}**تمت إضافة `{1}` أغاني إلى قائمة الانتظار**"
+group: "مجموعة"
+channel: "قناة"
+private_group: "مجموعة خاصة"
+sticker_rmv_fpack: "{0}**تمت إزالة الملصق من الحزمة الخاصة بك.**"
+sticker_rmv_fail: "{0}**فشل إزالة الملصق من الحزمة الخاصة بك.**"
+no_ac_group_calls: "{0}<b>لا توجد وسائط يتم تشغيلها حاليًا.</b>"
+no_track_calls: "{0}<b>لا يتوفر المسار التالي.</b>"
+play_valid_prompt: "{0}<b>استخدم الأمر بالرد على موسيقى أو فيديو أو تقديم عنوان/رابط يوتيوب</b>"
+cplay_need_chat: "{0}<b>ليس لديك قناة مرتبطة لـ {1}.\n\nاستخدم الأمر التالي لربط قناة:\n<code>{2}channelplay linked</code></b>"
+audio_telegram: "صوت تيليجرام"
+video_telegram: "فيديو تيليجرام"
+calls_resuming: |
+  <b>🎧 استمرار التشغيل</b>
+  🎵 العنوان: <code>{0}</code>
+  🎤 المغني: <code>{1}</code>
+  ⏲️ المدة: <code>{2}</code>
+calls_paused: |
+  <b>تم إيقاف التشغيل مؤقتًا</b>
+  🎵 العنوان: <code>{0}</code>
+  🎤 المغني: <code>{1}</code>
+  ⏲️ المدة: <code>{2}</code>
+calls_stoped: "{0}<b>تم إيقاف الوسائط بنجاح.</b>"
+calls_no_queue: "{0}<b>لا توجد وسائط في قائمة الانتظار.</b>"
+calls_playlist: |
+  <b>• قيد التشغيل حاليًا</b>
+  العنوان: <code>{current_song_name}</code>
+  المغني: <code>{current_singer}</code>
+  المدة: <code>{duration}</code>
+
+calls_playlist_next: "\n\n<b>• قائمة التشغيل</b>\n"
+calls_volume_number: "{0}<b>أعط أرقامًا من 1 - 200 لتغيير حجم صوت الوسائط.</b>"
+calls_volume_changed: "{0}<b>تم بنجاح ضبط حجم صوت الوسائط ليكون: <code>{1}%</code></b>"
+cplay_seto: "{0}<b>تم بنجاح تعيين رابط تشغيل القناة إلى:</b> {1}"
+cplay_needadmin: "{0}<b>اجعلني مشرفًا مع إذن لإدارة دردشة التصويت.</b>"
+cplay_seto_valid: "{0}**يرجى استخدام الأمر `{1} linked @kynansupport`"
+cplay_none: "{0}<b>لم يتم ربط أي قناة تشغيل.</b>"
+cplay_linked: "{0}<b>المجموعة {1} متصلة بـ:</b> {2}"
+need_spotify_api: "{0}<b>لم يتم تكوين Spotify Api</b>"
+play_addlen_queue: "{0}**جارٍ معالجة قائمة التشغيل بـ `{1}` أغاني...**"
+user_playlist_none: "{0}**عذراً ليس لديك أي قائمة تشغيل.\nحاول تشغيل أغنية واحدة ثم أضفها إلى قائمة التشغيل.**"
+play_playlist_cmd: "{0}**فشل إرسال الوضع المضمن.\n\nاستخدم الأمر: `{1} playlist audio` لتشغيل الصوت أو `{1} playlist video` لتشغيل الفيديو.**"
+user_already_sudo: "{0}<b>[{1} {2}](tg://user?id={3}) موجود بالفعل في sudoers.</b>"
+user_addto_sudo: "{0}<b>[{1} {2}](tg://user?id={3}) تم الإضافة بنجاح لمستخدمي sudo.</b>"
+user_deleted_allsudo: "{0}<b>تم حذف جميع sudoers بنجاح.</b>"
+user_notin_sudo: "{0}<b>المستخدم {1} ليس في sudoers.</b>"
+user_delete_sudo: "{0}<b>تم حذف المستخدم {1} بنجاح من sudoers.</b>"
+sudolist_empty: "{0}<b>ليس لديك sudoers.</b>"
+user_sudolist: "<b>❒ قائمة Sudoers:</b>\n"
+user_sudolist_deleted: "{0}<b>تم حذف جميع المستخدمين بسبب خطأ عند الحصول على sudoers.</b>"
+blocked_users: "{0}**المستخدمون المحظورون هم `{1}`.**"
+unblock_all: "{0}**تم إلغاء حظر ما مجموعه `{1}` مستخدمين من أصل {2} مستخدمين بنجاح.**"
+set_text: "{0}**تم تحديث النص المخصص بنجاح: <u>{1}</u>**"
+usage_setprefix: |
+  {0}<b>يرجى تقديم البادئة/المقبض الذي تريد استخدامه.</b>
+  مثال:
+  <code>{1}, . ? : ;</code>
+  أو استخدم <code>none</code> إذا كنت تريد استخدام الأوامر بدون بادئة/مقبض.
+prefix_setto: "{0}<b>تم تعيين البادئة بنجاح إلى:</b> {1}"
+usage_setonline: "{0}<b>استخدم الأمر مثل هذا:</b>\n<code>{1} on أو off</code>."
+online_setto: "{0}<b>تم تغيير حالة الاتصال بنجاح إلى: <code>{1}</code></b>"
+blocked_user: "{0}<b>تم {1} {2} بنجاح.</b>"
+setname_valid: "{0}<b>قدم نصًا أو رد على رسالة لتعيينها كاسمك.</b>"
+setname_setto: "{0}<b>تم تغيير الاسم بنجاح إلى: <code>{1} {2}</code></b>"
+setusername_valid: "{0}<b>قدم نصًا أو رد على رسالة لتعيينها كاسم المستخدم الخاص بك.</b>"
+setusername_setto: "{0}<b>تم تغيير اسم المستخدم بنجاح إلى: <code>{1}</code></b>"
+setusername_taken: "{0}<b><code>{1}</code> مأخوذ بالفعل من قبل مستخدم آخر.</b>"
+setuserame_none: "{0}<b>تمت إزالة اسم المستخدم بنجاح.</b>"
+setbio_valid: "{0}<b>يرجى تقديم نص أو الرد على نص لتعيين السيرة الذاتية.</b>"
+setbio_setto: "{0}<b>تم تغيير السيرة الذاتية بنجاح إلى: <code>{1}</b>"
+adminslist: "<b>❒ قائمة المجموعات حيث تكون مشرفًا:</b>\n┃\n"
+adminslist_empty: "{0}<b>أنت لست مشرفًا في أي مجموعة.</b>"
+mestats: |
+  {0}<b>تم استخراج بياناتك بنجاح في <code>{1}</code> ثانية:
+
+  • <code>{2}</code> رسائل خاصة.
+  • <code>{3}</code> مجموعات.
+  • <code>{4}</code> مجموعات خارقة.
+  • <code>{5}</code> قنوات.
+  • <code>{6}</code> دردشات إدارية.
+  • <code>{7}</code> بوتات.
+  • <code>{8}</code> مجموعات بها مشاكل.
+
+  واجهت مشاكل مع هذه الدردشات: 
+  • <code>{9}</code></b>
+react_valid: "{0}**يرجى استخدام التنسيق `{1}` [@username/chat_id] [emoji/random]**"
+react_result: "<b>{0}تم إرسال رد الفعل بنجاح للدردشة: {1}، الرمز التعبيري: {2}.\n\nنجاح: {3}، فشل: {4}.</b>"
+react2_valid: "{0}**يرجى استخدام التنسيق `{1}` [emoji/random]**"
+story_usage: "{0}<b>يرجى إعطاء الاستعلام [post, cek, get, del, أو copy]</b>"
+story_cek: "{0}<b>قصصك:</b>\n\n"
+story_cek_list: "{0}<b>• معرف القصة: `{1}` | رابط القصة: [اضغط هنا]({2})</b>\n"
+story_del_usage: "<b>{0} ليس هكذا!! قدم معرف القصة الخاص بك.\nمثال: `{1}story del` 5\n\nأو يمكنك كتابة `{1}story cek` لرؤية معرفات قصصك!! </b>"
+story_del_sukses: "{0}<b>تم حذف معرف القصة: `{1}` بنجاح!!</b>"
+story_post: "{0}<b>تم الرفع بنجاح إلى [القصة]({1})!</b>"
+ignore_valid: "{0}**يرجى إعطاء اسم الإضافة للتعطيل**"
+reignore_valid: "{0}**يرجى إعطاء اسم الإضافة للتفعيل**"
+ignore_plugins_none: "{0}**الإضافة {1} غير محددة**"
+plugins_already_dis: "{0}**الإضافة {1} معطلة بالفعل**"
+disabled_plugins: "{0}**الإضافات المعطلة: `{1}`.**"
+plugins_sudo_already_dis: "{0}**الإضافة {1} لـ sudo معطلة بالفعل**"
+disabled_plugins_sudo: "{0}**الإضافات المعطلة: `{1}` لمستخدمي sudo.**"
+plugins_already_en: "{0}**الإضافة {1} مفعلة بالفعل**"
+enable_plugins: "{0}**تفعيل الإضافات: `{1}`.**"
+plugins_sudo_already_en: "{0}**الإضافة {1} لـ sudo مفعلة بالفعل**"
+enable_plugins_sudo: "{0}**تفعيل الإضافات: `{1}` لمستخدمي sudo.**"
+ignore_empty: "{0}**ليس لديك إضافات معطلة.**"
+ignore_list: "**قائمة الإضافات المعطلة:**\n\n"
+ignore_sudo_empty: "{0}**ليس لديك إضافات معطلة لمستخدمي sudo.**"
+ignore_sudo_list: "**قائمة الإضافات المعطلة لمستخدمي sudo:**\n\n"
+
+# modules
+modules:
+  admins:
+    name: "مشرف"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **مشرف**</blockquote>
+      <blockquote expandable>--**أوامر الإشراف**--
+
+          **طرد المستخدم من الدردشة**
+              `{0}kick` (username/reply user)
+          **طرد المستخدم مع حذف الرسائل**
+              `{0}delkick` (username/reply user)
+              
+          **حظر المستخدم من الدردشة**    
+              `{0}ban` (username/reply user)
+          **حظر المستخدم مع حذف الرسائل**
+              `{0}delban` (username/reply user)
+          **إلغاء حظر المستخدم من الدردشة**
+              `{0}unban` (username/reply user)
+              
+          **كتم المستخدم في الدردشة**
+              `{0}mute` (username/reply user)
+          **كتم المستخدم مع حذف الرسائل**
+              `{0}delmute` (username/reply user)
+          **إلغاء كتم المستخدم من الدردشة**
+              `{0}unmute` (username/reply user)
+              
+          **حظر الحسابات المحذوفة من الدردشة**
+              `{0}zombies`</blockquote>
+              
+      <blockquote expandable>--**أوامر الإدارة**--
+
+          **تثبيت الرسالة في الدردشة**    
+              `{0}pin` (reply message) 
+          **إلغاء تثبيت الرسالة من الدردشة**    
+              `{0}unpin` (reply message)
+              
+          **حذف الرسالة من الدردشة**    
+              `{0}del` (reply message) 
+          **حذف رسائلك من الدردشة**    
+              `{0}purgeme` (number)
+          **حذف جميع الرسائل من الدردشة**    
+              `{0}purge` (reply message)
+              
+          **إضافة مستخدم إلى المشرفين**    
+              `{0}promote` (username/reply user)
+          **إضافة مستخدم إلى المشرفين مع الوصول الكامل**    
+              `{0}fullpromote` (username/reply user)
+          **حذف مستخدم من المشرفين**    
+              `{0}demote` (username/reply user)
+              
+          **الحصول على مشرفي الدردشة**
+              `{0}staff` 
+          **تغيير عنوان مشرف المستخدم من الدردشة**
+              `{0}title` (username/reply user) (title)
+          **تغيير وصف المجموعة**
+              `{0}group desc` (text/reply text)
+          **تغيير عنوان المجموعة**
+              `{0}group title` (text/reply text)
+          **تغيير صورة وسائط المجموعة**
+              `{0}group media` (text/reply text)</blockquote>
+      <b>   {1}</b>
+
+  afk:
+    name: "AFK"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **AFK**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك تعيين الحالة إلى وضع AFK**
+              `{0}afk` (reason)
+          **بعد تفعيل وضع AFK، يمكنك تعيينه إلى وضع UNAFK**
+              `{0}unafk`
+          **يمكنك تعيين afk للرد بملصق متحرك**
+              `{0}afk anim` (on/off)
+          **يمكنك تعيين الوضع private/all، إذا تم تعيين الوضع إلى private فإن رسالة afk تعمل فقط في الخاص**
+              `{0}afk mode` (private/all)</blockquote>
+      <b>   {1}</b>
+
+  alive:
+    name: "نشط"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **نشط**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك تعيين وسائط نشطة مضمنة**
+              `{0}alive media`
+
+          **يمكنك تعطيل وسائط نشطة مضمنة**
+              `{0}alive disable`
+
+          **عرض حالة البوت**
+              `{0}alive`</blockquote>
+
+      <b>   {1}</b>
+
+  alkitab:
+    name: "الكتاب المقدس"
+    category: "دين 📚"
+    help: |
+      <blockquote>مساعدة أوامر **الكتاب المقدس**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **البحث بكلمة في الكتاب المقدس**
+              `{0}alkitab` (query)</blockquote>
+      <b>   {1}</b>
+
+  animasi:
+    name: "رسوم متحركة"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **رسوم متحركة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك استخدام هذا الأمر للرسوم المتحركة**
+              **`{0}dino` | `{0}nakal` | `{0}ange` 
+              `{0}kocok` | `{0}hack` | `{0}syg`
+              `{0}kntl` | `{0}ajg` | `{0}heli`
+              `{0}nah` | `{0}piss` | `{0}hmm`
+              `{0}tank` | `{0}awk` | `{0}loveyou`
+              `{0}lipkol` | `{0}rumah` | `{0}tembak`
+              `{0}bundir` | `{0}y` | `{0}tq`**</blockquote>
+      <b>   {1}</b>
+
+  apk:
+    name: "تطبيق"
+    category: "تحميل 📥"
+    help: |
+      <blockquote>مساعدة أوامر **تطبيق**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **بحث عن تطبيق من موقع an1.com**
+              `{0}an1` (query)
+
+          **بحث عن تطبيق من موقع apkmoddy**
+              `{0}moddy` (query)</blockquote>
+      <b>   {1}</b>
+
+  asupan:
+    name: "تغذية"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **تغذية**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك الحصول على صورة فتاة**
+              `{0}cewek`
+          **يمكنك الحصول على صورة فتى**
+              `{0}cowok`
+          **يمكنك الحصول على صورة عشوائية**
+              `{0}pap`
+          **يمكنك الحصول على صورة ثنائي**
+              `{0}ppcp`
+          **الحصول على فيديو تغذية عشوائي**
+              `{0}asupan`</blockquote>
+      <b>   {1}</b>
+
+  autobc:
+    name: "بث تلقائي"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **بث تلقائي**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **إضافة نص للبث التلقائي**
+              `{0}autobc add` (reply text)
+          **تعيين gcast التلقائي تشغيل أو إيقاف، قبل تعيين هذا يرجى إضافة نص أولاً**
+              `{0}autobc` (on/off)
+          **حذف نص من قائمة gcast التلقائي**
+              `{0}autobc del` (number)
+          **يمكنك تعيين التشغيل لإشعار التحقق من الحد من @spambot**
+              `{0}autobc limit` (on/off)
+          **يمكنك تعيين تأخير لـ gcast التلقائي**
+              `{0}autobc delay` (number)
+          **يمكنك التحقق من جميع رسائل النص gcast التلقائي**
+              `{0}autobc get`
+          **يمكنك تعيين مكان الإرسال في وضع الموضوع**
+              `{0}autobc topic`
+
+      **ملاحظة**: يرجى إضافة النص أولاً، قبل تمكين البث التلقائي.</blockquote>
+      <b>{1}</b>
+
+  autofw:
+    name: "توجيه تلقائي"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **توجيه تلقائي**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **إضافة نص لتوجيه gcast التلقائي**
+              `{0}autofw add` (link)
+          **تعيين توجيه gcast التلقائي تشغيل أو إيقاف، قبل تعيين هذا يرجى إضافة رابط أولاً**
+              `{0}autofw` (on/off)
+          **حذف نص من قاعدة بيانات توجيه gcast التلقائي**
+              `{0}autofw del`
+          **يمكنك تعيين تأخير لتوجيه gcast التلقائي**
+              `{0}autofw delay` (number)
+          **يمكنك التحقق من رسالة النص لتوجيه gcast التلقائي**
+              `{0}autofw get`
+      
+      **ملاحظة**: يرجى إضافة الرابط أولاً، قبل تمكين التوجيه التلقائي.</blockquote>
+      <b>   {1}</b>
+
+  autoread:
+    name: "قراءة تلقائية"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **قراءة تلقائية**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **هذا الأمر للقراءة التلقائية لرسائل المجموعة**
+              `{0}autoread group on`
+              `{0}autoread group off`
+          **هذا الأمر للقراءة التلقائية للرسائل الخاصة**
+              `{0}autoread private on`
+              `{0}autoread private off`
+          **هذا الأمر للقراءة التلقائية لرسائل القناة**
+              `{0}autoread channel on`
+              `{0}autoread channel off`
+
+          **هذا الأمر للقراءة التلقائية لرسائل البوت**
+              `{0}autoread bot on`
+              `{0}autoread bot off`
+          **هذا الأمر للقراءة التلقائية للرسائل المشار إليها**
+              `{0}autoread tag on`
+              `{0}autoread tag off`
+          **هذا الأمر للقراءة التلقائية لجميع الرسائل**
+              `{0}autoread all on`
+              `{0}autoread all off`
+              
+          **هذا الأمر لإعدادات وقت القراءة التلقائية**
+              `{0}autoread time 3600`
+          **التحقق من الحالة للقراءة التلقائية**
+              `{0}autoread status`</blockquote>
+      <b>   {1}</b>
+
+  autorep:
+    name: "رد تلقائي"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **رد تلقائي**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك تشغيل الرد التلقائي لجميع الدردشات إذا رد شخص ما على رسائلك**
+              `{0}autorep` (on)
+          **يمكنك إيقاف تشغيل الرد التلقائي لجميع الدردشات إذا رد شخص ما على رسائلك**
+              `{0}autorep` (off)
+
+      **ملاحظة:** ستعمل هذه الميزة إذا رد شخص ما على رسالتك.</blockquote>
+      <b>   {1}</b>
+
+  bingai:
+    name: "Bingai"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Bingai**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إنشاء صورة بالذكاء الاصطناعي مع Bingai من أمر الموجه**
+              `{0}bingai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  blackbox:
+    name: "Blackbox"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Blackbox**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك الإجابة على سؤال لـ blackbox ai** 
+              `{0}blackbox` (question) 
+          **يمكنك الإجابة عن الصورة لـ blackbox ai** 
+              `{0}blackbox` (reply photo) (question) 
+          **يمكنك إنشاء صورة لـ blackbox ai** 
+              `{0}blackbox generate` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  blocked:
+    name: "محظور"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **محظور**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **إلغاء حظر جميع المستخدمين**
+              `{0}unblockall`
+          **الحصول على المستخدمين المحظورين**
+              `{0}blocked`</blockquote>
+      <b>   {1}</b>
+
+  bola:
+    name: "كرة القدم"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **كرة القدم**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **الحصول على جدول أخبار كرة القدم اليوم**
+              `{0}bola`</blockquote>
+      <b>   {1}</b>
+
+  brat:
+    name: "Brat"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **Brat**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إنشاء فيديو brat باستخدام نص مخصص**
+              `{0}vbrat` (text)
+          **يمكنك إنشاء صورة brat باستخدام نص مخصص**
+              `{0}brat` (text)</blockquote>
+      <b>   {1}</b>
+
+  broadcast:
+    name: "بث"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **بث**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **إرسال رسالة بث إلى دردشات db**
+              `{0}bc db` (text/reply text)
+          **إرسال رسالة بث إلى دردشات المجموعة**
+              `{0}bc group` (text/reply text)
+          **إرسال رسالة بث إلى دردشات المجموعة والخاصة**
+              `{0}bc all` (text/reply text)
+          **إرسال رسالة بث إلى دردشة خاصة**
+              `{0}bc private` (text/reply text)
+          **تعيين موضوع مخصص للرسالة**
+              `{0}bc topic` (chat_id)
+          **إلغاء رسالة البث، أعط taskid**
+              `{0}cancel` (taskid)</blockquote>
+
+      <blockquote expandable>--**أوامر القائمة السوداء**--
+
+          **إضافة دردشة إلى القائمة السوداء للبث**
+              `{0}addbl` (chatid)
+          **حذف دردشة من القائمة السوداء للبث**
+              `{0}delbl` (chatid)
+          **عرض جميع الدردشات من القائمة السوداء للبث**
+              `{0}listbl`</blockquote>
+
+      <blockquote expandable>--**أوامر Bcdb**--
+
+          **إضافة دردشة إلى بث db**
+              `{0}add-bcdb` (chatid)
+          **حذف دردشة إلى بث db**
+              `{0}del-bcdb` (chatid)
+          **عرض جميع الدردشات على بث db**
+              `{0}list-bcdb`</blockquote>
+      <b>   {1}</b>
+
+  button:
+    name: "زر"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **زر** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إنشاء أزرار من النص**
+              `{0}button` (reply text)</blockquote>
+      <b>   {1}</b>
+
+  calculator:
+    name: "آلة حاسبة"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **آلة حاسبة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **الحصول على آلة حاسبة مضمنة**
+              `{0}calc`</blockquote>
+      <b>   {1}</b>
+
+  carbon:
+    name: "كربون"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **كربون**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إنشاء كربونارا من النص**
+              `{0}carbon` (reply text)</blockquote>
+      <b>   {1}</b>
+
+  cat:
+    name: "قطة"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **قطة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك الحصول على صورة قطط لطيفة عشوائية**
+              `{0}cats`</blockquote>
+      <b>   {1}</b>
+
+  chatai:
+    name: "ChatAI"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **ChatAI**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك الإجابة للذكاء الاصطناعي**
+              `{0}ask` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  chats:
+    name: "دردشات"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **دردشات**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك حذف جميع رسائل المستخدم من الدردشة**
+              `{0}cc` (username/reply user)
+          **يمكنك مسح كل سجل الدردشة من البوت**
+              `{0}endchat bot`
+          **يمكنك مسح كل سجل الدردشة من الرسائل الخاصة**
+              `{0}endchat private`
+          **سيقوم هذا الأمر بمسح كل سجل الدردشة من البوت والرسائل الخاصة**
+              `{0}endchat all`
+          **يمكنك مسح سجل الدردشة من الهدف**
+              `{0}endchat` (username/reply user)</blockquote>
+
+      <blockquote expandable>--**أوامر الدردشات**--
+
+          **يمكنك إنشاء قناة بهذا الأمر**
+              `{0}create ch`
+          **يمكنك إنشاء مجموعة خارقة بهذا الأمر**
+              `{0}create gc`
+          **يمكنك الحصول على روابط دعوة الدردشات**
+              `{0}getlink` (chatid: opsional, admins only) (2: for member limit)
+          **التحقق من إجمالي الأعضاء من الدردشة**
+              `{0}cekmember`
+          **الحصول على الأعضاء المتصلين من الدردشة**
+              `{0}cekonline`
+          **الحصول على إجمالي رسائل المستخدم من الدردشة**
+              `{0}cekmsg` (username/reply user)</blockquote>
+      <b>   {1}</b>
+
+  chord:
+    name: "كورد"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **كورد**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك الحصول على كورد من الأغاني**
+              `{0}chord` (title)</blockquote>
+      <b>   {1}</b>
+
+  cardinfo:
+    name: "معلومات البطاقة"
+    category: "مستخدم 👥"
+    help: |
+      <blockquote>مساعدة أوامر **معلومات البطاقة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **إنشاء معلومات البطاقة نمط 1**
+              `{0}pcard` (username/reply user)
+
+          **إنشاء معلومات البطاقة نمط 2**
+              `{0}pcard2` (username/reply user)</blockquote>
+      <b>   {1}</b>
+
+  clone:
+    name: "استنساخ"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **استنساخ**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **استنساخ ملف تعريف المستخدم**
+              `{0}clone` (username/reply user)
+          **استعادة الملف الشخصي الخاص**
+              `{0}clone restore`</blockquote>
+      <b>   {1}</b>
+  
+  comic:
+    name: "هزلي"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **هزلي**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **الحصول على تحديث أخبار الهزلي**
+              `{0}comic`</blockquote>
+      <b>   {1}</b>
+
+  convert:
+    name: "تحويل"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **تحويل**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **تحويل رسالة الملصق إلى صورة إذا كنت تريد**
+              `{0}toimg` (reply sticker)
+          **يمكنك تغيير الصورة إلى ملصق بهذا الأمر**
+              `{0}tosticker` (reply image)
+          **يمكنك تحويل الفيديو إلى gif**
+              `{0}togif` (reply video)
+          **يمكنك استخراج أو تحويل الصوت من الفيديو المردود عليه**
+              `{0}toaudio` (reply video)</blockquote>
+      <b>   {1}</b>
+
+  copy:
+    name: "نسخ"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **نسخ**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكن لهذا الأمر سرقة أو الحصول على رسالة**
+              `{0}copymsg`.</blockquote>
+      <b>   {1}</b>
+
+  cuaca:
+    name: "طقس"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **طقس** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **الحصول على معلومات الطقس للبلد**
+              `{0}cuaca` (country)</blockquote>
+      <b>   {1}</b>
+
+  dalle:
+    name: "Dalle"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Dalle**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إنشاء صورة** 
+              `{0}dalle` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  deepseek:
+    name: "Deepseek"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Deepseek**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك الإجابة على سؤال لـ deepseek ai** 
+              `{0}deepseek` (question)</blockquote>
+      <b>   {1}</b>
+
+  dmute:
+    name: "كتم"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **كتم**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **إضافة مستخدم إلى قاعدة بيانات كتم**
+              `{0}dmute` (username)
+          **إزالة مستخدم من قاعدة بيانات كتم**
+              `{0}undmute` (number)
+          **عرض المستخدم على قاعدة بيانات كتم**
+              `{0}getdmute`</blockquote>
+      <b>   {1}</b>
+
+  donghua:
+    name: "Donghua"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **Donghua**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **الحصول على تحديث أخبار Donghua**
+              `{0}donghua`</blockquote>
+      <b>   {1}</b>
+
+  download:
+    name: "تحميل"
+    category: "تحميل 📥"
+    help: |
+      <blockquote>مساعدة أوامر **تحميل**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك تحميل أي وسائط من الرابط**
+              `{0}dl` (url)
+
+          **الروابط المدعومة**:
+              - instagram
+              - pinterest
+              - twitter
+              - telegram
+              - tiktok
+              - spotify
+              - threads
+              - youtube</blockquote>
+      <b>   {1}</b>
+  
+  emoji:
+    name: "رموز تعبيرية"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **رموز تعبيرية**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك تعيين رمز تعبيري ping بهذا الأمر**
+              `{0}setemoji ping` (emoji)
+          **يمكنك تعيين رمز تعبيري uptime بهذا الأمر**
+              `{0}setemoji uptime` (emoji)
+          **يمكنك تعيين رمز تعبيري profile بهذا الأمر**
+              `{0}setemoji profil` (emoji)
+          **يمكنك تعيين رمز تعبيري robot بهذا الأمر**
+              `{0}setemoji robot` (emoji)
+
+          **يمكنك تعيين رمز تعبيري msg بهذا الأمر**
+              `{0}setemoji msg` (emoji)
+          **يمكنك تعيين رمز تعبيري warn بهذا الأمر**
+              `{0}setemoji warn` (emoji)
+          **يمكنك تعيين رمز تعبيري block بهذا الأمر**
+              `{0}setemoji block` (emoji)
+          **يمكنك تعيين رمز تعبيري gagal بهذا الأمر**
+              `{0}setemoji gagal` (emoji)
+          
+          **يمكنك تعيين رمز تعبيري sukses بهذا الأمر**
+              `{0}setemoji sukses` (emoji)
+          **يمكنك تعيين رمز تعبيري owner بهذا الأمر**
+              `{0}setemoji owner` (emoji)
+          **يمكنك تعيين رمز تعبيري klip بهذا الأمر**
+              `{0}setemoji klip` (emoji)
+          **يمكنك تعيين رمز تعبيري net بهذا الأمر**
+              `{0}setemoji net` (emoji)
+
+          **يمكنك تعيين رمز تعبيري up بهذا الأمر**
+              `{0}setemoji up` (emoji)
+          **يمكنك تعيين رمز تعبيري down بهذا الأمر**
+              `{0}setemoji down` (emoji)
+          **يمكنك تعيين رمز تعبيري speed بهذا الأمر**
+              `{0}setemoji speed` (emoji)
+          **يمكنك تعيين رمز تعبيري proses بهذا الأمر**
+              `{0}setemoji proses` (emoji)
+          **يمكنك تعيين رمز تعبيري status بهذا الأمر**
+              `{0}setemoji status` (emoji)
+              
+          **يمكنك تعيين رمز تعبيري id أو وسائط بهذا الأمر**
+              `{0}id` (reply message)
+          **الحصول على جميع مجموعات الرموز التعبيرية الخاصة بك**
+              `{0}getemoji`
+          **يمكنك تمكين الرموز التعبيرية**
+              `{0}setemoji emoji on`
+          **يمكنك تعطيل الرموز التعبيرية**
+              `{0}setemoji emoji off`
+          
+          
+      **ملاحظة**: حالة الرموز التعبيرية تعمل فقط للمستخدمين المميزين.</blockquote>
+      <b>   {1}</b>
+
+  extras:
+    name: "إضافات"
+    category: "مستخدم 👥"
+    help: |
+      <blockquote>مساعدة أوامر **إضافات**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك مغادرة جميع القنوات من حسابك، إلا إذا كنت مشرفًا وقائمة سوداء للمغادرة**
+              `{0}leave channel`
+          **يمكنك مغادرة جميع القنوات والمجموعات، إلا إذا كنت مشرفًا وقائمة سوداء للمغادرة**
+              `{0}leave global`
+          **يمكنك مغادرة جميع مجموعات الدردشة إذا كنت مقيدًا**
+              `{0}leave mute`
+          **يمكنك مغادرة جميع مجموعات الدردشة، إلا إذا كنت مشرفًا وقائمة سوداء للمغادرة**
+              `{0}leave group`
+
+          **يمكنك مغادرة هذه الدردشة الآن**
+              `{0}kickme`
+          **هذا الأمر للتحقق، أين تم تقييدك من الدردشة**
+              `{0}getmute`
+          **يمكنك الانضمام إلى الدردشة باستخدام المعرف، الرابط، أو اسم المستخدم**
+              `{0}join` (chatid)</blockquote>
+
+      <blockquote expandable>--**أوامر مغادرة القائمة السوداء**--
+
+          **إضافة دردشة إلى القائمة السوداء للمغادرة إذا كنت تريد**
+              `{0}bl-leave` (chatid)
+          **حذف دردشة من القائمة السوداء للمغادرة من حسابك**
+              `{0}unbl-leave` (chatid)
+          **يمكنك عرض جميع الدردشات في القائمة السوداء للمغادرة**
+              `{0}getbl-leave`
+          **أو يمكنك مسح أو حذف جميع الدردشات في القائمة السوداء للمغادرة**
+          `{0}cleardb-leave`
+
+      **ملاحظة**: بالنسبة للقائمة السوداء للمغادرة، عند استخدام أمر المغادرة فلن تغادر من قاعدة بيانات القائمة السوداء للمغادرة. </blockquote>
+      <b>   {1}</b>
+
+  fake:
+    name: "مزيف"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **مزيف**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إرسال كتابة مزيفة للدردشة، المدة الافتراضية هي 3600 ثانية**
+              `{0}fake` (action) (duration)</blockquote>
+      <b>   {1}</b>
+
+  fake-2:
+    name: "مزيف-2"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **مزيف 2**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **رسالة WhatsApp مزيفة**
+              `{0}wa` (reply message)
+          **منشور Instagram مزيف**
+              `{0}ig` (reply message)
+          **منشور Twitter مزيف**
+              `{0}tweet` (reply message)</blockquote>
+      <b>   {1}</b>
+
+  fonts:
+    name: "خطوط"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **خطوط**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك جعل النص رائعًا من هذا الأمر**
+              `{0}font` (text/reply text)</blockquote>
+      <b>   {1}</b>
+
+  markdown:
+    name: "Markdown"
+    category: "خدمة 🔧"
+    help: "<blockquote>**لعرض تنسيق markdown يرجى النقر فوق الزر أدناه.**</blockquote>"
+
+  games:
+    name: "ألعاب"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **ألعاب**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إرسال لعبة شطرنج مضمنة للدردشة**
+              `{0}catur`
+          **لهذا الأمر، يمكنك إرسال ألعاب عشوائية مضمنة لهذه الدردشة**
+              `{0}game`</blockquote>
+      <b>   {1}</b>
+
+  gemini:
+    name: "Gemini"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Gemini**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك الإجابة على سؤال لـ Gemini ai** 
+              `{0}gemini` (question) 
+          **يمكنك الإجابة عن الصورة لـ Gemini ai** 
+              `{0}gemini` (reply photo) (question) 
+          **يمكنك الإجابة عن الفيديو لـ Gemini ai** 
+              `{0}gemini` (reply video) (question)</blockquote>
+      <b>   {1}</b>
+
+  gempa:
+    name: "زلزال"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **زلزال**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك التحقق من معلومات الزلزال اليوم**
+              `{0}gempa`</blockquote> 
+      <b>   {1}</b>
+
+  genai:
+    name: "Genai"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Genai**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إنشاء صورة فتاة عارية**
+              `{0}genai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  mail:
+    name: "بريد"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **بريد مؤقت**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك إنشاء بريد إلكتروني مزيف من هذا الأمر**
+              `{0}mail gen`
+          **بعد إنشاء بريد مزيف، احصل على otp من هذا الأمر**
+              `{0}mail otp` (id)
+          **يمكنك عرض قائمة البريد الإلكتروني بعد أن قمت بإنشائها**
+              `{0}mail list`</blockquote>
+      <b>   {1}</b>
+
+  global:
+    name: "عالمي"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **عالمي**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك حظر المستخدم عالميًا من جميع الدردشات التي أنت مشرف فيها**
+              `{0}gban` (username)
+          **إلغاء الحظر العالمي للمستخدم من جميع الدردشات التي أنت مشرف فيها**
+              `{0}ungban` (username)
+          **عرض المستخدم الذي قمت بحظره**
+              `{0}gbanlist`</blockquote>
+          
+      <blockquote expandable>--**أوامر كتم عالمي**--
+
+          **كتم المستخدم من جميع الدردشات التي أنت مشرف فيها**
+              `{0}gmute` (username)
+          **إلغاء كتم المستخدم العالمي من جميع الدردشات التي أنت مشرف فيها**
+              `{0}ungmute` (username)
+          **عرض المستخدم الذي قمت بكتمه**
+              `{0}gmutelist`</blockquote>
+
+      <blockquote expandable>--**أوامر أخرى**--
+
+          **طرد المستخدم من جميع الدردشات التي أنت مشرف فيها**
+              `{0}kickall` (username)</blockquote>
+      <b>   {1}</b>
+
+  graph:
+    name: "رسم بياني"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **رسم بياني**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك تحميل نص أو وسائط إلى telegraph ثم الحصول على url**
+              `{0}tg` (reply text/reply media)</blockquote>
+      <b>   {1}</b>
+
+  logs:
+    name: "سجلات"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **سجلات**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **تعيين سجل المجموعة الخاص بك، إذا قمت بتعيينه قيد التشغيل، فستقوم بإنشاء سجل مجموعة وتلقي رسالة من البوت
+          للرسالة الخاصة الواردة أو الإشارة في مجموعة الدردشة**
+              `{0}logs` (on/off)
+
+          **يمكنك تمكين أو تعطيل وضع الموضوع في السجلات**
+              `{0}logs topic` (on/off)</blockquote>
+      <b>   {1}</b>
+
+  help:
+    name: "مساعدة"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **مساعدة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+
+          **يمكنك تعيين وسائط المساعدة المضمنة**
+              `{0}help picture`
+
+          **يمكنك تعطيل وسائط المساعدة المضمنة**
+              `{0}help disable`
+
+          **عرض جميع الإضافات**
+              `{0}help`</blockquote>
+
+      <b>   {1}</b>
+  
+  ignore:
+    name: "تجاهل"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **تجاهل**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك تعطيل الإضافات إذا كنت تريد**
+          `{0}ignore` (name plugins)
+        **يمكنك تمكين الإضافات إذا كنت تريد**
+          `{0}reignore` (name plugins)
+        **يمكنك عرض الإضافات المعطلة**
+          `{0}ignored`</blockquote>
+          
+      <blockquote expandable>--**أوامر Sudo**--
+        **يمكنك تعطيل الإضافات لمستخدمي sudo**
+          `{0}ignore sudo` (name plugins)
+        **يمكنك تمكين الإضافات لمستخدمي sudo**
+          `{0}reignore sudo` (name plugins)
+        **يمكنك عرض الإضافات المعطلة لمستخدمي sudo**
+          `{0}ignored sudo`</blockquote>
+      <b>   {1}</b>
+  
+  image:
+    name: "صورة"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **صورة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك إزالة الخلفية من الصورة**
+          `{0}rbg` (reply image)</blockquote>
+      
+      <blockquote expandable>--**أوامر أخرى**--
+        **جرب بنفسك**
+          `{0}grayscale` (reply image)
+          `{0}sepia` (reply image)
+          `{0}invert` (reply image)
+          `{0}blur` (reply image)
+          `{0}sharpen` (reply image)
+          `{0}deepfry` (reply image)
+          `{0}hell` (reply image)</blockquote>
+      
+      <blockquote expandable>--**أوامر البحث**--
+        **الحصول على صورة رائعة للخلفية**
+          `{0}wall`
+        **الحصول على صورة أنيمي جميلة**
+          `{0}waifu`
+        **الحصول على صورة بأمرك**
+          `{0}pic` (prompt)
+        **الحصول على gif بأمرك**
+          `{0}gif` (prompt)</blockquote>
+      <b>   {1}</b>
+  
+  img2text:
+    name: "صورة لنص"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **صورة لنص**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **الحصول على أمر موجه لإنشاء صورة من صورة الرد**
+          `{0}img2text` (reply to image)</blockquote>
+      <b>   {1}</b>
+  
+  info:
+    name: "معلومات"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **معلومات**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك الحصول على معلومات حول المستخدم**
+          `{0}info` (username/reply user)
+        **يمكنك الحصول على إحصائيات حسابك**
+          `{0}mestats`</blockquote>
+      <b>   {1}</b>
+  
+  inline:
+    name: "مضمن"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **مضمن**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **فتح المساعدة**
+          `@{0} help`
+        **فتح الآلة الحاسبة**
+          `@{0} calc`
+        **بحث Google مضمن**
+          `@{0} google (query)`
+        **بحث LK21 مضمن**
+          `@{0} lk21 (query)`
+        **بحث Youtube مضمن**
+          `@{0} yt (query)`
+        **بحث Tiktok مضمن**
+          `@{0} tt (query)`
+        **بحث Pinterest مضمن**
+          `@{0} pint (query)`
+        **بحث Spotify مضمن**
+          `@{0} spot (query)`</blockquote>
+      <b>   {1}</b>
+  
+  invite:
+    name: "دعوة"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **دعوة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك دعوة مستخدم أو عدة مستخدمين للدردشة**
+          `{0}invite` (username) or (username1, username2)
+        **يمكنك دعوة جميع المستخدمين من دردشة أخرى**
+          `{0}inviteall` (usernamegc)</blockquote>
+      <b>   {1}</b>
+  
+  kbbi:
+    name: "Kbbi"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **Kbbi**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **بحث عن كلمات من KBBI**
+          `{0}kbbi` (text/reply text)</blockquote>
+      <b>   {1}</b>
+  
+  wapak:
+    name: "Wapak"
+    category: "دين 📚"
+    help: |
+      <blockquote>مساعدة أوامر **Wapak**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك التحقق من wapak الشخص**
+          `{0}wapak` (reply user/username)</blockquote>
+      <b>   {1}</b>
+  
+  locks:
+    name: "أقفال"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **أقفال**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **لعرض نوع القفل**
+          `{0}locktypes`
+        **عرض الإذن من الدردشة**
+          `{0}locks`
+        **يمكنك قفل بعض الأذونات من الدردشة**
+          `{0}lock` (type)
+        **يمكنك فتح قفل بعض الأذونات من الدردشة**
+          `{0}unlock` (type)</blockquote>
+      <b>   {1}</b>
+
+  maker:
+    name: "صانع"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **صانع**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك عمل تأثير للصورة**
+          `{0}maker` (command) (reply photo)
+        **الأمر المتاح:**
+        - `sertifikat`</blockquote>
+      <b>   {1}</b>
+
+  maps:
+    name: "خرائط"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **خرائط**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **الحصول على مسار للموقع** 
+          `{0}maps` (addres) </blockquote>
+      <b>   {1}</b>
+
+  memify:
+    name: "Memify"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **Memifiy**</blockquote> 
+      <blockquote expandable>--**أوامر أساسية**--
+        **إضافة نص أعلى الملصق**
+          `{0}mmf text` (reply sticker)
+        **إضافة نص أسفل الملصق**
+          `{0}mmf ;text` (reply sticker)</blockquote>
+      <b>   {1}</b>
+
+  metaai:
+    name: "MetaAi"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **MetaAi**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك الإجابة على سؤال لـ MetaAi** 
+          `{0}metaai` (question) 
+        **يمكنك الإجابة عن الصورة لـ MetaAi ai** 
+          `{0}metaai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  news:
+    name: "أخبار"
+    category: "بحث 🔍"
+    help: |
+      <blockquote>مساعدة أوامر **أخبار**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك الحصول على أخبار من CNN Indonesia**
+          `{0}news`</blockquote>
+      <b>   {1}</b>
+
+  notes:
+    name: "ملاحظات"
+    category: "مستخدم 👥"
+    help: |
+      <blockquote>مساعدة أوامر **ملاحظات**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك حفظ رسالة بهذا الأمر**
+          `{0}save` (note name) (reply message)
+        **الحصول على رسالة محفوظة أنت**
+          `{0}get` (note name)
+        **عرض جميع الملاحظات المحفوظة**
+          `{0}notes`
+        **يمكنك مسح أو حذف ملاحظة واحدة أو العديد من الملاحظات**
+          `{0}clear` (note name) or (name1, name2, name2)
+        **لهذا الأمر يمكنك حذف جميع الملاحظات المحفوظة**
+          `{0}clear all`</blockquote>
+      <b>   {1}</b>
+
+  ocr:
+    name: "Ocr"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **Ocr**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكن لهذا الأمر الحصول على نص من الصورة**
+          `{0}ocr` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  pantun:
+    name: "بانتون"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **بانتون**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك إنشاء بانتون بالموضوع**
+          `{0}pantun percintaan` 
+          `{0}pantun bijak`
+          `{0}pantun masa depan`
+          `{0}pantun motivasi`
+          `{0}pantun jenaka`
+          `{0}pantun nasihat`
+          `{0}pantun agama`
+          `{0}pantun random`</blockquote>
+        
+      <blockquote expandable>--**أوامر Tebakan**--
+        **يمكنك إنشاء tebakan بالموضوع**
+          `{0}tebakan percintaan` 
+          `{0}tebakan bijak`
+          `{0}tebakan masa depan`
+          `{0}tebakan motivasi`
+          `{0}tebakan jenaka`
+          `{0}tebakan nasihat`
+          `{0}tebakan agama`
+          `{0}tebakan random`</blockquote>
+        
+      <blockquote expandable>--**أوامر Lelucon**--
+        **يمكنك إنشاء lelucon بالموضوع**
+          `{0}lelucon percintaan` 
+          `{0}lelucon bijak`
+          `{0}lelucon masa depan`
+          `{0}lelucon motivasi`
+          `{0}lelucon jenaka`
+          `{0}lelucon nasihat`
+          `{0}lelucon agama`
+          `{0}lelucon random`</blockquote>
+        
+      <blockquote expandable>--**أوامر Quotes**--
+        **يمكنك إنشاء quotes بالموضوع**
+          `{0}quotes percintaan` 
+          `{0}quotes bijak`
+          `{0}quotes masa depan`
+          `{0}quotes motivasi`
+          `{0}quotes jenaka`
+          `{0}quotes nasihat`
+          `{0}quotes agama`
+          `{0}quotes random`</blockquote>
+        
+      <blockquote expandable>--**أوامر Puisi**--
+        **يمكنك إنشاء puisi بالموضوع**
+          `{0}puisi percintaan` 
+          `{0}puisi bijak`
+          `{0}puisi masa depan`
+          `{0}puisi motivasi`
+          `{0}puisi jenaka`
+          `{0}puisi nasihat`
+          `{0}puisi agama`
+          `{0}puisi random`</blockquote>
+      <b>   {1}</b>
+  
+  pastebin:
+    name: "Pastebin"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **Pastebin** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك نشر نص في pastebin**
+          `{0}paste` (reply text/document)</blockquote>
+      <b>   {1}</b>
+
+  pmpermit:
+    name: "PMPermit"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **PMPermit** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **تعيين تشغيل pmpermit**
+          `{0}pmpermit set on`
+        **تعيين إيقاف pmpermit**
+          `{0}pmpermit set off`
+        **يمكنك تعيين وسائط لـ pmpermit الخاص بك، يمكن تعيين الوسائط صورة، فيديو**
+          `{0}pmpermit media` (reply media)
+        **يمكنك تغيير النص المخصص لرسالة pmpermit الخاصة بك**
+          `{0}pmpermit teks` (text/reply text)
+        **يمكنك تعيين تحذير pmpermit للرسالة الواردة**
+          `{0}pmpermit warn` (number) or 10
+        **يمكنك تعطيل الزر المضمن**
+          `{0}pmpermit inline` (off) or (on) لتمكينه
+        **لهذا الأمر، يمكنك الحصول على الحالة والنص والتحذير والوسائط من pmpermit أو يمكنك رؤية المثال أدناه**
+          `{0}pmpermit get` (query)</blockquote>
+
+      <blockquote expandable>--**أوامر الإعدادات**--
+        **هذا الأمر للموافقة على رسالة المستخدم**
+          `{0}ok`
+        **هذا الأمر لرفض رسالة المستخدم**
+          `{0}no`
+        **هذا الأمر لتمكين الموافقة التلقائية**
+          `{0}pmpermit auto ok on`
+        **هذا الأمر لتعطيل الموافقة التلقائية**
+          `{0}pmpermit auto ok off`
+        **حذف مستخدم من قاعدة بيانات الموافقة**
+          `{0}pmpermit disapproved @username`
+        **حذف جميع المستخدمين من قاعدة بيانات الموافقة**
+          `{0}pmpermit disapproved all`</blockquote>
+        
+      <blockquote expandable>--**مثال**--
+        `{0}pmpermit get status`
+        `{0}pmpermit get teks`
+        `{0}pmpermit get warn`
+        `{0}pmpermit get approved`
+        `{0}pmpermit get media`</blockquote>
+      <b>   {1}</b>
+
+  prefix:
+    name: "بادئة"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **بادئة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك تعيين معالج أو مشغل لبوت المستخدم الخاص بك**
+          `{0}setprefix` (trigger/symbol)</blockquote>
+      <b>   {1}</b>
+
+  primbon:
+    name: "Primbon"
+    category: "دين 📚"
+    help: |
+      <blockquote>مساعدة أوامر **Primbon**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **بحث primbon عن artinama**
+          `{0}artinama` (question)
+        **بحث primbon عن tafsir mimpi**
+          `{0}artimimpi` (question)
+        **بحث primbon عن zodiak**
+          `{0}zodiak` (query)</blockquote>
+      <b>   {1}</b>
+
+  profile:
+    name: "ملف شخصي"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **ملف شخصي** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **هذا الأمر للتحقق من قائمة مجموعات المشرفين الخاصة بك**
+          `{0}adminlist`
+        **الحصول على إحصائيات حسابك، مثل عدد المجموعات، القناة، البوت، الرسائل الخاصة**
+          `{0}mestats`
+        **يمكنك حظر المستخدم إذا كنت تريد**
+          `{0}block` (username/reply user)
+        **إلغاء حظر المستخدم**
+          `{0}unblock` (username/reply user)</blockquote>
+
+      <blockquote expandable>--**أوامر الملف الشخصي**--
+        **يمكنك تعيين اسم مستخدم جديد لحسابك**
+          `{0}setuname` (text/reply text)
+        **أنت تحذف اسم المستخدم من حسابك**
+          `{0}remuname`
+        **يمكنك تغيير السيرة الذاتية من حسابك**
+          `{0}setbio` (text/reply text)
+        **يمكنك تعيين اسم جديد لحسابك**
+          `{0}setname` (text/reply text)
+        **يمكنك تعيين صورة ملف شخصي جديدة لحسابك**
+          `{0}setpp` (reply media)</blockquote>
+      <b>   {1}</b>
+
+  qrcode:
+    name: "رمز الاستجابة السريعة"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **رمز الاستجابة السريعة** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **إنشاء صورة qrcode من النص**
+          `{0}qr gen` (code)
+        **الحصول على رمز النص من صورة qr**
+          `{0}qr read` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  quote:
+    name: "اقتباس"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **اقتباس**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك عمل اقتباس من النص بلون عشوائي**
+          `{0}q` (reply message)
+        **يمكنك عمل اقتباس من النص باستخدام لون مخصص**
+          `{0}q pink` (reply message)
+        **يمكنك عمل اقتباس مزيف للمستخدم الرسالة بهذه الرسالة**
+          `{0}q @navyfavbot` (reply message)
+        **يمكنك عمل اقتباس مزيف للمستخدم مع الردود واللون المخصص**
+          `{0}q @navyfavbot pink -r` (reply message)</blockquote>
+
+      <blockquote expandable>--**أوامر إضافية**--
+        **يمكنك عمل نص اقتباس مع الردود**
+          `{0}q -r` (reply message)
+        **يمكنك عمل نص اقتباس مع الردود واللون المخصص**
+          `{0}q -r pink` (reply message)
+        **يمكنك عمل المزيد من نصوص الاقتباس**
+          `{0}q 5 ` (reply message)
+        **يمكنك عمل المزيد من نصوص الاقتباس باستخدام لون مخصص**
+          `{0}q 5 pink` (reply message)
+        **الحصول على اللون المدعوم للاقتباس**
+          `{0}qcolor`</blockquote>
+
+      <blockquote expandable>--**أوامر أخرى**--
+        **يمكنك عمل اقتباس مخصص**
+          `{0}mq`
+        **يمكنك عمل اقتباس iphone مزيف**
+          `{0}iqc`</blockquote>
+      <b>   {1}</b>
+  
+  quran:
+    name: "القرآن"
+    category: "دين 📚"
+    help: |
+      <blockquote>مساعدة أوامر **القرآن**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **الحصول على معلومات من السورة، مثل الصوت والقارئ والمكان وقصة السورة**
+          `{0}surat` (name)
+        **عرض كل اسم سورة**
+          `{0}listsurah`</blockquote>
+      <b>   {1}</b>
+
+  reaction:
+    name: "تفاعل"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **تفاعل** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **إعطاء تفاعلات للدردشة برمز تعبيري مخصص أو عشوائي**
+          `{0}react` (chatid) (emoji/random)
+        **إعطاء العديد من التفاعلات لرسالة واحدة مع بوت مستخدم نشط**
+          `{0}react2` (reply message) (emoji/random)
+        **إيقاف رد فعل المهمة باستخدام taskid**
+          `{0}cancel` (taskid)
+          </blockquote>
+      <b>   {1}</b>
+
+  record:
+    name: "سجل"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **سجل**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **بدء التسجيل**
+          `{0}record start` (name)
+        **إيقاف التسجيل**
+          `{0}record stop`
+        **قائمة التسجيل**
+          `{0}record list`
+        **حالة التسجيل**
+          `{0}record status`</blockquote>
+      <b>   {1}</b>
+
+  remini:
+    name: "Remini"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Remini HD**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **محسن الصورة إلى hd** 
+          `{0}remini` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  history:
+    name: "تاريخ"
+    category: "مستخدم 👥"
+    help: |
+      <blockquote>مساعدة أوامر **تاريخ** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **الحصول على اسم التاريخ من المستخدم الذي تريده**
+          `{0}sg` (userid/username)</blockquote>
+      <b>   {1}</b>
+
+  saweria:
+    name: "Saweria"
+    category: "دفع 💳"
+    help: |
+      <blockquote>مساعدة أوامر **Saweria** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك تسجيل الدخول إلى saweria بهذا الأمر**
+          `{0}saweria login` (reply message with email and username)
+        **يمكنك إنشاء دفعة جديدة بالمبلغ**
+          `{0}saweria qris` (5000 beli kopi)
+      **ملاحظة**: إذا كنت تريد استخدام هذه الميزة، يرجى تسجيل الدخول أولاً.</blockquote>
+      <b>   {1}</b>
+
+  settings:
+    name: "إعدادات"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **إعدادات**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك تعيين نص مخصص ping**
+          `{0}set_text ping` (text/reply text)
+        **يمكنك تعيين نص مخصص uptime**
+          `{0}set_text uptime` (text/reply text)
+        **يمكنك تعيين نص مخصص owner**
+          `{0}set_text owner` (text/reply text)
+          
+        **يمكنك تعيين نص مخصص ubot**
+          `{0}set_text ubot` (text/reply text)
+        **يمكنك تعيين نص مخصص sukses gcast**
+          `{0}set_text sukses` (text/reply text)
+        **يمكنك تعيين نص مخصص proses**
+          `{0}set_text proses` (text/reply text)
+        **يمكنك تعيين نص مخصص inline help**
+          `{0}set_text help` (text/reply text)
+
+      **ملاحظة:** استخدم `{0}ping` للتحقق من التغييرات و `{0}help`</blockquote>
+      <b>   {1}</b>
+
+  spam:
+    name: "سبام"
+    category: "أتمتة 📡"
+    help: |
+      <blockquote>مساعدة أوامر **سبام**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **إرسال سبام مع تأخير**
+          `{0}dspam` (reply message) (amount) (delay)
+        **إرسال سبام بدون تأخير**
+          `{0}spam` (reply message) (amount)
+        **إلغاء مهمة سبام**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  spambot:
+    name: "Spambot"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **Spambot**</blockquote> 
+      <blockquote expandable>--**أوامر أساسية**--
+        **تحقق من حالة حسابك من الحد @spambot**
+          `{0}limit`</blockquote>
+      <b>   {1}</b>
+
+  starnest:
+    name: "Starnest"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **Starnest**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك إنشاء صورة باستخدام Starnest** 
+          `{0}starnest` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  sticker:
+    name: "ملصق"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **ملصق**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **إضافة ملصق إلى الحزمة الخاصة بك**
+          `{0}kang` (reply sticker)
+        **إضافة حزمة إلى الحزمة الجديدة الخاصة بك**
+          `{0}addpack` (reply sticker)
+        **حذف ملصق من الحزمة الخاصة بك**
+          `{0}unkang` (reply sticker)</blockquote>
+      <b>   {1}</b>
+
+  story:
+    name: "قصة"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **قصة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك نشر وسائط إلى قصة تيليجرام** 
+          `{0}story post` (reply media)
+        **الحصول على جميع القصص في حسابك**
+          `{0}story cek`
+        **يمكنك حذف القصة بهذا الأمر**
+          `{0}story del` (strory id)
+        **يمكنك نسخ القصة من المستخدم إلى قصتك**
+          `{0}story copy` (link story)
+        **يمكنك سرقة القصة من المستخدم**
+          `{0}story get` (link story)</blockquote>
+      <b>   {1}</b>
+
+  music:
+    name: "موسيقى"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **موسيقى**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **استخدم `v` لتشغيل الفيديو**
+          `{0}play` (title) أو playlist لتشغيل قائمة التشغيل
+          `{0}vplay` (title)
+        **استئناف التشغيل**
+          `{0}resume`
+        **إيقاف التشغيل مؤقتًا**
+          `{0}pause`
+        **تخطي التشغيل**
+          `{0}skip`
+        **إنهاء التشغيل**
+          `{0}end`</blockquote>
+          
+      <blockquote expandable>--**أوامر القنوات**--
+        **التشغيل إلى قناة، استخدم `v` لتشغيل الفيديو**
+          `{0}cplay` (title) 
+          `{0}cvplay` title
+        **استئناف تشغيل القناة**
+          `{0}cresume`
+        **إيقاف تشغيل القناة مؤقتًا**
+          `{0}cpause`
+        **تخطي تشغيل القناة**
+          `{0}cskip`
+        **إنهاء تشغيل القناة**
+          `{0}cend`
+        **قناة مرتبطة بالدردشة**
+          `{0}channelplay linked`
+        **تعطيل القناة المرتبطة**
+          `{0}channelplay disable`
+        **التحقق من قناة التشغيل المرتبطة**
+          `{0}channelplay status`</blockquote>
+        
+      <blockquote expandable>--**أوامر أخرى**--
+        **تعيين حجم التشغيل، ثم حاول مغادرة المحادثة الصوتية والانضمام مرة أخرى**
+          `{0}volume` (1-200)
+        **الحصول على قائمة التشغيل قيد التشغيل الآن**
+          `{0}playlist`</blockquote>
+      <b>   {1}</b>
+  
+  sudoers:
+    name: "Sudoers"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **Sudoers**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **إضافة مستخدم إلى مستخدم sudo**
+          `{0}addsudo` (username/reply user)
+        **إزالة مستخدم من مستخدم sudo**
+          `{0}delsudo` (username/reply user)
+        **الحصول على جميع المستخدمين من مستخدم sudo**
+          `{0}sudolist`
+        **يمكنك حذف جميع المستخدمين من مستخدم sudo بهذا الأمر**
+          `{0}delsudo all`</blockquote>
+      <b>    {1}</b>
+
+  tagall:
+    name: "إشارة للكل"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **إشارة للكل**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **إشارة لعضو من الدردشة**
+          `{0}tagall` (text/reply text)
+        **إشارة للمشرفين فقط من الدردشة**
+          `@admins` (text/reply text)
+        **إيقاف مهمة الإشارة**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  textgen:
+    name: "مولد نص"
+    category: "ذكاء اصطناعي 🤖"
+    help: |
+      <blockquote>مساعدة أوامر **مولد نص**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **الحصول على مساعدة أمر الموجه لإنشاء صورة ذكاء اصطناعي لنتيجة قصوى**
+          `{0}textgen`</blockquote>
+      <b>   {1}</b>
+
+  tiny:
+    name: "صغير"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **صغير**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك تغيير حجم الملصق إلى صغير**
+          `{0}tiny` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  toxic:
+    name: "سام"
+    category: "مرح 🎮"
+    help: |
+      <blockquote>مساعدة أوامر **سام**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **لكي تكون سامًا للناس**
+          **`{0}ngentot` | `{0}hina` 
+          `{0}ngatain` | `{0}ngaca` 
+          `{0}goblok` | `{0}alay` 
+          `{0}yatim` | `{0}kontol`**</blockquote>
+
+      <blockquote expandable>--**أوامر أخرى**-- 
+        **استخدم الأبجدية لكي تكون سامًا**
+          **`{0}a` | `{0}e` | `{0}i` | `{0}m` | `{0}r` | `{0}v`
+          `{0}b` | `{0}f` | `{0}j` | `{0}n` | `{0}s` | `{0}w`
+          `{0}c` | `{0}g` | `{0}k` | `{0}o` | `{0}t` | `{0}x`
+          `{0}d` | `{0}h` | `{0}l` | `{0}p` | `{0}u` | `{0}z`**</blockquote>
+      <b>   {1}</b>
+
+  translate:
+    name: "ترجمة"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **ترجمة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **ترجمة الرسالة إلى لغة أخرى**
+          `{0}tr` (text/reply text)
+        **تعيين اللغة الافتراضية للترجمة**
+          `{0}setlang` (lang code)
+        **يمكنك عرض قائمة رمز لغة البلد**
+          `{0}lang`</blockquote>
+      <b>   {1}</b>
+
+  vctools:
+    name: "أدوات VC"
+    category: "دردشة 💬"
+    help: |
+      <blockquote>مساعدة أوامر **أدوات VC**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **بدء دردشة صوتية مجموعة/قناة**
+          `{0}startvc` 
+        **إنهاء دردشة صوتية مجموعة/قناة**
+          `{0}stopvc`
+        **الانضمام لدردشة صوتية مجموعة/قناة**
+          `{0}joinvc` (chatid)
+        **مغادرة دردشة صوتية مجموعة/قناة**
+          `{0}leavevc` (chatid)</blockquote>
+
+      <blockquote expandable>--**أوامر أخرى**--
+        **التحقق من المستمعين من الدردشة الصوتية**
+          `{0}listeners`
+        **تحرير عنوان مجموعة الدردشة الصوتية**
+          `{0}vctitle` (title)</blockquote>
+      <b>   {1}</b>
+
+  video:
+    name: "فيديو"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **صانع**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **عمل بعض التقسيم من الفيديو**
+          `{0}vidsplit` (duration seconds) (reply video)
+        
+        **جعل النص لاصقًا**
+          `{0}vidstick` (text up;text bot)
+
+        **تحويل الفيديو إلى gif**
+          `{0}vidgif`
+        
+        **إضافة نص إلى الفيديو**
+          `{0}vidtext` (text up;text bot) (reply video)
+
+        **قص الفيديو من البداية إلى النهاية **
+          `{0}vidtrim` (start time;end time) (reply video)
+        
+        **تغيير سرعة الفيديو**
+          `{0}vidspeed` (speed)</blockquote>
+      <b>   {1}</b>
+
+  voice:
+    name: "صوت"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **صوت**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **يمكنك تحويل النص إلى صوت**
+          `{0}tts` (text/reply text)
+        **يمكنك تحويل النص من الصوت**
+          `{0}stt` (reply audio)
+        **يمكنك استخراج الآلات من الوسائط**
+          `{0}vremover` (reply audio)</blockquote>
+      <b>   {1}</b>
+
+  webdl:
+    name: "تحميل ويب"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **تحميل ويب**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **الحصول على كود html من الرابط**
+          `{0}webdl` (url)</blockquote>
+      <b>   {1}</b>
+
+  webshot:
+    name: "لقطة ويب"
+    category: "خدمة 🔧"
+    help: |
+      <blockquote>مساعدة أوامر **لقطة ويب** </blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **الحصول على لقطة شاشة للويب من الرابط**
+          `{0}webss` (device) (url)
+        **قائمة الأجهزة**
+          `hp`
+          `web`
+          `tablet`</blockquote>
+      <b>   {1}</b>
+
+  writer:
+    name: "كاتب"
+    category: "وسائط 🎨"
+    help: |
+      <blockquote>مساعدة أوامر **كاتب**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **إنشاء رسالة مكتوبة**
+          `{0}write` (reply message)</blockquote>
+      <b>   {1}</b>
+  
+  language:
+    name: "لغة"
+    category: "نظام ⚙️"
+    help: |
+      <blockquote>مساعدة أوامر **لغة**</blockquote>
+      <blockquote expandable>--**أوامر أساسية**--
+        **تعيين لغة بوت المستخدم**
+          `{0}ublang`</blockquote>
+      <b>   {1}</b>
+  vip:
+    name: "VIP"
+    category: "دفع 💳"
+    help: |
+        <blockquote>**مساعدة أوامر VIP**</blockquote>
+        <blockquote expandable>--**أوامر أساسية**--
+            **إنشاء دفع vip**
+            `{0}getvip` (chat_id) (price)
+            **التحقق من عضو vip**
+            `{0}cekmemvip` (username) (chat_id)
+
+            **ملاحظة**:
+            لاستخدام هذه الميزة، قم بتسجيل الدخول إلى Saweria أولاً.</blockquote>
+        <b>   {1}</b>
+
+vip_valid: |
+  {0}**تنسيق خاطئ!**
+
+  **استخدم التنسيق:** `{1} chat_id price`
+  **مثال:** `{1} -100398394983 15000`
+
+  **إذا كان أكثر من قناة استخدم فاصل** `,`
+  **مثال:** `{1} -100398394983,-100123456789 15000`
+
+  **ملاحظة:**
+  • تأكد من أنك مشرف في قناة/مجموعة VIP
+  • السعر ينطبق على جميع القنوات
+  • افصل chat_id بفاصلة بدون مسافات
+
+vip_ch_notvalid: "{0}**القنوات التالية غير صالحة:**\n{1}"
+vip_notvalid_all: "{0}**لم يتم العثور على قنوات صالحة لإنشاء رابط الدفع!**"
+vip_cekmem_valid: |
+  {0}**تنسيق خاطئ!**
+
+  **استخدم:**
+  • `{1} (رد على الرسالة) chat_id_vip`
+  • `{1} user_id/username chat_id_vip`
+
+  **مثال:**
+  • `{1} -100123456789` (رد على رسالة المستخدم)
+  • `{1} 123456789 -100123456789`
+  • `{1} @username -100123456789`
+uservip_ischannel: |
+  {0}**المستخدم عضو VIP!**
+
+  **المستخدم:** {1}
+  **القناة:** {2}
+  **الحالة:** نشط كـ VIP
+
+  **حقوق الوصول:**
+  • اشتراك VIP
+  • لا يزال في القناة
+
+vipmem_getlink: |
+  {0}**المستخدم VIP لكنه غادر!**
+
+  **المستخدم:** {1}
+  **القناة:** {2}
+  **الحالة:** مسجل VIP، غادر القناة
+
+  **{3} رابط دعوة جديد:**
+  `{4}`
+
+  **{5}ملاحظة:**
+  • الرابط يمكن استخدامه مرة واحدة فقط
+  • أعط هذا الرابط للمستخدم
+  • تم إنشاء الرابط خصيصًا لهذا المستخدم
+
+vipmem_notmem: |
+  {0}**المستخدم ليس عضو VIP!**
+
+  **المستخدم:** {1}
+  **القناة:** {2}
+  **الحالة:** غير مسجل كـ VIP
+
+inline_vip:
+  msg_pay: |
+      **💳 دفع VIP**
+          
+      **💰 المبلغ:** {0}
+      **• {1}**
+      
+      **📋 تفاصيل القناة:**
+
+  msg_detail: |
+
+      **📊 معلومات المعاملة:**
+      • **معرف المعاملة:** `{0}`
+      • **الوقت:** {1}
+      • **انتهاء الصلاحية:** {2} ({3})
+      
+      **📱 كيفية الدفع:**
+      1. امسح QRIS أعلاه
+      2. ادفع المبلغ المحدد
+      3. انتظر التأكيد التلقائي
+      
+      ✅ سيتم التحقق من الدفع تلقائيًا.
+      **شكرًا لاستخدام خدمتنا!** 🙏
+
+  msg_timeout: |
+      {0} **انتهى وقت الدفع**
+
+      تم إلغاء المعاملة `{1}`.
+      يرجى إنشاء معاملة جديدة للمتابعة.
+
+  msg_sukses: |
+      **✅ تم الدفع بنجاح**
+
+      **📦 {0}**
+      **💰 المبلغ:** {1}
+      **📝 معرف المعاملة:** `{2}`
+      **⏰ الوقت:** {3}
+
+      **🔗 روابط VIP الخاصة بك:**
+
+  msg_sukses2: |
+
+      **📌 التعليمات:**
+      1. انقر فوق الروابط أعلاه للانضمام
+      2. الروابط يمكن استخدامها مرة واحدة فقط
+      **شكرًا لاشتراكك في VIP!** 🎉
+"web_title_docs": "التوثيق"
+"web_title_features": "إعدادات الميزات"
+"web_title_langs": "اللغة"
+"web_btn_back": "⬅️ رجوع"
+"web_loading": "جار التحميل..."
+"web_nav_docs": "الوثائق"
+"web_nav_feat": "الميزات"
+"web_nav_lang": "اللغة"
+"web_feat_note": "لـ autobc و autofw، يرجى إضافة الرسائل أو الروابط أولاً وفقًا لمساعدة الأمر.<br><br>لـ Group Log، إذا لم تكن قد قمت بتشغيل السجلات من قبل، قم بتفعيلها مباشرة عبر الأمر في Telegram."
+"web_feat_gruplog_warn": "قم بتمكين Group Log عبر الأمر .logs on في Telegram!"
+"web_nav_buy": "شراء"
+policy_trial: |
+  <blockquote expandable>
+  🎟️ **تجربة مجانية لليوزربوت**
+
+  🔹 هذه التجربة مخصصة لك إذا كنت ترغب في تجربة ميزات اليوزربوت الخاص بنا.
+  ⏰ **المدة النشطة: 12 ساعة**
+  لماذا 12 ساعة فقط؟
+  ➡️ لمنع **الإساءة وسرقة الحسابات**، التجربة محدودة للحفاظ على الأمان.
+
+  ⚠️ **إخلاء المسؤولية / تحذير:**
+  نحن **لن نتحمل أي مسؤولية** إذا تم حظر حسابك أو تحديد نشاطه في تيليجرام أثناء استخدام هذه التجربة.
+  استخدمها بحكمة ⚡
+
+  هل ترغب في متابعة هذه التجربة؟
+  </blockquote>

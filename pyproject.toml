@@ -1,0 +1,65 @@
+[project]
+name = "devs"
+version = "2026.01.22"
+description = "Navy-Userbot"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "aiocron>=2.1",
+    "aiofiles>=25.1.0",
+    "aiohttp>=3.13.3",
+    "aiorun>=2025.1.1",
+    "aiosqlite>=0.22.1",
+    "beautifulsoup4>=4.14.3",
+    "bs4>=0.0.2",
+    "cloudscraper25>=2.7.0",
+    "fake-useragent>=2.2.0",
+    "faker>=40.1.2",
+    "fastapi>=0.128.0",
+    "ffmpeg-python>=0.2.0",
+    "geopy>=2.4.1",
+    "gitpython>=3.1.46",
+    "google-genai>=1.60.0",
+    "googletrans>=4.0.2",
+    "gpytranslate>=2.1.0",
+    "gtts>=2.5.4",
+    "httpx[http2]>=0.28.1",
+    "jinja2>=3.1.6",
+    "meval>=2.5",
+    "ntgcalls>=2.0.7",
+    "numpy>=2.4.1",
+    "opencv-python>=4.13.0.90",
+    "pillow>=12.1.0",
+    "playwright>=1.57.0",
+    "pre-commit>=4.5.1",
+    "psutil>=7.2.1",
+    "py-tgcalls>=2.2.10",
+    "pymediainfo>=7.0.1",
+    "pyrogram-navy",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.2.1",
+    "python-levenshtein>=0.27.3",
+    "pytz>=2025.2",
+    "pyyaml>=6.0.3",
+    "pyzbar>=0.1.9",
+    "qrcode>=8.2",
+    "requests>=2.32.5",
+    "setproctitle>=1.3.7",
+    "speechrecognition>=3.14.5",
+    "speedtest-cli>=2.1.3",
+    "spotipy>=2.25.2",
+    "telegraph>=2.2.0",
+    "tgcrypto-pyrofork>=1.2.8",
+    "uvicorn>=0.40.0",
+    "uvloop>=0.22.1",
+    "wget>=3.2",
+    "yt-dlp>=2025.12.8",
+]
+
+
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
+pyrogram-navy = { git = "https://github.com/navycodes/pyro", rev = "beta" }

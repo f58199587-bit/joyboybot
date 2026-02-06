@@ -1,0 +1,3307 @@
+name: 🇮🇩 Maluku
+natively: Maluku
+
+authors:
+  - kenapasinan
+  - kynandevs
+
+# other
+valid_user: "{0}<b>Ose musti kasih tau sapa orangnya (tag atau balas antua pung chat)!</b>"
+need_meet: "{0}<b>Ale deng dia balom baku chat!</b>"
+go_heal: "{0}<b>Pi heal dolo sana!</b>"
+user_is_dev: "{0}<b>Orang ini: {1}|{2} itu developer brok!!</b>"
+error: "{0}<b>Ada error ni: {1}</b>"
+cberror: "{0}Ada error: {1}"
+cbmediacaption_tolong: "Bantu potong media deng atur ulang!!"
+cbalert_text_tolong: "Teks alert talalu panjang, kasih kurang dari 200 huruf jua."
+cbmessage_not_found: "Pesan seng dapa"
+reply_needed: "{0}<b>Ose musti balas pesan dolo!</b>"
+reply_format_button: "{0}<b>Coba balas pesan deng format tombol yang batul!</b>\n\nContoh:\nTeks Disini `[Tombol 1|https://contoh.com] [Tombol 2|https://contoh2.com]`"
+reply_member: "{0}<b>Ose musti balas ke anggota!</b>"
+only_admins: "{0}<b>Perintah ini cuma par admin sa!</b>"
+only_private: "{0}<b>Perintah ini cuma bisa pake di japri (chat pribadi)!</b>"
+only_groups: "{0}<b>Perintah ini cuma bisa pake di grup!</b>"
+only_seller: "{0}<b>Perintah ini cuma par seller!</b>"
+floodwait: "{0}<b>FloodWait, sabar `{1}` detik lai!</b>"
+cbfloodwait: "{0}FloodWait, sabar `{1}` detik lai!"
+is_member: "{0}<b>Dia su jadi anggota!</b>"
+valid_command: "{0}<b>Kasih perintah yang batul sadiki!</b>"
+reply_media: "{0}<b>Ose musti balas pesan media foto atau video!</b>"
+reply_photo: "{0}<b>Ose musti balas pesan foto!</b>"
+reply_video: "{0}<b>Ose musti balas pesan video!</b>"
+reply_audio: "{0}<b>Ose musti balas pesan audio!</b>"
+reply_stickers: "{0}<b>Ose musti balas pesan stiker!</b>"
+reply_stick_pack: "{0} **Balas stiker par tambah ke pack**"
+reply_qrcode: "{0}<b>Ose musti balas foto qrcode!</b>"
+reply_document: "{0}<b>Balas dokumen dolo!!</b>"
+reply_text: "{0}<b>Balas teks pesan atau caption dolo</b>"
+reply_sticker_animated: "{0}<b>Balas stiker animasi atau stiker video jua</b>"
+reply_db: "{0}<b>Balas file akhiran .db atau balas backup zip dolo.</b>"
+upload_by: "{0}<b>Diunggah oleh:</b> {1}"
+cannot_send_media: "{0}<b>Seng bisa kirim media di chat ini!</b>"
+active: "{0}<b>Su Aktif</b>"
+deactive: "{0}<b>Su Mati</b>"
+chat_not_forum: "{0}<b>Chat ini bukang forum!</b>"
+give_seconds: "{0}<b>Kasih jumlah detik dolo!</b>"
+on_off: "{0}<b>Kasih 'on' atau 'off' jua!</b>"
+give_prompt: "{0}<b>Kasih teks prompt dolo!</b>"
+error_status: "{0}<b>Status error: {1}</b>"
+ai_ask_with: "**<u>{0}</u>**\n<b>Pertanyaan:</b>\n<blockquote>{1}</blockquote>\n\n**Ketik `stopped ask` par stop bacarita.**"
+ai_ask_with_2: "<b><u>{0}</u></b>\n<b>Pertanyaan:\n<blockquote>{1}</blockquote>\n\nJawaban:\n</b>{2}\n\n**Ketik `stopped ask` par stop bacarita.**"
+conversation_ended: "**Bacarita su abis.**"
+conversation_timeout: "**Su abis waktu!**\nBacarita stop krena su lewat batas 5 menit.\n\nPake perintah ulang par mulai baru."
+running_tasks: "{0}<i>Tugas {1} ada jalan #<code>{2}</code>\nKetik <code>{3}cancel {2}</code> par kasih batal tugas!</i>"
+proses_msg: "{0}<b>Beta ada proses, sabar e...</b>"
+cbproses_msg: "{0}Beta ada proses, sabar e..."
+provide_cancel_tasks: "{0}**Kasih ID tugas par kasih batal.\nKetik `{1}tasks` par liat daftar tugas yang ada jalan.**"
+no_active_tasks: "{0}<b>Seng ada tugas aktif deng ID {1}!</b>"
+ended_task: "{0}<b>Tugas su abis: #`{1}`</b>"
+chat_must_integer: "{0}<b>ID Chat musti angka bulat!</b>"
+max_characters: "{0}<b>Maksimal karakter tuh 4096, jang lebe!</b>"
+unsupported_type: "{0}<b>Jenis file seng maso!</b>"
+tasks_timeout: "{0}<b>Batas waktu tugas su sampe par ID {1}!</b>"
+profile_updated: "{0}<b>Profil su babunyi (update)!</b>"
+sukses_join_group: "{0}<b>Su maso ke grup pribadi</b>"
+sukses_join_group_batch: "{0}<b>Proses Maso Su Selesai<b>\n\nBerhasil Maso: {1}\n\nSu Gabung: {2}\n\nGagal: {3}"
+no_link_found: "{0}**Seng dapa link!**"
+join_progres: "{0}<b>Coba maso ke grup {1}/{2}...\nLink: `{3}`</b>"
+sending_media: "{0}<b>Ada kirim {1}...</b>"
+media_to_text: "{0}<b>Media:</b> <a href='{1}'>klik di sini</a>\n<b>Hasil:</b> `{2}`"
+sticker_webp_only: "{0}<b>Balas stiker non-animasi deng bukang stiker video.</b>"
+valid_mmf: "{0}<b>Pake perintah: `{1} teks atas;teks bawah`</b>"
+result_text: "{0}<b>Hasil:</b>\n\n<code>{1}</code>"
+quotly_color: "{0}<b>Daftar warna par quotly:</b>"
+max_quotly_msg: "{0}<b>Maksimal 10 pesan</b>"
+empty_text: "{0}<b>Teks seng boleh kosong</b>"
+give_lang: "{0}<b>Kasih kode bahasa, Contoh: `{1} id`</b>"
+langs_setto: "{0}<b>Su ganti bahasa terjemahan ke: {1}-{2}</b>"
+limit_audio: "{0}<b>Audio talalu besar! Batas ukuran media maksimum tuh {1}.</b>"
+limit_video: "{0}<b>Video talalu besar! Batas ukuran media maksimum tuh {1}.</b>"
+limit_duration_audio: "{0}<b>Durasi audio talalu lama! Batas durasi media maksimum tuh 3 jam.</b>"
+file: "File"
+give_url: "{0}<b>Kasih beta URL web yang batul.</b>"
+give_url_telegram: "{0}<b>Kasih beta link telegram yang batul</b>"
+error_tgs: "{0}<b>Error, coba stiker laeng.</b>"
+download_msg: "{0}<b>Sabar e, ada coba download {1}...</b>"
+no_task_running: "{0}**Seng ada tugas yang jalan!**"
+list_task_header: "<b>Daftar tugas:\n\n</b>"
+task_item: "<b>{0}. <code>{1}</code></b>\n"
+give_number: "{0}<b>Kasih angka integer bukang string</b>"
+group_call_dead: "{0}**Seng ada obrolan suara/video aktif di grup ini. Pastikan su mulai dolo.**"
+preparing: "Ada siap-siap..."
+file_not_found: "{0}<b>Proses gagal krena seng dapa file.</b>"
+download_file_info: |
+  **💡 Informasi {0}**
+
+  **🏷 Nama: **{1}
+  **🧭 Durasi: **{2}
+  **⚡ Diunduh oleh: **{3}
+dont_click_not_member: "Pi ke @{0} deng beli sana!!"
+cbtasks_not_found: "Tugas ini su abis atau su batal."
+cbdata_not_found: "Data seng dapa, kayanya su kadaluwarsa. Ulangi jua!!"
+
+# buttons
+btn_link_msg: "Link Pesan"
+btn_order_bot: "Beli di sini"
+cb_order_bot: "Maaf brok!! Ose seng bisa pake fitur ini kalo balom beli\nKlik tombol di bawah kalo mau beli."
+cb_only_member: "Waduh, fitur ini cuma par member userbot"
+iq_google_search: "🔍 Cari Google - ketik: google [kueri]"
+iq_lk21_search: "🔍 Cari LK21 - ketik: lk21 [kueri]"
+iq_otaku_search: "🔍 Cari Otaku - ketik: otaku [kueri]"
+iq_yt_search: "🔍 Cari YouTube - ketik: youtube [kueri]"
+iq_tt_search: "🔍 Cari Tiktok - ketik: tiktok [kueri]"
+iq_spot_search: "🔍 Cari Spotify - ketik: spot [kueri]"
+iq_pin_search: "🔍 Cari Pinterest - ketik: pint [kueri]"
+my_owner: "👤 Beta Pung Bos"
+btn_cancel_tasks: "🚫 Kasih Batal Tugas {0}"
+btn_close: "🗑 Tutup"
+btn_user_link: "👤 Link Pengguna"
+btn_user_bio: "🖇 Bio Pengguna"
+btn_chat_link: "💬 Link Chat"
+btn_chat_bio: "🖇 Bio Chat"
+btn_chatgpt_text: "Mode Chatgpt teks"
+btn_chatgpt_audio: "Mode Chatgpt audio"
+btn_next: "➡️ Lanjut"
+btn_link_web: "📮 Link"
+btn_back: "🔙 Bale"
+btn_bckcat: "🔙 Bale Kategori"
+btn_refresh: "🔄 Segarkan"
+btn_addplaylist: "✚ Playlist"
+btn_delplaylist: "🗑 Playlist"
+btn_ctrl_stream: "⚙️ Kontrol"
+btn_search_inline: "🔍 Cari Lagi"
+btn_preview_aud: "🎧 Preview"
+btn_play_audio: "🎧 Putar Audio"
+btn_play_video: "📹 Putar Video"
+btn_play_next: "❯"
+btn_play_prev: "❮"
+plan_lite: "⚡ Paket Lite"
+plan_basic: "🧩 Paket Basic"
+plan_pro: "💎 Paket Pro"
+buat_userbot: "✨ Mulai Biking Userbot"
+buat_ulang_userbot: "✨ Biking Ulang Userbot"
+lanjut_buat_userbot: "✅ Lanjut Biking Userbot"
+call_admins: "💬 Hubungi Admin"
+btn_token: "🔑 Klaim Garansi"
+btn_trial: "🕰 Coba-Coba Userbot"
+btn_reset_emoji: "🔄 Reset Emoji"
+btn_reset_prefix: "🔄 Reset Prefix"
+btn_restart_ubot: "🔄 Restart Userbot"
+btn_reset_text: "🔄 Reset Teks"
+btn_bahasa: "⚙️ Pengaturan Bahasa"
+btn_bulan: "{0} Bulan"
+btn_confirm_pay: "💰 Konfirmasi & Bayar"
+btn_aggre: "📃 Beta su baca & setuju"
+btn_my_phone: "☎️ Beta Pung Kontak"
+btn_openmic: "🎙 Buka Mic"
+btn_mutemic: "🔇 Bisukan Mic"
+btn_lvc: "❌ Keluar VC"
+btn_listos: "👥 Pendengar"
+btn_vctitle: "✏️ Atur Judul"
+cq_noacvc: "Seng ada VC aktif di {0}"
+cq_micopn: "Mic su buka di {0} {1}"
+cq_micmute: "Mic su bisu di {0} {1}"
+cq_lvc: "Keluar VC di {0} {1}"
+btn_formatting: "Pemformatan"
+btn_fillings: "Isian"
+btn_pause: "⏸️ Jeda"
+btn_skip: "⏭️ Lewati"
+btn_stop: "⏹️ Stop"
+btn_resume: "▶️ Lanjut"
+btn_dln: "📥 PM beta" 
+btn_use_token: "🔑 Pake Token"
+btn_revoke_token: "🔄 Cabut Token"
+btn_yes: "✅ Iyo, klaim token garansi"
+btn_no: "❌ Batal"
+
+# inline
+inline_player:
+  msg_play: |
+    <blockquote>📌 **Judul:** {0}
+    ⏱️ **Durasi:** {1}
+    📚 **Hasil:** 1/{2}
+    </blockquote>
+  msg_playlist: |
+    <blockquote>📌 **Judul:** {0}
+    ⏱️ **Durasi:** {1}
+    📚 **Total Playlist:** 1/{2}
+    </blockquote>
+
+inline_spot_search:
+  msg_result2: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 Artis:</b> {1}
+    <b>⏱️ Durasi:</b> {2}
+    <b>📊 Popularitas:</b> {3}
+  msg_result: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 Artis:</b> {1}
+    <b>💿 Album:</b> {2}
+    <b>⏱️ Durasi:</b> {3}
+    <b>📅 Rilis:</b> {4}
+  preview_avail: "<b>🎧 Preview:</b> Ada\n\n"
+  preview_notavail: "<b>🎧 Preview:</b> Seng ada\n\n"
+
+inline_pin_search:
+  btn_viewpin: "📌 Liat Pin"
+  btn_viewboard: "📁 Liat Board"
+  btn_pinner: "👤 Pinner" 
+  msg_result: |
+    <blockquote expandable>
+    <b>📌 {0}</b>
+
+    <b>👤 Pinner:</b> {1} (@{2})
+    <b>📊 Pengikut:</b> {3}
+    <b>📁 Board:</b> {4} ({5} pin)
+    <b>❤️ Reaksi:</b> {6}
+    <b>📅 Dibuat:</b> {7}
+    <b>🔗 Tipe:</b> {8}
+  desc: "<b>📝 Deskripsi:</b> {0}"
+
+inline_tiktok_search: 
+  btn_wm: "💧 Unduh deng Watermark"
+  btn_no_wm: "🎬 Unduh Tanpa Watermark"
+  msg_result: |
+    <blockquote expandable>
+    <b>📱 {0}</b>
+    <b>👤 Pembuat:</b> {1} (@{2})
+    <b>⏱️ Durasi:</b> {3}
+    <b>👁️ Dilihat:</b> {4}
+    <b>❤️ Suka:</b> {5}
+    <b>💬 Komentar:</b> {6}
+    <b>🔄 Dibagikan:</b> {7}
+    <b>🎵 Musik:</b> {7} - {8}
+
+    <i>Dipersembahkan oleh @{9}</i></blockquote>
+
+inline_error_fallback:
+  title: "🚫 Gagal Cari {0}"
+  msg: "⚠️ Wah coba lagi nanti, mungkin server ada down."
+
+inline_google_search:
+  msg: |
+    Deskripsi: {0}
+    
+    <blockquote><b>GoogleSearch - @{1}</blockquote></b>
+  btn_url: "🌐 Buka Website"
+
+inline_lk21: 
+  tv_series: "Serial TV"
+  movie: "Film"
+  msg_result: |
+    <blockquote>"
+    <b>🎬 {0}</b>
+    <b>➜ Tipe:</b> {1} {2}
+    <b>➜ Tahun:</b> {3}
+    <b>➜ Kualitas:</b> {4}
+    <b>➜ Halaman:</b> <a href='{5}'>LK21</a>
+    <b>➜ Unduh:</b> <a href='{6}'>Klik Di Sini</a>
+
+    <i>Dipersembahkan oleh @{7}</i>
+    </blockquote>
+  btn_view: "🎬 Liat Detail"
+  btn_dl: "📥 Unduh"
+
+inline_yt_search:
+  btn_watch: "🎥 Nonton di YouTube"
+  btn_dl_vid: "🎬 Unduh"
+  btn_dl_aud: "🎵 Unduh"
+
+  add_result: |
+    <blockquote>🎬 **{0}**
+
+    📺 **Channel:** `{1}`
+    ⏱️ **Durasi:** `{2}`
+    👁️ **Dilihat:** `{3}`
+
+    🔗 **<a href="{4}">Link Di Sini</a>**
+
+    __🎯 Hasil {5} dari YouTube__</blockquote>
+
+inline_streaming: 
+  msg_stream: |
+    <blockquote expandable>
+    <b>{0} Ada Putar {1}</b>
+
+    <b>Judul: {2}</b>
+    <b>Pengunggah: {3}</b>
+    <b>Durasi: <code>{4}</code></b>
+    <b>Diminta oleh: {5}</b>
+    </blockquote>
+inline_bmkg: |
+    <blockquote expandable>
+    <b>🔔 #Gempa_Terkini_Otomatis</b>
+
+    📅 <b>Tanggal:</b> <code>{0}</code>
+    🕒 <b>Jam:</b> <code>{1}</code>
+    📍 <b>Lokasi:</b> <code>{2}</code>
+    📌 <b>Koordinat:</b> <code>{3}</code>
+    💥 <b>Magnitudo:</b> <code>{4}</code>
+    📏 <b>Kedalaman:</b> <code>{5}</code>
+    🌊 <b>Potensi:</b> <code>{6}</code>
+    😵 <b>Dirasakan:</b> <code>{7}</code>
+    </blockquote>
+inline_chord: 
+    header: "<blockquote expandable><b>🎸 Hasil Chord</b>\n\n"
+    msg: |
+      <b>{0}. {1}</b>
+      🎤 {2}
+      🔗 <a href=\"{3}\">Buka Chord</a>
+
+inline_font: "<b>Silakan pilih font:</b>"
+inline_bola: "<b>Pilih tanggal par liat pertandingan bola:</b>"
+cb_bola_match: "Pertandingan Bola pas {0}\n\n"
+inline_apk_moddy: |
+    **Judul:** {0}
+    **Rating:** {1} | {2}%
+    **Genre:** {3}
+inline_apkan1: |
+    **Judul:** {0}
+    **Pengembang:** {1}
+    **Rating:** {2} | {3}%
+    **Tipe:** {4}
+inline_news: |
+    <blockquote expandable>
+    **Judul:** {0}
+    **Diunggah:** {1}
+    **Konten:** {2}
+    </blockquote>
+inline_comic: |
+    **Judul:** {0}
+    **Bab:** {1}
+    **Link:** {2}
+    **Diunggah:** {3}
+inline_donghua: |
+    **Judul:** {0}
+    **Episode:** {1}
+    **Link:** {2}
+inline_anime: |
+    **Judul:** {0}
+    **Episode:** {1}
+    **Rilis:** {2}
+    **Link:** <a href='{3}'>Di Sini</a>
+inline_help_func:
+    title: "Perintah Inline"
+    desc: "Bantuan Terkait Pake Inline."
+    input_msg: "Klik Tombol Par Mulai."
+    source_code: "Kode Sumber"
+    buy_source_code: "PM Beta pung bos kalo mau beli"
+    here_my_owner: "Ini beta pung bos, ose bisa kontak dia klik tombol di bawah."
+
+inline_running_tasks: "<b>Tugas ada jalan #<code>{0}</code>. Klik tombol par kasih batal tugas!</b>"
+inline_set_topic:
+    inline_title: "Pilih topik par thread pesan"
+    topic_list: "<blockquote expandable><b>Daftar Topik {0}\nSilakan pilih topik par diatur:\n</b>"
+    total_topic: "\n\n<b>Total topik: {0}</b></blockquote>"
+inline_info: 
+    info_msg_user: |
+      <blockquote expandable><b>Info Pengguna:</b>
+        <b>nama:</b> <b><a href='tg://user?id={0}'>{1} {2}</a></b>
+            <b>id:</b> <code>{3}</code>
+            <b>dc_id:</b> {4}
+            <b>created_at:</b> {5}
+            <b>is_bot:</b> {6}
+            <b>is_gbanned:</b> {7}
+            <b>is_premium:</b> {8}
+    info_msg_chat: |
+      <blockquote expandable><b>Info Chat:</b>
+        <b>nama:</b> <b><a href='https://t.me/c/{0}'>{1}</a></b>
+            <b>dc_id:</b> {2}
+            <b>id:</b> <code>{3}</code>
+    info_same_group: "      <b>grup_sama:</b> {0}\n"
+    info_join_date: "      <b>gabung:</b> {0}\n"
+    info_chat_react: "      <b>reaksi:</b> {0}\n"
+    info_chat_online: "      <b>online_count:</b> {0}\n"
+    info_chat_pinned: "      <b>pinned:</b> <b><a href='{0}'>Pesan Disematkan</a></b>\n"
+    info_chat_linked: "      <b>linked_chat:</b> <b><a href='https://t.me/c/{0}/1'>Chat Terhubung</a></b>\n"
+inline_chatgpt: "**Silakan pilih model par AI:**"
+inline_alive: 
+    status_admin: "[Admin]"
+    status_seller: "[Seller]"
+    status_member: "[Member]"
+    inline_msg: |
+      <blockquote><b>{0}</b>
+          <b>status:</b> {1} 
+          <b>dc_id:</b> <code>{2}</code>
+          <b>plan_ubot:</b> **{3}**
+          <b>ping_dc:</b> <code>{4} ms</code>
+          <b>anti_pm:</b> <code>{5}</code>
+          <b>peer_users:</b> <code>{6} pengguna</code>
+          <b>peer_group:</b> <code>{7} grup</code>
+          <b>peer_ubot:</b> <code>{8} ubot</code>
+          <b>uptime:</b> <code>{9}</code>
+          <b>expires:</b> <code>{10}</code>
+      </blockquote>
+
+
+# bot
+setplan_valid: "{0}<b>Pake format: `{1} user_id/username plan`</b>\n<b>Contoh:</b> `{1} @username is_pro`"
+setplan_validplan: "{0}<b>Silahkan kasih plan `lite`, `basic` atau `is_pro`.</b>"
+setplan_sukses: "{0}<b>Pengguna {1} su ditetapkan plan dari: `{2}` jadi `{3}` .</b>"
+give_akses_valid: "{0}<b>Pake format: `{1} [user_id/username - bulan]</b>"
+akses_already_have: "{0}<b>Pengguna deng ID : {1} su punya akses !</b>"
+akses_sukses: "{0}<b>Akses {1} dikasih par {2}!! Silahkan pi ke @{3}</b>"
+akses_none: "{0}<b>Data seng dapa.</b>"
+unprem_sukses: "{0} <b>{1} su dihapus</b>"
+
+
+restart: "<b>✅ Bot su stop. Coba restart Userbot!!</b>"
+update_restart: "<blockquote expandable>{0}</blockquote>\n\n♻️ <i>Restarting par muat perubahan...</i>"
+eval_sukses: "{0}{1}<b>INPUT:</b>\n<pre language='python'>{2}</pre>\n<b>OUTPUT:</b>\n<pre language='python'>{3}</pre>\nWaktu Eksekusi: {4}"
+eval_execute: "{0}<i>Memproses eval pyrogram..</i>"
+execute_timeout: "<b>Batas waktu su abis!!</b>"
+execute_sukses: "\n{0}<b>Perintah selesai dalam `{1}` detik.</b>"
+shell_execute: "{0}__Jalankan shell {1}...__"
+restore_sukses: "<blockquote>{0}<b>Berhasil pulihkan database, tunggu sadiki bot akan restart.</blockquote></b>"
+db_not_found: "{0}**Seng ada file .db dalam file.**"
+contact_admins: "Harap tulis pesan yang mau disampaikan deng hashtag #ask dan tunggu balasan admin."
+deleted_user: "<b> ✅ {0} Dihapus dari database</b>"
+status_text_expired: "Su Kadaluwarsa"
+remaining_text_expired: "**Kadaluwarsa {0} hari lalu**"
+status_text_day_0: "Hari terakhir"
+remaining_text_day_0: "**Sisa {0} jam**"
+status_text_day_3: "Segera Berakhir"
+status_text_aktif: "Aktif"
+remaining_text_aktif: "**Sisa {0} hari**"
+start_msg: |
+  <b>✨ Halo basudara, {0}!</b>
+
+  <b>🤖 Beta ini <u>[{1}](https://t.me/{2})</u> asisten pintar yang bantu ose biking userbot gampang dan capat.
+
+  🎯 <b>Fitur Unggulan:</b>
+
+  • 📱 <b>Multi-Client</b> - Jalankan beberapa userbot sekaligus
+  • 🌐 <b>Multi-Bahasa</b> - Tersedia dalam banyak bahasa
+  • ⚡ <b>Kinerja Tinggi</b> - Laju dan efisien
+  • 🛠️ <b>Pengaturan Gampang</b> - Konfigurasi simpel
+  • 🔄 <b>Pembaruan Otomatis</b> - Selalu up to date</b>
+start_msg_member: |
+  <b>🎉 Halo, {0}! Selamat datang bale!</b> 👋
+
+  <b>━━━━━━━━━━━━━━━━━━━━</b>
+
+  <b>📊 <u>STATUS AKUN OSE</u></b>
+
+  <b>🏷️ <u>Informasi Paket:</u></b>
+  ├ <b>Paket:</b> <code>{1}</code>
+  ╰ <b>Prefix:</b> <code>{2}</code>
+
+  <b>⏳ <u>Waktu Aktif:</u></b>
+  ├ <b>Status:</b> {3} <code>{4}</code>
+  ╰ <b>Sisa waktu:</b> {5}
+
+  <b>🔐 <u>Token Akun:</u></b>
+  <code>{6}</code>
+
+category_text: |
+  <b>╭─   📁 Kategori: <u>{0}</u></b> 
+  <b>├ 👤 Pengguna: {1}</b> 
+  <b>├ {2}</b> 
+  <b>├ 🔰 Prefix:</b> <code>{3}</code>
+  <b>╰ 📦 Modul:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>Pilih modul di bawah</b>
+
+plan_help: |
+  <b>╭─   👤 Pengguna: {0}</b>
+  <b>├ {1}</b>
+  <b>├ 🔰 Prefix:</b> <code>{2}</code>
+  <b>├ 📦 Plugin:</b> <code>{3}</code>
+  <b>╰ 🗂️ Kategori:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>Pilih kategori:</b>
+see_markdown: "{0}**Coba liat Format di bantuan inline**"
+help_media_set: "{0}<b>Bantuan media su diatur ke: {1}"
+help_suggestion: "{0}<b><code>{1}</code> seng dapa, maksud ose <code>{2}</code> ka?</b>"
+help_not_found: "{0}<b><code>{1}</code> seng dapa</b>"
+find_category: "{0}<b>Seng dapa modul dalam kategori <code>{1}</code></b>"
+found_category: |
+  <b>Kategori {0}</b>
+
+  <b>Modul Tersedia ({1}):</b>
+final_category: "\n**Pake <code>{0}help &lt;nama_modul&gt;</code> par liat bantuan detail tiap modul.**"
+alive_media_disable: "{0}**Media alive su dikasih mati.**"
+reset_text_done: "{0}<b>Ose pung Teks kustom su direset</b>"
+reset_emoji_done: "{0}<b>Ose pung Emoji kustom su direset!!</b>"
+reset_prefix_done: "{0}<b>Prefix su direset ke: `{1}` .</b>"
+restart_ubot_done: "{0}<b>Userbot su direstart {1} {2} | {3}.</b>"
+request_bot: "Harap pake perintah /request deng membalas pesan teks atau media deng caption. Dan jelaskan fitur yang ose mau secara detail biar admin gampang mengerti."
+request_bot_sukses: "Laporan su berhasil dikirim. Tunggu respons dari admin e."
+lapor_bug: "Harap pake perintah /bug sambil balas pesan teks error atau pesan media deng caption."
+lapor_bug_sukses: "Laporan su berhasil dikirim. Tunggu respons dari admin e."
+download_pmbot: "📥 **Ada download...**\n\n⏳ Ini perlu beberapa menit..."
+policy_message: |
+  <b>🤖 {0} -Kebijakan & Kondisi</b>
+
+  <b>💫 Kebijakan Pengembalian Dana</b>
+  • Ose berhak atas pengembalian dana dalam waktu 48 jam abis beli
+  • Pengembalian dana cuma berlaku kalo ose balom pake layanan
+  • Pake fitur apa saja biking hak pengembalian dana hangus
+
+  <b>🛟 Dukungan Pelanggan</b>
+  • Panduan lengkap ada di bot ini
+  • Informasi risiko userbot: [Baca Di Sini](https://telegra.ph/RESIKO-USERBOT-08-09)
+  • Beli = Setuju sama samua risiko
+
+  <b>✅ Selanjutnya</b>
+    • Tekan 📃 <b>Beta Setuju</b> par lanjut beli
+    • Tekan 🏠 <b>Menu Utama</b> par bale
+
+payment_text: |
+  <blockquote><b>Sebelum lanjut bayar, pilih durasi dolo.
+
+  Harga per bulan: <code>{0}</code>
+
+  🎁 Diskon: <code>{1}</code>
+  🔖 Total harga: <code>{2}</code>
+  🗓️ Periode aktif: <code>{3} bulan</code>
+  🛒 Paket: <code>{4}</code>
+
+  🎉 Diskon tersedia kalo beli:
+    • 5 bulan atau lebih: Rp 25.000 (hingga 25%)
+    • 12 bulan atau lebih: Rp 80.000 (hingga 33%)
+
+  ✅ Klik tombol Konfirmasi di bawah par bayar.</b></blockquote>
+chose_plan: |
+  **⚡ Paket Lite**
+        <blockquote expandable>
+        Akses ke sekitar 20 fitur dasar yang ringan dan pas par pemula.
+        Periksa detail fitur pada tombol ⚡ Paket Lite.
+        Jumlah fitur bisa berubah ikut perkembangan developer.
+        </blockquote>
+
+  **🧩 Paket Basic**
+        <blockquote expandable>
+        Nikmati akses ke sekitar 50 fitur unggulan yang penuhi kebutuhan standar.
+        Periksa semua fitur pada tombol 🧩 Paket Basic.
+        Fitur bisa bertambah atau berkurang ikut perkembangan dari developer.
+        </blockquote>
+
+  **💎 Paket Pro**
+        <blockquote expandable>
+        Buka samua kemampuan deng sekitar 90 fitur premium yang paling lengkap!
+        Liat daftar fitur lengkap pada tombol 💎 Paket Pro.
+        Fitur akan terus dikembangkan dan bisa berubah ikut keputusan developer.
+        </blockquote>
+
+  **Harap pilih paket!!**
+max_create_ubot: |
+  <b>❌ Seng bisa biking Userbot !</b>
+  <b>📚 Krena su sampe batas yang ditentukan: {0}</b>
+  <b>👮‍♂ Harap Hubungi Admin. </b>
+cant_create_user_expired: "**Periode aktif ose `{0}` su lewat batas waktu, jadi seng bisa instal userbot lagi\n\nHarap bayar ulang par instal userbot!!**"
+phone_ask: "<blockquote><b>Silakan klik tombol <u>Kontak Beta</u> par kirim Nomor Telepon Telegram.</b></blockquote>"
+sending_otp: "<b><blockquote>Ada Kirim Kode OTP...</blockquote></b>"
+check_otp: "<b><blockquote>Coba Periksa Kode OTP dari Akun <a href=tg://openmessage?user_id=777000>Telegram Resmi</a>. Kirim Kode OTP di sini abis baca Format di bawah.</b>\n\nKalo Kode OTP tuh <code>12345</code> Harap <b>[TAMBAH SPASI]</b> kirim Kek gini <code>1 2 3 4 5</code>.</blockquote></b>"
+canceled_proses: "<blockquote><b>Proses batal.</b></blockquote>"
+wrong_otp: "<b>❌ Kode OTP salah. Coba lai.</b>"
+expired_otp: "<b>❌ Kode OTP Kadaluwarsa. Ulangi proses jua.</b>"
+input_2step: "<b><blockquote>Ose pung Akun su aktifkan Verifikasi Dua Langkah. Kirim kata sandi dolo.</blockquote></b>"
+wrong_v2l: "<b>❌ V2L yang ose kasih salah!!. Masukan yang batul e.</b>"
+using_yourself: "<blockquote><b>Pake ose pung akun sandiri, jang orang pung!!</b></blockquote>"
+userbot_activate: |
+  <blockquote expandable><b>🔥 {0} Berhasil diaktifkan
+
+  ➡️ Akun: <a href=tg://openmessage?user_id={1}>{2} {3}</a>
+  ➡️ ID: <code>{4}</code>
+  ➡️ Paket: <b>{5}</b>
+  ➡️ Prefix: {6}
+  ➡️ Token: <code>{7}</code>
+  ➡️ Periode Aktif: {8}</b></blockquote>
+
+  <blockquote><b>Token ose dipake par klaim garansi Ubot, 
+  kalo ose mau ganti akun atau akun diblokir oleh Telegram.
+  Simpan Token ose bae-bae e.</b></blockquote>
+text_markdown: "**Par liat format markdown silakan klik tombol di bawah.**"
+text_formatting: |
+    > **Pemformatan Markdown**
+    > Ose bisa format pesan pake **tebal**, _miring_, --garis bawah--, ~~coret~~, dan laeng-laeng.
+    >
+    > `<code>kode</code>`: Tanda kutip belakang par font monospaced. Ditampilkan sebagai: `kata kode`.
+    >
+    > `<i>miring</i>`: Garis bawah par font miring. Ditampilkan sebagai: __kata miring__.
+    >
+    > `<b>tebal</b>`: Tanda bintang par font tebal. Ditampilkan sebagai: **kata tebal**.
+    >
+    > `<u>garis bawah</u>`: Biking teks --garis bawah--.
+    >
+    > `<strike>coret</strike>`: Tilda par coret. Ditampilkan sebagai: ~~coret~~.
+    >
+    > `<spoiler>spoiler</spoiler>`: Garis vertikal ganda par spoiler. Ditampilkan sebagai: ||spoiler||.
+    >
+    > `[hyperlink](contoh)`: Ini pemformatan par hyperlink.
+    >
+    > `<blockquote>teks kutipan</blockquote>`: Ini pemformatan par > teks kutipan >
+    >
+    > `Halo Ini [Tombol 1|https://tautan.com]` : Ini pemformatan par bikin tombol.
+    > `Halo Ini [Tombol 1|t.me/kynansupport][Tombol 2|t.me/kontenfilm|sama]` : Ini par bikin tombol berdampingan.
+    >
+    > Ose juga bisa bikin tombol callback_data deng `cb_` di awal
+    > Kalo mau bikin salinan teks, pake Halo Ini `[Klik Par Salin|salin:1234]`
+    > Contoh callback `Halo Ini [Tombol 1|data][Tombol 2|data|sama]`
+    >
+    > Ose juga bisa bikin tombol jawaban callback deng tanda `alert:` di awal
+    > Contoh jawaban callback `Halo Ini [Tombol 1|alert: Klik buruk][Tombol 2|alert: Jang klik tapi boong|sama]`
+    >
+    > Ose juga bisa bikin teks yang dapat dilipat deng tombol
+    > Contoh `<blockquote expandable>Beta NavyUbot dikembangkan oleh @kenpanan dan beta userbot generasi ke-3 setelah KN-Userbot Beta lebih sempurna dari generasi sebelumnya krena dibuat dengan fleksibilitas sebagai prioritas</blockquote> [Pemilik|https://t.me/kenapanan]`
+
+text_fillings: |
+  <blockquote expandable>
+  <b>Isian</b>
+  
+  Ose juga bisa sesuaikan isi pesan deng data kontekstual.
+  <b>Isian yang didukung:</b>
+  
+  <code>{first}</code>: Nama depan pengguna.
+  <code>{last}</code>: Nama belakang pengguna.
+  <code>{fullname}</code>: Nama lengkap pengguna.
+  <code>{username}</code>: Nama pengguna. Kalo seng punya, akan sebut pengguna itu.
+  <code>{mention}</code>: Sebut pengguna deng nama depan dong.
+  <code>{id}</code>: ID pengguna.
+  <code>{date}</code>: Tanggal
+  <code>{day}</code>: Hari
+  <code>{month}</code>: Bulan
+  <code>{year}</code>: Tahun
+  <code>{hour}</code>: Jam
+  <code>{minute}</code>: Menit.</blockquote>
+new_titlevc_ask: "**Kirimi beta judul baru par VC di {0}**\n\n__Ose punya 2 menit par kirim judul, permintaan ini batal abis 2 menit.__"
+cq_canged_vctitle: "Judul VC su ubah jadi '{0}' dari {1}"
+
+
+# errors
+chat_restricted: "{0}<b>Chat dibatasi {1}!</b>\n"
+chat_slowmode: "{0}<b>Chat dalam mode lambat {1} detik, {2}!</b>\n"
+chat_forbidden: "{0}<b>Chat dilarang {1}!</b>\n"
+chat_send_plain: "{0}<b>Seng bisa kirim pesan biasa ke chat {1}!</b>\n"
+user_banned_channel: "{0}<b>Pengguna diblokir di channel {1}!</b>\n"
+chat_acceptable: "{0}<b>Chat seng dapa terima {1}!</b>\n"
+chat_inline_disabled: "{0}<b>Chat punya inline nonaktif {1}!</b>\n"
+
+# admins command
+kick: "{0}<b>Pengguna {1} su ditendang</b>"
+unban: "{0}<b>Su buka blokir: {1}!</b>"
+ban: "{0}<b>Pengguna {1} su diblokir</b>"
+unpin: "{0}<b>Lepas sematan [ini]({1}) pesan!</b>"
+pin: "{0}<b>Disematkan [ini]({1}) pesan!</b>"
+mute: "{0}<b>Pengguna {1} dibisukan!</b>"
+unmute: "{0}<b>Pengguna {1} seng dibisukan!</b>"
+promote: "{0}<b>Pengguna {1} dipromosikan!</b>"
+demote: "{0}<b>Pengguna {1} diturunkan!</b>"
+ban_ghosts: "{0}<b>Berhasil blokir akun terhapus: `{1}`, gagal: `{2}`!</b>"
+no_ghosts: "{0}<b>Seng ada akun terhapus di sini!</b>"
+reported: "{0}<b>Dilaporkan ke admin, pengguna: {1}!</b>"
+group_desc: "{0}<b>Kasih spesifikasi perintah! `{1}group [desc, title, media]` [teks di sini atau balas teks]!</b>\n\nContoh: `{1}group desc Selamat datang di grup katong!`"
+title_changed: "{0}<b>Judul grup su ubah jadi:</b> {1}"
+desc_changed: "{0}<b>Deskripsi grup su ubah jadi:</b>\n{1}"
+media_changed: "{0}<b>Foto grup su ubah!</b>"
+need_user_title: "{0}<b>Kasih pengguna deng judul! Contoh: `{1}title [username atau balas] [judul baru]`</b>"
+user_title_set: "{0}<b>Berhasil atur judul pengguna: {1} `{2}` jadi: `{3}`</b>"
+
+
+# autobroadcast
+autobc_need_text: "{0}<b>Kasih teks broadcast atau balas pesan!</b>"
+autobc_turned: "{0}<b>Auto broadcast su ubah {1}!</b>"
+autobc_saved: "{0}<b>Pesan auto broadcast disimpan!</b>"
+autobc_delay: "{0}<b>Penundaan auto broadcast diatur ke `{1}` detik!</b>"
+autobc_del_need_value: "{0}<b>Kasih angka atau 'all' par hapus samua!</b>"
+autobc_deleted_all: "{0}<b>Hapus samua pesan auto broadcast!</b>"
+autobc_deleted: "{0}<b>Hapus pesan auto broadcast pada indeks `{1}`!</b>"
+autobc_empty: "{0}<b>Seng dapa pesan auto broadcast!</b>"
+autobc_list: "{0}<b>Pesan Auto Broadcast Ose:</b>\n\n"
+autobc_not_running: "Balom ada broadcast!"
+autobc_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> Status Auto Broadcast:\n\n<emoji id=5316727448644103237>👤</emoji> Status: {0}\n<emoji id=5260535596941582167>🗓️</emoji> Grup: {1}\n<emoji id=5258419835922030550>⌛</emoji> Penundaan: {2} detik\n<emoji id=5296385246579670377>📑</emoji> Pesan Tersimpan: {3} Pesan\n<emoji id=5260687119092817530>🔃</emoji> Putaran: {4} kali\n<emoji id=5199457120428249992>⏰</emoji> Broadcast Terakhir: {5}__</b></blockquote>"
+autobc_limit: "{0}<b>Batas otomatis ubah {1}.</b>"
+autobc_topic_need_value: "{0}<b>Kasih beta id chat atau link undangan dan ose musti su gabung di chat.\nContoh: `{1} topic -10032472835` atau `{1} topic https://t.me/+C1v5xvq318dlNDMx`.</b>"
+
+# autoforward
+autofw_need_link: "{0}**Tambah link dolo sebelum kasih aktif!!**\n**Contoh:** `{1} add https://t.me/kynansupport/1884`"
+autofw_turned: "{0}<b>Auto forward su ubah {1}!</b>"
+autofw_saved: "{0}<b>Auto forward disimpan!</b>"
+autofw_delay: "{0}<b>Penundaan auto forward diatur ke `{1}` detik!</b>"
+autofw_deleted: "{0}<b>Pesan auto forward dihapus!</b>"
+autofw_empty: "{0}<b>Seng dapa pesan auto forward!</b>"
+autofw_found: "{0}<b>Ini link autoforward gcast ose: {1}</b>"
+autofw_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> Status Auto Forward:\n\n<emoji id=5316727448644103237>👤</emoji> Status: {0}\n<emoji id=5260535596941582167>🗓️</emoji> Grup: {1}\n<emoji id=5258419835922030550>⌛</emoji> Penundaan: {2} detik\n<emoji id=5296385246579670377>📑</emoji> Pesan Tersimpan: {3}\n<emoji id=5260687119092817530>🔃</emoji> Putaran: {4} kali\n<emoji id=5199457120428249992>⏰</emoji> Forward Terakhir: {5}__</b></blockquote>"
+
+# autoread
+autoread_time_set: "{0}<b>Waktu baca otomatis diatur ke `{1}` detik!</b>"
+autoread_turned: "{0}<b>Tipe baca otomatis {1} su ubah {2}!</b>"
+autoread_time: "{0}<b>Waktu Baca: `{1}` detik</b>"
+autoread_status: "{0}**Status Autoread**\n"
+
+# broadcast
+valid_bc_command: "{0}<code>{1}</code> <b>[grup, private, all atau db, topic]</b>"
+error_bc: "{0}**Error {1}:**\n"
+broadcast_sent_error: "<blockquote expandable><b>{0}Broadcast berhasil</b>\n\n<b>{1}Berhasil: {2}</b>\n<b>{3}Gagal: {4}</b>\n<b>{5}Tipe: {6}</b>\n<b>{7}ID Tugas: `{8}`</b>\n<b>{9}{10}</b>\n\n<b>Ketik <code>{11}bc-error</code> par liat yang gagal dalam broadcast.</b></blockquote>"
+broadcast_sent: "<blockquote expandable><b>{0}Broadcast berhasil</b>\n\n<b>{1}Berhasil: {2}</b>\n<b>{3}Gagal: {4}</b>\n<b>{5}Tipe: {6}</b>\n<b>{7}ID Tugas: `{8}`</b>\n<b>{9}{10}</b></blockquote>"
+no_errors_found: "{0}<b>Seng dapa error di file log.</b>"
+broadcast_log: "{0}<b>Log Error Broadcast:</b>\n\n<blockquote expandable>{1}</blockquote>"
+broadcast_no_db: "{0}<b>Ose seng punya broadcastdb !!Harap ketik `{1}add-bcdb` di grup atau pengguna.</b>"
+addbl_success: "{0}<b>Menambahkan chat ke blacklist: {1}!</b>"
+is_addbl: "{0}<b>Chat su ada di blacklist: {1}!</b>"
+removebl_success: "{0}<b>Menghapus chat dari blacklist: {1}!</b>"
+is_not_addbl: "{0}<b>Chat seng ada di blacklist: {1}!</b>"
+delbl_all: "{0}<b>Menghapus samua chat dari {1}!</b>"
+bl_empty: "{0}<b>Seng ada chat di blacklist!</b>"
+bl_list: "{0}<b>Chat Blacklist Ose {1}:</b>\n\n"
+
+is_bcdb: "{0}<b>Chat su ada di Broadcastdb: {1}!</b>"
+not_bcdb: "{0}<b>Chat seng ada di broadcastdb: {1}</b>"
+add_bcdb: "{0}<b>Tambah chat ini ke broadcastdb: {1}!</b>"
+remove_bcdb: "{0}<b>Hapus chat ini dari broadcastdb: {1}!</b>"
+bcdb_empty: "{0}<b>Broadcastdb Ose kosong!</b>"
+bcdb_list: "{0}<b>Chat Broadcastdb Ose {1}:</b>\n\n"
+
+# spam
+valid_spam_command: "{0}<b>Pake `{1}{2}` [jumlah] {3}[teks/balas teks]`</b>"
+
+# chatbot
+chatbot_turned: "{0}<b>Chatbot su ubah {1}!</b>"
+
+# locks
+lock_types: "**Tipe Kunci yang Tersedia:**\n- `all` = Samua\n- `msg` = Pesan\n- `media` = Media, kayak Foto deng Video.\n- `polls` = Polling\n- `invite` = Tambah pengguna ke Grup\n- `pin` = Menyematkan Pesan\n- `info` = Ubah Info Grup\n- `webprev` = Pratinjau Halaman Web\n- `inline` = Bot inline\n- `games` = Bot Game\n- `stickers` = Stiker\n- `topic` = Mengelola Topik\n- `gifs` = Gif\n- `audio` = Audio\n- `document` = Dokumen\n- `photo` = Foto\n- `plain` = Teks Biasa\n- `video_note` = Catatan Video\n- `video` = Video\n- `voice` = Pesan Suara"
+lock_need_type: "{0}<b>Harap kasih tipe {1}!</b>"
+lock_invalid_type: "{0}<b>Tipe {1} Seng Valid: {2}!</b>\n<>Pake <code>{3}locktypes</code> par dapa tipe {1}."
+unlocked: "{0}Tabuka"
+locked: "{0}Takonci"
+lock_msg_all: "{0} **samua izin dari Chat ini!**"
+lock_changed: "{0} <b>{1}</b> par Chat ini."
+lock_show_perm: "<b>{0}Izin Chat:</b>\n\n<b>Kelola Topik:</b> {1}\n<b>Pratinjau Halaman Web:</b> {2}\n<b>Ubah Info:</b> {3}\n<b>Undang Pengguna:</b> {4}</b>\n<b>Sematan Pesan:</b> {5}\n<b>Kirim Pesan:</b> {6}\n<b>Kirim Media:</b> {7}\n<b>Kirim Stiker:</b> {8}\n<b>Kirim Polling:</b> {9}\n<b>Kirim Gif:</b> {10}\n<b>Kirim Game:</b> {11}\n<b>Kirim Inline:</b> {12}\n<b>Kirim Audio:</b> {13}\n<b>Kirim Dokumen:</b> {14}\n<b>Kirim Foto:</b> {15}\n<b>Kirim Biasa:</b> {16}\n<b>Kirim Catatan Video:</b> {17}\n<b>Kirim Video:</b> {18}\n<b>Kirim Suara:</b> {19}"
+
+# chats
+getmute_empty: "{0}<b>Seng dapa pembatasan!</b>"
+getmute_list: "{0}<b>Chat yang Dibatasi:</b>\n\n{1}"
+
+valid_leave_command: "{0}**Harap tentukan perintah!**\n**Contoh: `{1}` [grup, channel, mute atau global].**"
+leave_mute_sukses: "{0}<b>Berhasil keluar dari {1} chat yang dibisukan!</b>"
+leave_command_sukses: "{0}<b>Berhasil keluar {1} dari chat {2} gagal {3}!</b>"
+
+isbl_leave: "{0}<b>ChatID {1} su ada di blacklist leave!</b>"
+notbl_leave: "{0}<b>ChatID {1} seng ada di blacklist leave!</b>"
+bl_leave_added: "{0}<b>ChatID {1} su ditambahkan ke blacklist leave!</b>"
+bl_leave_delete: "{0}<b>ChatID {1} su dihapus dari blacklist leave!</b>"
+bl_leave_all: "{0}<b>Berhasil hapus samua chat dari blacklist leave!</b>"
+bl_leave_empty: "{0}<b>Blacklist leave kosong!</b>"
+bl_leave_list: "{0}<b>Chat Blacklist Leave Ose:</b>\n\n"
+
+endchat_done: "{0}<b>Berhasil akhiri chat {1}!</b>"
+
+create_need_type: "{0}<b>Harap pake: `{1} gc` par bikin grup, atau `{1} ch` par bikin channel.</b>"
+create_success: "{0}<b>Berhasil bikin {1}: [{2}]({3})</b>"
+
+getlink_success: "{0}<b>Link Undangan Dibuat!</b>\n\n<b>ID Chat:</b> `{1}`\n<b>Batas Anggota:</b> `{2}`\n<b>Link:</b> {3}"
+
+chat_member_count: "{0}<b>Total anggota dalam grup: {1} adalah `{2}` anggota.</b>"
+chat_online_count: "{0}<b>Sekarang ada `{1}` anggota online di grup: {2}.</b>"
+chat_msg_count: "{0}<b>Total pesan yang dikirim oleh {1} di {2} adalah `{3}` pesan.</b>"
+
+invite_added: "{0}<b>Berhasil undang {1}!</b>"
+invite_error: "{0}<b>Seng bisa undang krena:</b>\n\n"
+invite_not_mutual: "<b>Seng bisa undang {0}, pengguna bukang kontak bersama!</b>\n"
+invite_private: "<b>Seng bisa undang {0}, pengaturan privasi pengguna seng kasih izin par ditambahkan ke grup/channel!</b>\n"
+invite_peerflood: "<b>Seng bisa undang {0}, PeerFloodError: Talalu banyak permintaan!</b>\n"
+invite_success: "{0}<b>Berhasil undang pengguna: `{1}`, gagal: `{2}` dari {3}</b>"
+
+valid_inviteall: "{0}<b>Kasih spesifikasi perintah! `{1} [chat_id]` atau `https://t.me/xxxxxxxx`</b>"
+inviteall_invalid_source: "{0}<b>Sumber chat seng valid: {1}!\nSumber chat musti grup, supergrup, atau channel.</b>"
+inviteall_proses: "{0}<b>Mengundang anggota dari {1} ke {2}, harap tunggu...</b>"
+inviteall_done: "{0}<b>Mengundang anggota dari {1} ke {2} selesai!\nTotal anggota: `{3}`\nBerhasil: `{4}`\nDilewati: `{5}`</b>"
+
+delmute_added: "{0}<b>Pengguna: {1} ditambahkan ke hapus bisu!</b>"
+delmute_deleted_all: "{0}<b>Samua pengguna hapus bisu su dihapus!</b>"
+delmute_deleted: "{0}<b>Nomor pengguna: {1} dihapus dari hapus bisu!</b>"
+delmute_empty: "{0}<b>Seng dapa pengguna hapus bisu!</b>"
+delmute_list: "{0}<b>Pengguna Hapus Bisu:</b>\n\n"
+
+invalid_tr_format: "{0}**Pake seng valid! Pake:**\n• `{1} [target_bahasa]` (balas pesan)\n• `{1} [teks]`\n• `{1} [teks] [target_bahasa]`"
+vromver_result: "{0}<blockquote expandable>**Status error:** {1}\n**Status pesan:** {2}\n**Vokal dari <a href='{3}'>media</a>:** <a href='{4}'>di sini</a>\n**Instrumen dari <a href='{5}'>media</a>:** <a href='{6}'>di sini</a></blockquote>"
+copy_sukses: "{0}<b>Penyalinan selesai.\nTotal link diproses: {1}\nBerhasil disalin: {2}\nPesan dilewati: {3}</b>"
+valid_location: "{0}<b>Kasih beta lokasi yang valid, Contoh: `{1} Bali`</b>"
+cuaca_result: "🌤️ **Cuaca Saat Ini**\n\n📍 Lokasi: `{0}`\n📍 Koordinat: `{1}, {2}`\n🌡️ Suhu: `{3}`\n💧 Kelembaban: `{4}`\n☁️ Cuaca: `{5}` — `{6}`\n🌬️ Angin: `{7}`\n📈 Tekanan Udara: `{8}`"
+
+# emoji command
+
+message_id: "<b>ID Pesan</b>: <code>{0}</code>\n"
+message_usrid: "<b>ID Ose</b>: <code>{0}</code>\n"
+message_chatid: "<b>ID Chat</b>: <code>{0}</code>\n"
+
+reply_section_header: "\n<b>Informasi Pesan yang Dibalas:</b>\n"
+reply_message_id: "<b>├ ID Pesan:</b> <code>{0}</code>\n"
+reply_user_id: "<b>├ ID Pengguna:</b> <code>{0}</code>\n"
+
+emoji_id: "<b>╰ ID Emoji:</b> <code>{0}</code>\n"
+photo_file_id: "<b>╰ ID File Foto:</b> <code>{0}</code>\n"
+video_file_id: "<b>╰ ID File Video:</b> <code>{0}</code>\n"
+sticker_file_id: "<b>╰ ID File Stiker:</b> <code>{0}</code>\n"
+gif_file_id: "<b>╰ ID File GIF:</b> <code>{0}</code>\n"
+document_file_id: "<b>╰ ID File Dokumen:</b> <code>{0}</code>\n"
+
+mentioned_group: "\n<b>ID Grup yang Disebut:</b> <code>{0}</code>\n"
+mentioned_channel: "\n<b>ID Channel yang Disebut:</b> <code>{0}</code>\n"
+mentioned_user: "\n<b>ID Pengguna yang Disebut:</b> <code>{0}</code>\n"
+mentioned_bot: "\n<b>ID Bot yang Disebut:</b> <code>{0}</code>\n"
+
+current_emojis: |
+  <b>Emoji Ose saat ini:</b>
+  ├ Ping: {ping}
+  ├ Msg: {msg}
+  ├ Sukses: {sukses}
+  ├ Gagal: {gagal}
+  ├ Proses: {proses}
+  ├ Peringatan: {warn}
+  ├ Blokir: {block}
+  ├ Pemilik: {owner}
+  ├ Uptime: {uptime}
+  ├ Robot: {robot}
+  ├ Klip: {klip}
+  ├ Net: {net}
+  ├ Naik: {up}
+  ├ Turun: {down}
+  ├ Kecepatan: {speed}
+  ╰ Profil: {profil}
+
+setemoji_format: "{0}<b>Harap pake format: <code>{1} [kueri] [nilai]</code></b>"
+provide_on_off: "{0}<b>Kasih beta nilai on atau off.</b>"
+invalid_on_off: "{0}<b>Kasih beta nilai on atau off.</b>"
+
+emoji_already_enabled: "{0}<b>Emoji su diaktifkan.</b>"
+emoji_enabled: "{0}<b>Emoji su diaktifkan.</b>"
+emoji_already_disabled: "{0}<b>Emoji su dinonaktifkan.</b>"
+emoji_disabled: "{0}<b>Emoji su dinonaktifkan.</b>"
+
+query_not_found: "{0}<b>Kueri seng dapa!</b>"
+
+emoji_set: "{0}<b>Berhasil atur emoji {1} jadi:</b> {2}"
+emoji_set_with_id: "{0}<b>Berhasil atur emoji {1} jadi:</b> <emoji id={2}>{3}</emoji>"
+
+premium_required: "{0}<b>Harap langganan Telegram Premium dolo.</b>"
+reply_premium_emoji: "{0}<b>Harap balas emoji premium.</b>"
+not_premium_user: "{0}<b>Ose bukang pengguna Telegram Premium.</b>"
+status_emoji_set: "{0}<b>Berhasil atur status emoji jadi: <emoji id={1}>😭</emoji></b>"
+
+# fake command
+
+mail_no_query: "{0}**Harap kasih kueri. Contoh: `{1} gen` (par generate mail) atau `{1} otp` (par dapa otp)**"
+mail_generated: "{0}**Ini mail sementara Ose**\n\n**Email**: {1}\n**ID**: `{2}`"
+mail_no_id: "{0}**Harap kasih id mail sementara!!**"
+mail_inbox: "{0}**Email**: {1}\n**ID**: `{2}`\n**Kotak Masuk**: {3}"
+mail_item: " - **Mail {idx}**:\n**Pengirim**: {sender}\n**Dari**: {from_addr}\n**Subjek**: {subject}\n**Pesan**: {message}\n**Diterima**: <t:{received}:F>\n"
+
+fake_action_usage: |
+  **Penggunaan:** `{0} <tindakan> [durasi]`
+
+  **Tindakan Tersedia:**\n{1}
+
+  **Contoh:**
+  `fake typing 60` - Mengetik selama 60 detik
+  `fake record_voice` - Rekam suara (default 3600s)
+  `fake upload_photo 120` - Unggah foto selama 2 menit
+
+action_not_supported: "{0}**Tindakan seng didukung:** `{1}`\n\n{2}**Tindakan tersedia:**\n{3}"
+invalid_duration_range: "{0}**Durasi musti antara 1-86400 detik!**"
+
+failed_start_task: "{0}**Gagal mulai tugas:** {1}"
+fake_action_started: |
+  {0}**Tindakan Palsu Mulai**
+
+  **Tindakan:** `{1}`
+  **Durasi:** `{2}` detik
+  **ID Tugas:** `{3}`
+
+  Ketik `{4}cancel {3}` par hentikan!
+
+fake_tweet_format: |
+  **{0}**Format salah!**
+  Contoh:
+  {1} (balas pesan)
+  {1}  @target (balas pesan)
+  {1}  @target teks
+
+fake_ig_format: |
+  **{0}**Format salah!**
+  Contoh:
+  {1} (balas caption foto)
+  {1}  @target (balas caption foto)
+
+# global ban, mute, kick
+
+already_gbanned: "{0}<b>Pengguna: {1} su di {2}</b>"
+not_gbanned: "{0}<b>Pengguna: {1} balom di-gban</b>"
+gbanned_result: |  
+  <blockquote expandable>
+  <b>{0}Tipe: {1}</b>
+
+  <b>{2}Berhasil: {3}</b>
+  <b>{4}Gagal: {5}</b>
+  <b>{6}ID Tugas: `{7}`</b>
+  <b>{8}Pengguna: {9}</b>
+  </blockquote>
+gbanlist_empty: "{0}**{1} kosong**"
+gbanlist: "{0}**{1} Pengguna:**\n\n"
+
+# gruplog
+logs_enable: "{0}**Berhasil aktifkan logs!! Harap periksa {1}**"
+logs_already_on: "{0}**Logs su aktif.**"
+logs_already_off: "{0}**Logs su nonaktif.**"
+logs_disable: "{0}**Logs dinonaktifkan.**"
+notif_group: |
+  📨 <b><u>Notifikasi Grup</u></b>
+
+  • <b>Nama Grup: {0}</b>
+  • <b>ID Grup:</b> <code>{1}</code>
+  • <b>Dari Pengguna: {2}</b>
+
+  • <b>Dari ID Pengguna: `{3}`</b>
+  • <b>Pesan:</b> <blockquote>{4}</blockquote>
+  • <b>Tipe Pesan:</b> <u><b>{5}</b></u>
+
+  • <b>Tanggal:</b> <b>{6}</b>
+notif_private: |
+  📨 <b><u>Notifikasi Pribadi</u></b>
+
+  • <b>Dari: {0}</b>
+  • <b>Dari ID Pengguna: <code>{1}</code></b>
+
+  • <b>Pesan:</b> <blockquote>{2}</blockquote>
+  • <b>Tipe Pesan:</b> <u><b>{3}</b></u>
+
+  • <b>Tanggal:</b> <b>{4}</b>
+notif_edited: |
+  #<b><u>Pesan Diedit</u></b>
+
+  • <b>Dari: {0}</b>
+  • <b>Dari ID Pengguna: `{1}`</b>
+
+  • <b>Sebelum:</b> <blockquote>{2}</blockquote>
+  • <b>Sesudah:</b> <blockquote>{3}</blockquote>
+
+  • <b>Tanggal:</b> <b>{4}</b>
+notif_deleted: |  
+  #<b><u>Pesan Dihapus</u></b>
+
+  • <b>Dari: {0}</b>
+  • <b>Dari ID Pengguna: `{1}`</b>
+
+  • <b>Pesan:</b> <blockquote>{2}</blockquote>
+
+  • <b>Tanggal Pesan:</b> <b>{3}</b>
+
+# media
+vidsplit_value: "{0}**Penggunaan perintah: `{1} 10` (balas video)**"
+vidsplit_sukses: "{0}**Berhasil kirim {1} media\n\n{2}"
+vidstick_format: "{0}<b>Pake format:</b>\n<code>{1} (balas pesan)</code>"
+vid_addtext: "{0}<b>Pake format:</b>\n<code>{1} teks atas;teks bawah</code>\n\n**Contoh:** `{1} KynanDevs;NSDevs`"
+vid_trim_format: "{0}<b>Pake format:</b>\n<code>{1} (balas video) waktu mulai;waktu akhir</code>\n\n**Contoh:** <code>{1} 10;20</code>"
+vid_speed_format: "{0}<b>Pake format:</b>\n<code>{1} (balas video) kecepatan</code>\n\n**Contoh:** <code>{1} 5</code>"
+
+# metai
+metai_results: "{0}**Berhasil kirim {1} media**\n📸 Foto: `{2}` | 🎥 Video: `{3}`\n{4}"
+ttdl_result: "{0}**Berhasil kirim {1} media\n📸 Foto: `{2}` | 🎥 Video: `{3}` | 🎙 Audio: `{4}`**\n{5}"
+
+#notes
+notes_need_name: "{0}**Harap balas pesan dan kasih nama catatan**"
+note_name_exist: "{0}**Catatan {1} su ada!**"
+note_added: "{0}**Menyimpan {1} catatan!!**"
+note_notfound: "{0}**Catatan {1} seng dapa!**"
+note_give_name: "{0}**Harap kasih nama catatan!**"
+notes_empty: "{0}**Ose seng punya catatan apa pun!**"
+notes_list: "{0}**Daftar Catatan:**\n\n"
+notes_name: "**• Nama: `{0}` | Tipe: `{1}`**\n"
+note_name_to_delete: "{0}**Catatan mana yang ose mau hapus?**"
+note_deletedall_sukses: "{0}**Berhasil hapus samua catatan!**"
+note_sukses_delete: "{0}**Catatan `{1}` berhasil dihapus.**"
+note_gagal_delete: "{0}**Catatan `{1}` seng dapa!**"
+
+
+# pmpermit
+pmpermit_msg: "Hei {mention} 👋. Jang spam atau beta blokir!!"
+pmpermit_button:
+  join_here: "🔗 Gabung Di Sini"
+  block_report: "🚫 Blokir & Lapor"
+  warn: "⚠️ Peringatan {0} dari {1} !!"
+  approve: "✅ Setuju"
+  disapprove: "❌ Seng Setuju"
+pmpermit_seto: "{0}**PMPermit {1} diatur ke: {2}**"
+pmpermit_already_on: "{0}**PMPermit su aktif."
+pmpermit_already_off: "{0}**PMPermit su nonaktif."
+pmpermit_dis_all: "{0}**Berhasil hapus samua pengguna di database disetujui.**"
+pmpermit_disa: "{0}**Berhasil hapus {1} di database disetujui.**"
+pmpermit_get: "{0}<b>PMPermit {1}:</b> {2}"
+pmpermit_approve_empty: "{0}<b>PMPermit setujui kosong!</b>"
+pmpermit_fsub_query: |
+  {0}**Harap kasih kueri `username atau chat_id` par aktifkan fsub atau `off` par nonaktifkan fsub.**
+  **Contoh:**
+  `{1} fsub @kynansupport` (aktifkan pmpermit fsub ke @kynansupport)
+  `{1} fsub off` (nonaktifkan pmpermit fsub)
+pmpermit_already_approve: "{0}**Pengguna su disetujui.**"
+pmpermit_already_disa: "{0}**Pengguna su seng disetujui par kirim pesan**"
+pmpermit_approve: "{0}**Pengguna disetujui par kirim pesan.**" 
+pmpermit_disapprove: "{0}**Pengguna seng disetujui par kirim pesan**"
+pmpermit_blocked: "{0}**SPAM TERDETEKSI, {1}PENGGUNA DIBLOKIR OTOMATIS!**"
+cq_pmpermit_warn: "⚠️ Ose punya kesempatan {0}/{1} ❗\n\nKalo ose paksa kirim pesan terus-menerus maka ose akan ⛔ diblokir otomatis dan katong akan 📢 lapor akun ose sebagai spam"
+
+# recording
+recording_is_aktif: "{0}**Su ada rekaman aktif di grup ini.**"
+recording_joined: "{0}**Gabung deng obrolan suara grup dan mulai rekam...**"
+recording_started: |
+  <emoji id=4926956800005112527>🔴</emoji> **Rekaman mulai**!
+
+  <emoji id=5452165780579843515>📁</emoji> **File:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **Dimulai oleh: {2}**
+  <emoji id=5258258882022612173>⏱</emoji> **Mulai:** {3}
+
+  **Pake `{4}record stop` par hentikan.**
+recording_stopped: "{0}**Menghentikan rekaman...**"
+recording_file_empty: "{0}**Rekaman stop, tapi file talalu kecil atau kosong: {1}**."
+recording_complete: |
+  {0}**Rekaman selesai**!
+
+  <emoji id=5452165780579843515>📁</emoji> **File:** `{1}_{2}.mp3`
+  <emoji id=5258258882022612173>⏱</emoji> **Durasi:** {3}
+  <emoji id=5257965810634202885>💾</emoji> **Ukuran:** {4} MB
+  <emoji id=5258260149037965799>📁</emoji> **Lokasi:** `{5}`
+
+recording_caption: "<emoji id=5260652149469094137>🎙</emoji> **Rekaman {0}**\n<emoji id=5258258882022612173>⏱</emoji> **Durasi:** {1}"
+recording_stopped_error: "{0}**Rekaman stop, tapi file seng dapa. Pastikan obrolan suara punya audio aktif."
+recording_no_files: "<emoji id=5452165780579843515>📁</emoji> **Seng ada file rekaman yang disimpan.**"
+recording_file_list: "<emoji id=5452165780579843515>📁</emoji> **Daftar File Rekaman**:\n\n"
+recording_no_aktif: "{0}**Seng ada rekaman aktif di grup ini.**"
+recording_status: |
+  <emoji id=4926956800005112527>🔴</emoji> **Rekaman aktif**
+
+  <emoji id=5452165780579843515>📁</emoji> **File:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **Dimulai oleh: {2}**
+  <emoji id=5258258882022612173>⏱</emoji> **Durasi:** {3}
+  <emoji id=5258260149037965799>📁</emoji> **Keluaran:** `{4}`"
+
+
+# saweria
+saweria_valid_cmd: |
+  {0}**Harap kasih beta kueri yang valid: `login`, `qris`**
+  **Contoh:**
+  `{0} login` (balas pesan deng format email dan username saweria)
+  `{0} qris 5000 beli kopi`
+saweria_login_format: "{0}**Penggunaan:** `{1} login (balas pesan deng format: email@.com username)`"
+saweria_need_login: "{0}**Harap login dolo pake perintah `{1} login`.**"
+saweri_qris_valid: "{0}**Penggunaan:** `{1} qris 5000 beli kopi`"
+saweria_wait_pay: |
+  <b>📃「 Menunggu Pembayaran 」</b>
+
+  <blockquote expandable><b><i>{0}Item: `{1}`
+  {2}Harga: `{3}`
+  {4}Total Pembayaran: `{5}`
+  {6}Kedaluwarsa Pada: `{7}`
+
+  Pindai QRIS di atas par bayar.</i></b></blockquote>
+
+  <blockquote>© Pembayaran Otomatis @{8}</blockquote>
+payment_timeout: "{0}<b><i>Pembayaran batal krena waktu abis.</i></b>"
+saweria_pay_receive: |
+  <blockquote><b><i>{0}Pembayaran diterima!
+
+  {1}Item: `{2}`
+  {3}Harga: `{4}`
+  {5}Total Dibayar: `{6}`</i></b></blockquote>
+
+# search
+alkitab_word_notfound: "{0}**Seng ada hasil dapa par kata:** `{1}`"
+alkitab_word_found: "{0}<b>Hasil pencarian:</b>\n\n{1}"
+khodam_result: |
+  {0}<b>Ini Khodam <code>{1}</code>:
+  
+  <blockquote expandable><code>{2}</blockquote></code>
+  
+  {3} Diperiksa oleh: {4}
+kbbi_result: "**Hasil KBBI:**\n\n"
+kbbi_desc: "**Deskripsi:**\n"
+kbbi_other_word: "**Kata Dasar Lain:**\n"
+kbbi_base: "**kataDasar:**\n"
+pastebin: "{0}<b>Berhasil <a href='{1}'>link</a></b>"
+artinama: |
+  <blockquote expandable>**🔍 Arti Nama: {0}**
+
+  <b>📖 {1}</b>
+  </blockquote>"
+zodiak_need_query: "{0}**Harap kasih nama zodiak\n\n<code>{1}</code>**"
+zodiak_example: |
+  {0} <b>Zodiak seng dapa!</b>
+
+  <b>Daftar Zodiak:</b>
+  <code>{1}</code>
+zodiak_result: |
+  <blockquote expandable>
+
+  <b>♈ Zodiak:</b> {0}
+  <b>🔢 Angka Keberuntungan:</b> {1}
+  <b>🌸 Aroma Keberuntungan:</b> {2}
+  <b>🪐 Planet Penguasa:</b> {3}
+  <b>🌼 Bunga Keberuntungan:</b> {4}
+  <b>🎨 Warna Keberuntungan:</b> {5}
+  <b>💎 Batu Keberuntungan:</b> {6}
+  <b>🌪️ Elemen:</b> {7}
+  
+  <b>❤️ Ayo Zodiak & Kepribadian Pribadi:<blockquote>{8}</blockquote>
+  </blockquote>"
+tafsir_mimpi_noresult: "<i>(Seng ada interpretasi langsung par mimpi ini.)</i>"
+tafsir_mimpi_result: |
+  <b>🌙 Tafsir Mimpi</b>
+
+  <b>🔑 Kata Kunci:</b> {0}
+  <b>📊 Total Ditemukan:</b> {1}
+
+  <b>📖 Hasil Tafsir:</b>
+  {2}
+
+  <b>💡 Solusi:</b>
+  <blockquote expandable>{3}</blockquote>
+
+# sosmed
+sosmedl: |
+  {0}<b>Harap kasih link!</b>
+  **Contoh:** 
+
+  `{1} https://open.spotify.com/track/0pmyq5KBXP3agRdxl1SZXx?si=3k3nnok6QtCkMF-XRzBo5w`
+  `{1} https://x.com/eskacangkhu/status/1921732123213398212?t=72ASOxnYYvYCltwOHzuXrw&s=19`
+  `{1} https://youtube.com/`
+
+# vctools:
+vctools_result: |
+  <b>Alat Obrolan Suara
+  Chat: <code>{0}</code>
+  ID: <code>{1}</code></b>
+vctools_participant_mute: "🔇 Dibisukan" 
+vctools_participant_speak: "🔊 Berbicara"
+vctools_no_participant: "Seng ada peserta di {0}"
+cbvctools_listeners: |
+  <b>Pendengar Obrolan Suara:
+
+  Chat: <code>{0}</code>.
+  Total: <code>{1}</code> orang.
+  Judul: <code>{2}</code>
+
+  Peserta:
+  {3}</b>
+
+
+# callback
+cq_anime_rest: |
+  **Judul:** `{0}`
+  **Episode:** {1}
+  **Rilis:** {2}
+  **Link:** <a href='{3}'>Di Sini</a>
+  
+cq_donghua_rest: |
+  **Judul:** {0}
+  **Episode:** {1}
+  **Link:** {2}
+
+cq_komik_rest: |
+  **Judul:** {0}
+  **Bab:** {1}
+  **Link:** {2}
+  **Diunggah:** {3}
+
+cq_news_rest: |
+  <blockquote expandable>
+  **Judul:** {0}
+  **Diunggah:** {1}
+  **Konten:** {2}
+  </blockquote>
+cq_chatgpt_audio: "<b>Harap pilih model suara dolo.</b>"
+cq_page_mentok: "Seng ada halaman selanjutnya."
+cq_chord: |
+  <blockquote expandable>
+  <b>🎵 {0}</b>
+  🎤 {1}
+  🔗 <a href=\"{2}\">Buka Chord</a>
+
+  <code>{song["3}</code>
+  </blockquote>
+cq_an1: |
+  **Judul:** {0}
+  **Pengembang:** {1}
+  **Rating:** {2} | {3}%
+  **Tipe:** {4}
+cq_moddy: |
+  **Judul:** {0}
+  **Rating:** {1} | {2}%
+  **Genre:** {3}
+cq_gempa: "📊 Menampilkan daftar {0} {1} dari total {2} gempa bumi."
+cq_gempa_2: |
+  <blockquote expandable>
+  <b>📍 Lokasi:</b> {0}
+  📅 <b>Tanggal:</b>{1}
+  🕒 <b>Jam:</b> {2}
+  💥 <b>Magnitudo:</b> {3}
+  📏 <b>Kedalaman:</b> {4}
+  📌 <b>Koordinat:</b> {5}
+  🌊 <b>Potensi:</b> {6}
+  😵 <b>Dirasakan:</b> {7}
+
+  <i>Sumber: BMKG</i>
+cq_set_topic: |
+  ✅ **Topik berhasil diatur!**
+  **Chat:** `{0}`
+  **Topik:** {1}
+  **ID Topik:** `{2}`
+cq_topic_title: "Topik diatur: {0}"
+
+# streaming
+
+cq_stream_pause: "Stream dijeda."
+cq_stream_resume: "Stream dilanjutkan."
+cq_stream_stop: "Stream dihentikan."
+cq_stream_noqueue: "Seng ada lagi stream dalam antrian."
+cq_stream_is_addplst: "Su ada di playlist ose"
+cq_stream_addplst: "Ditambahkan ke playlist ose"
+cq_stream_noplst: "Lagu ini seng ada di playlist ose"
+cq_stream_delplst: "Dihapus dari playlist"
+cq_dlpm: "Klik tombol di bawah par download di PM:"
+cq_no_result: "Seng ada hasil lagi"
+cq_first_result: "Ini hasil pertama"
+cq_msplayer: "<blockquote>📌 **Judul:** {0}\n⏱️ **Durasi:** {1}\n📚 **Hasil:** {2}/{3}</blockquote>" 
+cq_msplyer_play: |
+  <blockquote expandable>
+  <b>{0} Ada Putar {1}</b>
+
+  <b>Judul: {2}</b>
+  <b>Durasi: <code>{3}</code></b>
+  <b>Diminta oleh: {4}</b>
+  </blockquote>
+cq_add_queue: "<b>Ditambahkan ke antrian #{0}:</b> {1} | {2}"
+cq_add_len_queue: "{0}**Menambahkan `{1}` lagu ke antrian**"
+group: "Grup"
+channel: "Channel"
+private_group: "Grup Pribadi"
+sticker_rmv_fpack: "{0}**Stiker dihapus dari pack ose.**"
+sticker_rmv_fail: "{0}**Gagal hapus stiker dari pack ose.**"
+no_ac_group_calls: "{0}<b>Seng ada media yang sedang diputar saat ini.</b>"
+no_track_calls: "{0}<b>Seng ada trek berikutnya yang tersedia.</b>"
+play_valid_prompt: "{0}<b>Pake perintah deng membalas Musik, Video, atau kasih judul/link youtube</b>"
+cplay_need_chat: "{0}<b>Ose balom tautkan Channel par {1}.\n\nPake perintah berikut par tautkan Channel:\n<code>{2}channelplay linked</code></b>"
+audio_telegram: "Audio Telegram"
+video_telegram: "Video Telegram"
+calls_resuming: |
+  <b>🎧 Melanjutkan pemutaran</b>
+  🎵 Judul: <code>{0}</code>
+  🎤 Penyanyi: <code>{1}</code>
+  ⏲️ Durasi: <code>{2}</code>
+calls_paused: |
+  <b>Pemutaran dijeda</b>
+  🎵 Judul: <code>{0}</code>
+  🎤 Penyanyi: <code>{1}</code>
+  ⏲️ Durasi: <code>{2}</code>
+calls_stoped: "{0}<b>Berhasil hentikan media.</b>"
+calls_no_queue: "{0}<b>Seng ada media dalam antrian.</b>"
+calls_playlist: |
+  <b>• Ada putar</b>
+  Judul: <code>{current_song_name}</code>
+  Penyanyi: <code>{current_singer}</code>
+  Durasi: <code>{duration}</code>
+
+calls_playlist_next: "\n\n<b>• Playlist</b>\n"
+calls_volume_number: "{0}<b>Kasih angka dari 1 - 200 par ubah volume media.</b>"
+calls_volume_changed: "{0}<b>Berhasil atur volume media jadi: <code>{1}%</code></b>"
+cplay_seto: "{0}<b>Berhasil channelplay linked diatur ke:</b> {1}"
+cplay_needadmin: "{0}<b>Jadikan beta admin deng izin par kelola obrolan voting.</b>"
+cplay_seto_valid: "{0}**Harap pake perintah `{1} linked @kynansupport`"
+cplay_none: "{0}<b>Seng ada channelplay yang tertaut.</b>"
+cplay_linked: "{0}<b>Grup {1} terhubung ke:</b> {2}"
+need_spotify_api: "{0}<b>Spotify Api seng dikonfigurasi</b>"
+play_addlen_queue: "{0}**Memproses playlist deng `{1}` lagu...**"
+user_playlist_none: "{0}**Maaf ose seng punya playlist.\nCoba putar satu lagu lalu tambahkan ke playlist.**"
+play_playlist_cmd: "{0}**Gagal kirim mode inline.\n\nPake perintah: `{1} playlist audio` par putar audio atau `{1} playlist video` par putar video.**"
+
+# sudo
+user_already_sudo: "{0}<b>[{1} {2}](tg://user?id={3}) Su ada di sudoers.</b>"
+user_addto_sudo: "{0}<b>[{1} {2}](tg://user?id={3}) Berhasil ditambahkan ke pengguna sudo.</b>"
+user_deleted_allsudo: "{0}<b>Berhasil hapus samua sudoers.</b>"
+user_notin_sudo: "{0}<b>Pengguna {1} seng ada di sudoers.</b>"
+user_delete_sudo: "{0}<b>Berhasil hapus pengguna {1} dari sudoers.</b>"
+sudolist_empty: "{0}<b>Ose seng punya sudoers.</b>"
+user_sudolist: "<b>❒ Daftar Sudoers:</b>\n"
+user_sudolist_deleted: "{0}<b>Samua pengguna su dihapus krena error saat dapa sudoers.</b>"
+
+# surah
+list_of_surah: "{0}<b>Nama Surah, Jumlah Ayat, Tempat Turun Surah</b>:\n\n"
+surah_info: |
+  **Nomor Surah**: `{0}`
+  **Nama Surah**: `{1}`
+  **Nama Surah (Latin)**: `{2}`
+  **Jumlah Ayat**: `{3}`
+  **Tempat Turun**: `{4}`
+  **Arti**: `{5}`
+  **Deskripsi**: `{6}`
+surah_none: "{0}<b>Surah: <i>{surah_name}</i> seng dapa.</b>"
+
+
+# token
+token_information: |
+  <blockquote expandable><b>🔑 SISTEM TOKEN</b>
+
+  <b>Apa itu Token?</b>
+  Token Ose dipake par klaim garansi Ubot dalam kondisi berikut:
+  • Kalo ose mau beralih akun Telegram
+  • Kalo akun ose diblokir oleh Telegram
+  • Kalo ose perlu instal ulang userbot
+
+  <b>Perhatian:</b>
+  • Setiap token punya batas penggunaan maksimal 3 kali
+  • Token cuma bisa dipake oleh pemiliknya
+  • Simpan token ose aman-aman, jang bagi
+
+  <b>Cara Kerja:</b>
+  Token bertindak sebagai kunci akses par memindahkan layanan userbot dari satu akun ke akun laeng tanpa harus bayar lagi.
+
+  <b>PENTING:</b> Harap simpan Token Ose aman-aman!</blockquote>
+token_ask: "<b>Harap kirim token yang ose punya, par diperiksa dolo!! atau ketik /cancel par batalkan proses.</b>"
+token_input_invalid: "<b>Token yang ose kirim seng valid, dan seng bisa dipake!!</b>"
+token_data_info: |
+  <blockquote expandable><b>Data Token</b>
+
+  ➡️ <b>Pemilik: {0}</b>
+  ➡️ <b>Token</b>: <code>{1}</code>
+  ➡️ Paket: <b>{2}</b>
+  ➡️ <b>Penggunaan</b>: <code>{3}</code>
+  ➡️ <b>Penggunaan maksimum</b>: <code>{4}</code>
+  ➡️ <b>Sisa penggunaan</b>: <code>{5}</code>
+  ➡️ <b>Riwayat penggunaan</b>:
+
+  {6}
+  ➡️ <b>Tanggal Pembuatan</b>: <code>{7}</code></blockquote>
+  
+  <b>Apa ose mau pake token par klaim garansi atau beralih akun ke userbot? Kalo setuju, klik `Ya` atau klik `Tidak` par batalkan.</b>
+token_send_oldowner: "<b>Pengguna {0} coba pake token ose. Kalo bukang ose, harap cabut token.</b>"
+dont_have_token: "<b>Maaf, ose bukang pengguna userbot ini dan ose seng punya token.</b>"
+
+# usermod
+blocked_users: "{0}**Pengguna yang diblokir adalah `{1}`.**"
+unblock_all: "{0}**Berhasil buka blokir total `{1}` pengguna dari {2} pengguna.**"
+set_text: "{0}**Berhasil perbarui teks kustom: <u>{1}</u>**"
+usage_setprefix: |
+  {0}<b>Harap kasih Prefix/Handler yang ose mau pake.</b>
+  Contoh:
+  <code>{1}, . ? : ;</code>
+  Atau pake <code>none</code> kalo mau pake perintah tanpa Prefix/Handler.
+prefix_setto: "{0}<b>Berhasil atur Prefix jadi:</b> {1}"
+usage_setonline: "{0}<b>Pake perintah kayak ini:</b>\n<code>{1} on atau off</code>."
+online_setto: "{0}<b>Berhasil ubah status online jadi: <code>{1}</code></b>"
+blocked_user: "{0}<b>Berhasil {1} {2}.</b>"
+setname_valid: "{0}<b>Kasih teks atau balas pesan par diatur sebagai nama ose.</b>"
+setname_setto: "{0}<b>Berhasil ubah nama jadi: <code>{1} {2}</code></b>"
+setusername_valid: "{0}<b>Kasih teks atau balas pesan par diatur sebagai username ose.</b>"
+setusername_setto: "{0}<b>Berhasil ubah username jadi: <code>{1}</code></b>"
+setusername_taken: "{0}<b><code>{1}</code> su dipake oleh pengguna laeng.</b>"
+setuserame_none: "{0}<b>Username berhasil dihapus.</b>"
+setbio_valid: "{0}<b>Harap kasih teks atau balas teks par atur bio.</b>"
+setbio_setto: "{0}<b>Berhasil ubah bio jadi: <code>{1}</b>"
+adminslist: "<b>❒ Daftar grup di mana ose adalah admin:</b>\n┃\n"
+adminslist_empty: "{0}<b>Ose bukang admin di grup mana pun.</b>"
+mestats: |
+  {0}<b>Berhasil ekstrak data ose dalam <code>{1}</code> detik:
+
+  • <code>{2}</code> Pesan Pribadi.
+  • <code>{3}</code> Grup.
+  • <code>{4}</code> Super Grup.
+  • <code>{5}</code> Channel.
+  • <code>{6}</code> Chat Admin.
+  • <code>{7}</code> Bot.
+  • <code>{8}</code> Grup Bermasalah.
+
+  Beta alami masalah deng chat ini: 
+  • <code>{9}</code></b>
+react_valid: "{0}**Harap pake format `{1}` [@username/chat_id] [emoji/random]**"
+react_result: "<b>{0}Berhasil kirim reaksi ke chat: {1}, emoji: {2}.\n\nBerhasil: {3}, Gagal: {4}.</b>"
+react2_valid: "{0}**Harap pake format `{1}` [emoji/random]**"
+story_usage: "{0}<b>Harap kasih kueri [post, cek, get, del, atau copy]</b>"
+story_cek: "{0}<b>Cerita Ose:</b>\n\n"
+story_cek_list: "{0}<b>• ID Cerita: `{1}` | Link Cerita: [Klik Di Sini]({2})</b>\n"
+story_del_usage: "<b>{0} Bukang kayak itu!! Kasih ID cerita ose.\nContoh: `{1}story del` 5\n\nAtau ose bisa ketik `{1}story cek` par liat ID cerita ose!! </b>"
+story_del_sukses: "{0}<b>Berhasil hapus ID Cerita: `{1}`!!</b>"
+story_post: "{0}<b>Berhasil unggah ke [Cerita]({1})!</b>"
+
+ignore_valid: "{0}**Harap kasih nama plugin par dinonaktifkan**"
+reignore_valid: "{0}**Harap kasih nama plugin par diaktifkan**"
+ignore_plugins_none: "{0}**Plugin {1} seng didefinisikan**"
+plugins_already_dis: "{0}**Plugin {1} su dinonaktifkan**"
+disabled_plugins: "{0}**Plugin dinonaktifkan: `{1}`.**"
+plugins_sudo_already_dis: "{0}**Plugin {1} par sudo su dinonaktifkan**"
+disabled_plugins_sudo: "{0}**Plugin dinonaktifkan: `{1}` par pengguna sudo.**"
+plugins_already_en: "{0}**Plugin {1} su diaktifkan**"
+enable_plugins: "{0}**Mengaktifkan plugin: `{1}`.**"
+plugins_sudo_already_en: "{0}**Plugin {1} par sudo su diaktifkan**"
+enable_plugins_sudo: "{0}**Mengaktifkan plugin: `{1}` par pengguna sudo.**"
+ignore_empty: "{0}**Ose seng punya plugin yang dinonaktifkan.**"
+ignore_list: "**Daftar plugin yang dinonaktifkan:**\n\n"
+ignore_sudo_empty: "{0}**Ose seng punya plugin yang dinonaktifkan par pengguna sudo.**"
+ignore_sudo_list: "**Daftar plugin yang dinonaktifkan par pengguna sudo:**\n\n"
+
+# vctools
+group_call_aktif: "{0}<b>Obrolan suara su ada:\n{1}Grup: <code>{2}</code>\n{3}Judul: <code>{4}</code></b>"
+gorup_call_start: "<b>{0}Memulai Obrolan Suara:\n{1}Grup: <code>{2}</code>\n{3}Judul: <code>{4}</code></b>"
+group_call_ended: "{0}<b>Menghentikan Obrolan Suara:\n{1}Grup: <code>{2}</code>.</b>"
+user_idiot: "{0}**Idiot, format salah.**"
+no_acvc: "{0}**{1} (Seng ada VC aktif)**"
+vc_invalid: "{0}**{1} (ID Chat Seng Valid)**"
+jvc_result: "<b>{0} Hasil Gabung Obrolan Suara:</b>\n\n"
+jvc_sukses: "{0}<b>Berhasil:</b>\n"
+jvc_gagal: "{0}<b>Gagal:</b>\n"
+lvc_result: "<b>{0}Hasil Keluar Obrolan Suara:</b>\n\n"
+vcnot_in: "{0}**{1} (Seng gabung VC)**"
+no_participant: "{0}<b>Seng ada siapa pun di Obrolan Suara.</b>"
+vctools_listeners: |
+  {0}<b>Pendengar Obrolan Suara:
+  {1}Chat: <code>{2}</code>.
+  {3}Total: <code>{4}</code> orang.
+  {5}Judul: <code>{6}</code>
+
+  Peserta:
+  {7}</b>
+setvc_title_valid: "{0}<b>Kasih teks/balas teks par diatur sebagai Judul Obrolan Suara.</b>"
+setvc_title_sukses: "{0}<b>Berhasil ubah Judul Obrolan Suara:\n{1}Grup: <code>{2}</code>.\n{3}Judul: <code>{4}</code>.</b>"
+joinos_result: |
+  <b>{0} Berhasil Naik Os:
+  Target: `{1}`
+  Berhasil `{2}`
+  Gagal `{3}`
+  Dari Total Userbot: {4}</b>"
+turunos_result: |
+  <b>{0} Berhasil Turun Os:
+  Target: `{1}`
+  Berhasil `{2}`
+  Gagal `{3}`
+  Dari Total Userbot: {4}</b>"
+current_langs: |
+  {0}<b>Bahasa yang dipake sekarang:</b> {1}
+  Silahkan klik tombol dibawah par ganti bahasa.
+user_set_langs: "{0}<b>Bahasa berhasil diatur ke:</b> {1}"
+
+# modules
+modules:
+  admins:
+    name: "Admin"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **Admin**</blockquote>
+      <blockquote expandable>--**Perintah Moderasi**--
+
+          **Kick pengguna dari grup**
+              `{0}kick` (username/reply user)
+          **Kick pengguna dan hapus pesannya**
+              `{0}delkick` (username/reply user)
+              
+          **Ban pengguna dari grup**    
+              `{0}ban` (username/reply user)
+          **Ban pengguna dan hapus pesannya**
+              `{0}delban` (username/reply user)
+          **Batalkan ban pengguna dari grup**
+              `{0}unban` (username/reply user)
+              
+          **Bisukan pengguna di grup**
+              `{0}mute` (username/reply user)
+          **Bisukan pengguna dan hapus pesannya**
+              `{0}delmute` (username/reply user)
+          **Batalkan bisukan pengguna di grup**
+              `{0}unmute` (username/reply user)
+              
+          **Ban akun terhapus dari grup**
+              `{0}zombies`</blockquote>
+              
+      <blockquote expandable>--**Perintah Manajemen**--
+
+          **Sematkan pesan di grup**    
+              `{0}pin` (reply message) 
+          **Lepas sematan pesan di grup**    
+              `{0}unpin` (reply message)
+              
+          **Hapus pesan dari grup**    
+              `{0}del` (reply message) 
+          **Hapus pesan Ose dari grup**    
+              `{0}purgeme` (jumlah)
+          **Hapus samua pesan dari grup**    
+              `{0}purge` (reply message)
+              
+          **Tambahkan pengguna sebagai admin**    
+              `{0}promote` (username/reply user)
+          **Tambahkan pengguna sebagai admin deng akses penuh**    
+              `{0}fullpromote` (username/reply user)
+          **Hapus pengguna dari admin**    
+              `{0}demote` (username/reply user)
+              
+          **Lihat daftar admin grup**
+              `{0}staff` 
+          **Ubah gelar admin pengguna di grup**
+              `{0}title` (username/reply user) (gelar)
+          **Ubah deskripsi grup**
+              `{0}group desc` (teks/reply teks)
+          **Ubah judul grup**
+              `{0}group title` (teks/reply teks)
+          **Ubah foto grup**
+              `{0}group media` (teks/reply teks)</blockquote>
+      <b>   {1}</b>
+
+  afk:
+    name: "AFK"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **AFK**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Atur status ke mode AFK**
+              `{0}afk` (alasan)
+          **Batalkan mode AFK**
+              `{0}unafk`
+          **Atur balas deng stiker animasi saat AFK**
+              `{0}afk anim` (on/off)
+          **Atur mode private/all, kalo private hanya kerja di obrolan pribadi**
+              `{0}afk mode` (private/all)</blockquote>
+      <b>   {1}</b>
+
+  alive:
+    name: "Alive"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Alive**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Atur media inline alive**
+              `{0}alive media`
+
+          **Nonaktifkan media inline alive**
+              `{0}alive disable`
+
+          **Lihat status bot**
+              `{0}alive`</blockquote>
+
+      <b>   {1}</b>
+
+  alkitab:
+    name: "Alkitab"
+    category: "Agama 📚"
+    help: |
+      <blockquote>Bantuan Perintah **Alkitab**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Cari kata dalam Alkitab**
+              `{0}alkitab` (kata kunci)</blockquote>
+      <b>   {1}</b>
+
+  animasi:
+    name: "Animasi"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Animasi**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Pake perintah ini par animasi**
+              **`{0}dino` | `{0}nakal` | `{0}ange` 
+              `{0}kocok` | `{0}hack` | `{0}syg`
+              `{0}kntl` | `{0}ajg` | `{0}heli`
+              `{0}nah` | `{0}piss` | `{0}hmm`
+              `{0}tank` | `{0}awk` | `{0}loveyou`
+              `{0}lipkol` | `{0}rumah` | `{0}tembak`
+              `{0}bundir` | `{0}y` | `{0}tq`**</blockquote>
+      <b>   {1}</b>
+
+  apk:
+    name: "Apk"
+    category: "Pengunduh 📥"
+    help: |
+      <blockquote>Bantuan Perintah **Apk**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Cari apk dari situs an1.com**
+              `{0}an1` (kata kunci)
+
+          **Cari apk dari situs apkmoddy**
+              `{0}moddy` (kata kunci)</blockquote>
+      <b>   {1}</b>
+
+  asupan:
+    name: "Asupan"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Asupan**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan foto cewek acak**
+              `{0}cewek`
+          **Dapatkan foto cowok acak**
+              `{0}cowok`
+          **Dapatkan pap random**
+              `{0}pap`
+          **Dapatkan foto couple**
+              `{0}ppcp`
+          **Dapatkan video asupan random**
+              `{0}asupan`</blockquote>
+      <b>   {1}</b>
+
+  autobc:
+    name: "Autobc"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Autobc**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Tambahkan teks par autobc**
+              `{0}autobc add` (balas teks)
+          **Set auto gcast on atau off, sebelum set ini tolong tambahkan teks dolo**
+              `{0}autobc` (on/off)
+          **Hapus teks dari daftar auto gcast**
+              `{0}autobc del` (nomor)
+          **Kamu bisa set on par notifikasi cek limit dari @spambot**
+              `{0}autobc limit` (on/off)
+          **Kamu bisa set delay par auto gcast**
+              `{0}autobc delay` (nomor)
+          **Kamu bisa cek samua pesan teks auto gcast**
+              `{0}autobc get`
+          **Kamu bisa set mau kirim ke mana pada mode topic**
+              `{0}autobc topic`
+
+      **Catatan**: tolong tambahkan teks dolo, sebelum aktifkan autobc.</blockquote>
+      <b>{1}</b>
+
+  autofw:
+    name: "Autofw"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Autofw**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Tambahkan teks par auto forward gcast**
+              `{0}autofw add` (link)
+          **Aktifkan/nonaktifkan auto forward gcast, tambahkan link dolo sebelum mengaktifkan**
+              `{0}autofw` (on/off)
+          **Hapus teks dari database auto forward gcast**
+              `{0}autofw del`
+          **Atur jeda waktu par auto forward gcast**
+              `{0}autofw delay` (angka)
+          **Cek pesan teks auto forward gcast**
+              `{0}autofw get`
+      
+      **Catatan**: tambahkan link dolo sebelum mengaktifkan autofw.</blockquote>
+      <b>   {1}</b>
+
+  autoread:
+    name: "Autoread"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Autoread**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Perintah par autoread pesan grup**
+              `{0}autoread group on`
+              `{0}autoread group off`
+          **Perintah par autoread pesan pribadi**
+              `{0}autoread private on`
+              `{0}autoread private off`
+          **Perintah par autoread pesan channel**
+              `{0}autoread channel on`
+              `{0}autoread channel off`
+
+          **Perintah par autoread pesan bot**
+              `{0}autoread bot on`
+              `{0}autoread bot off`
+          **Perintah par autoread pesan yang ditandai**
+              `{0}autoread tag on`
+              `{0}autoread tag off`
+          **Perintah par autoread samua pesan**
+              `{0}autoread all on`
+              `{0}autoread all off`
+              
+          **Atur waktu autoread**
+              `{0}autoread time 3600`
+          **Cek status autoread**
+              `{0}autoread status`</blockquote>
+      <b>   {1}</b>
+
+  autorep:
+    name: "Autorep"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Autorep**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Aktifkan autoreply kalo ada yang membalas pesan Ose**
+              `{0}autorep` (on)
+          **Nonaktifkan autoreply kalo ada yang membalas pesan Ose**
+              `{0}autorep` (off)
+
+      **Catatan:** Fitur ini kerja kalo seseorang balas pesan Ose.</blockquote>
+      <b>   {1}</b>
+
+  bingai:
+    name: "Bingai"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Bingai**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking gambar AI deng Bingai dari prompt**
+              `{0}bingai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  blackbox:
+    name: "Blackbox"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Blackbox**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Tanyakan ke AI Blackbox** 
+              `{0}blackbox` (pertanyaan) 
+          **Tanyakan tentang gambar ke AI Blackbox** 
+              `{0}blackbox` (reply foto) (pertanyaan) 
+          **Biking gambar deng AI Blackbox** 
+              `{0}blackbox generate` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  blocked:
+    name: "Blocked"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **Blocked**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Buka blokir samua pengguna**
+              `{0}unblockall`
+          **Lihat daftar pengguna yang diblokir**
+              `{0}blocked`</blockquote>
+      <b>   {1}</b>
+
+  bola:
+    name: "Bola"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Bola**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan jadwal berita sepak bola hari ini**
+              `{0}bola`</blockquote>
+      <b>   {1}</b>
+
+  brat:
+    name: "Brat"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Brat**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking video brat deng teks kustom**
+              `{0}vbrat` (teks)
+          **Biking gambar brat deng teks kustom**
+              `{0}brat` (teks)</blockquote>
+      <b>   {1}</b>
+
+  broadcast:
+    name: "Broadcast"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Broadcast**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Kirim pesan broadcast ke database obrolan**
+              `{0}bc db` (teks/reply teks)
+          **Kirim pesan broadcast ke grup**
+              `{0}bc group` (teks/reply teks)
+          **Kirim pesan broadcast ke samua grup dan pribadi**
+              `{0}bc all` (teks/reply teks)
+          **Kirim pesan broadcast ke obrolan pribadi**
+              `{0}bc private` (teks/reply teks)
+          **Atur topik kustom par pesan**
+              `{0}bc topic` (chat_id)
+          **Batalkan pesan broadcast deng taskid**
+              `{0}cancel` (taskid)</blockquote>
+
+      <blockquote expandable>--**Perintah Blacklist**--
+
+          **Tambahkan obrolan ke blacklist broadcast**
+              `{0}addbl` (chatid)
+          **Hapus obrolan dari blacklist broadcast**
+              `{0}delbl` (chatid)
+          **Lihat samua obrolan di blacklist broadcast**
+              `{0}listbl`</blockquote>
+
+      <blockquote expandable>--**Perintah Bcdb**--
+
+          **Tambahkan obrolan ke database broadcast**
+              `{0}add-bcdb` (chatid)
+          **Hapus obrolan dari database broadcast**
+              `{0}del-bcdb` (chatid)
+          **Lihat samua obrolan di database broadcast**
+              `{0}list-bcdb`</blockquote>
+      <b>   {1}</b>
+
+  button:
+    name: "Button"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Button** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking tombol dari teks**
+              `{0}button` (reply teks)</blockquote>
+      <b>   {1}</b>
+
+  calculator:
+    name: "Kalkulator"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Kalkulator**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan kalkulator inline**
+              `{0}calc`</blockquote>
+      <b>   {1}</b>
+
+  carbon:
+    name: "Carbon"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Carbon**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking gambar carbonara dari teks**
+              `{0}carbon` (reply teks)</blockquote>
+      <b>   {1}</b>
+
+  cat:
+    name: "Cat"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Cat**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan gambar kucing lucu acak**
+              `{0}cats`</blockquote>
+      <b>   {1}</b>
+
+  chatai:
+    name: "ChatAI"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **ChatAI**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Tanyakan ke AI**
+              `{0}ask` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  chats:
+    name: "Chats"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **Chats**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Hapus samua pesan pengguna dari obrolan**
+              `{0}cc` (username/reply user)
+          **Hapus samua riwayat chat dari bot**
+              `{0}endchat bot`
+          **Hapus samua riwayat chat dari pesan pribadi**
+              `{0}endchat private`
+          **Hapus samua riwayat chat dari bot dan pesan pribadi**
+              `{0}endchat all`
+          **Hapus riwayat chat dari target**
+              `{0}endchat` (username/reply user)</blockquote>
+
+      <blockquote expandable>--**Perintah Chats**--
+
+          **Biking channel deng perintah ini**
+              `{0}create ch`
+          **Biking super grup deng perintah ini**
+              `{0}create gc`
+          **Dapatkan link undangan obrolan**
+              `{0}getlink` (chatid: opsional, admin saja) (2: par batas anggota)
+          **Cek total anggota dari obrolan**
+              `{0}cekmember`
+          **Dapatkan anggota online dari obrolan**
+              `{0}cekonline`
+          **Dapatkan total pesan pengguna dari obrolan**
+              `{0}cekmsg` (username/reply user)</blockquote>
+      <b>   {1}</b>
+
+  chord:
+    name: "Chord"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Chord**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan chord lagu**
+              `{0}chord` (judul)</blockquote>
+      <b>   {1}</b>
+
+  cardinfo:
+    name: "Cardinfo"
+    category: "Pengguna 👥"
+    help: |
+      <blockquote>Bantuan Perintah **Cardinfo**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking kartu info gaya 1**
+              `{0}pcard` (username/reply user)
+
+          **Biking kartu info gaya 2**
+              `{0}pcard2` (username/reply user)</blockquote>
+      <b>   {1}</b>
+
+  clone:
+    name: "Clone"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Clone**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Clone profil pengguna**
+              `{0}clone` (username/reply user)
+          **Kembalikan profil sendiri**
+              `{0}clone restore`</blockquote>
+      <b>   {1}</b>
+  
+  comic:
+    name: "Komik"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Komik**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan update berita komik**
+              `{0}comic`</blockquote>
+      <b>   {1}</b>
+
+  convert:
+    name: "Convert"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Convert**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Ubah stiker jadi foto**
+              `{0}toimg` (reply sticker)
+          **Ubah foto jadi stiker**
+              `{0}tosticker` (reply image)
+          **Ubah video jadi gif**
+              `{0}togif` (reply video)
+          **Ekstrak audio dari video**
+              `{0}toaudio` (reply video)</blockquote>
+      <b>   {1}</b>
+
+  copy:
+    name: "Copy"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Copy**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Perintah ini dapat ambil pesan**
+              `{0}copymsg`.</blockquote>
+      <b>   {1}</b>
+
+  cuaca:
+    name: "Cuaca"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Cuaca** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan informasi cuaca negara**
+              `{0}cuaca` (negara)</blockquote>
+      <b>   {1}</b>
+
+  dalle:
+    name: "Dalle"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Dalle**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking gambar deng Dalle** 
+              `{0}dalle` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  deepseek:
+    name: "Deepseek"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Deepseek**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Tanyakan ke AI Deepseek** 
+              `{0}deepseek` (pertanyaan)</blockquote>
+      <b>   {1}</b>
+
+  dmute:
+    name: "Dmute"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Dmute**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Tambahkan pengguna ke database dmute**
+              `{0}dmute` (username)
+          **Hapus pengguna dari database dmute**
+              `{0}undmute` (nomor)
+          **Lihat pengguna di database dmute**
+              `{0}getdmute`</blockquote>
+      <b>   {1}</b>
+
+  donghua:
+    name: "Donghua"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Donghua**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Dapatkan update berita Donghua**
+              `{0}donghua`</blockquote>
+      <b>   {1}</b>
+
+  download:
+    name: "Download"
+    category: "Pengunduh 📥"
+    help: |
+      <blockquote>Bantuan Perintah **Download**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Unduh media dari link**
+              `{0}dl` (url)
+
+          **Link yang didukung**:
+              - instagram
+              - pinterest
+              - twitter
+              - telegram
+              - tiktok
+              - spotify
+              - threads
+              - youtube</blockquote>
+      <b>   {1}</b>
+  
+  emoji:
+    name: "Emoji"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Emoji**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Atur emoji ping deng perintah ini**
+              `{0}setemoji ping` (emoji)
+          **Atur emoji uptime deng perintah ini**
+              `{0}setemoji uptime` (emoji)
+          **Atur emoji profil deng perintah ini**
+              `{0}setemoji profil` (emoji)
+          **Atur emoji robot deng perintah ini**
+              `{0}setemoji robot` (emoji)
+
+          **Atur emoji msg deng perintah ini**
+              `{0}setemoji msg` (emoji)
+          **Atur emoji warn deng perintah ini**
+              `{0}setemoji warn` (emoji)
+          **Atur emoji block deng perintah ini**
+              `{0}setemoji block` (emoji)
+          **Atur emoji gagal deng perintah ini**
+              `{0}setemoji gagal` (emoji)
+          
+          **Atur emoji sukses deng perintah ini**
+              `{0}setemoji sukses` (emoji)
+          **Atur emoji owner deng perintah ini**
+              `{0}setemoji owner` (emoji)
+          **Atur emoji klip deng perintah ini**
+              `{0}setemoji klip` (emoji)
+          **Atur emoji net deng perintah ini**
+              `{0}setemoji net` (emoji)
+
+          **Atur emoji up deng perintah ini**
+              `{0}setemoji up` (emoji)
+          **Atur emoji down deng perintah ini**
+              `{0}setemoji down` (emoji)
+          **Atur emoji speed deng perintah ini**
+              `{0}setemoji speed` (emoji)
+          **Atur emoji proses deng perintah ini**
+              `{0}setemoji proses` (emoji)
+          **Atur emoji status deng perintah ini**
+              `{0}setemoji status` (emoji)
+              
+          **Dapatkan ID emoji atau media**
+              `{0}id` (reply message)
+          **Lihat samua emoji yang diatur**
+              `{0}getemoji`
+          **Aktifkan emoji**
+              `{0}setemoji emoji on`
+          **Nonaktifkan emoji**
+              `{0}setemoji emoji off`
+          
+          
+      **Catatan**: Emoji status hanya kerja par pengguna premium.</blockquote>
+      <b>   {1}</b>
+
+  extras:
+    name: "Extras"
+    category: "Pengguna 👥"
+    help: |
+      <blockquote>Bantuan Perintah **Extras**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Keluar dari samua channel, kecuali Ose admin atau dalam blacklist leave**
+              `{0}leave channel`
+          **Keluar dari samua channel dan grup, kecuali Ose admin atau dalam blacklist leave**
+              `{0}leave global`
+          **Keluar dari samua grup kalo Ose dibisukan**
+              `{0}leave mute`
+          **Keluar dari samua grup, kecuali Ose admin atau dalam blacklist leave**
+              `{0}leave group`
+
+          **Keluar dari obrolan ini sekarang**
+              `{0}kickme`
+          **Cek di mana Ose dibisukan dari obrolan**
+              `{0}getmute`
+          **Gabung ke obrolan deng ID, URL, atau username**
+              `{0}join` (chatid)</blockquote>
+
+      <blockquote expandable>--**Perintah BL-Leave**--
+
+          **Tambahkan obrolan ke blacklist leave**
+              `{0}bl-leave` (chatid)
+          **Hapus obrolan dari blacklist leave**
+              `{0}unbl-leave` (chatid)
+          **Lihat samua obrolan di blacklist leave**
+              `{0}getbl-leave`
+          **Hapus samua obrolan di blacklist leave**
+          `{0}cleardb-leave`
+
+      **Catatan**: Par blacklist leave, ketika Ose pake perintah leave maka Ose seng akan keluar dari obrolan dalam blacklist leave.</blockquote>
+      <b>   {1}</b>
+
+  fake:
+    name: "Fake"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Fake**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Kirim fake typing ke obrolan, durasi default 3600 detik**
+              `{0}fake` (aksi) (durasi)</blockquote>
+      <b>   {1}</b>
+
+  fake-2:
+    name: "Fake-2"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Fake 2**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Pesan WhatsApp palsu**
+              `{0}wa` (reply message)
+          **Posting Instagram palsu**
+              `{0}ig` (reply message)
+          **Posting Twitter palsu**
+              `{0}tweet` (reply message)</blockquote>
+      <b>   {1}</b>
+
+  fonts:
+    name: "Fonts"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Fonts**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking teks jadi font keren**
+              `{0}font` (teks/reply teks)</blockquote>
+      <b>   {1}</b>
+
+  markdown:
+    name: "Markdown"
+    category: "Utilitas 🔧"
+    help: "<blockquote>**Par liat format markdown silakan klik tombol di bawah.**</blockquote>"
+
+  games:
+    name: "Games"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Games**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Kirim game catur inline ke obrolan**
+              `{0}catur`
+          **Kirim game random inline ke obrolan**
+              `{0}game`</blockquote>
+      <b>   {1}</b>
+
+  gemini:
+    name: "Gemini"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Gemini**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Tanyakan ke AI Gemini** 
+              `{0}gemini` (pertanyaan) 
+          **Tanyakan tentang gambar ke AI Gemini** 
+              `{0}gemini` (reply foto) (pertanyaan) 
+          **Tanyakan tentang video ke AI Gemini** 
+              `{0}gemini` (reply video) (pertanyaan)</blockquote>
+      <b>   {1}</b>
+
+  gempa:
+    name: "Gempa"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Gempa**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Cek informasi gempa hari ini**
+              `{0}gempa`</blockquote> 
+      <b>   {1}</b>
+
+  genai:
+    name: "Genai"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Genai**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking gambar cewek telanjang deng AI**
+              `{0}genai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  mail:
+    name: "Mail"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Temp Mail**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Biking email sementara**
+              `{0}mail gen`
+          **Dapatkan OTP abis generate email**
+              `{0}mail otp` (id)
+          **Lihat daftar email yang su dibuat**
+              `{0}mail list`</blockquote>
+      <b>   {1}</b>
+
+  global:
+    name: "Global"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **Global**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Global ban pengguna dari samua grup Ose sebagai admin**
+              `{0}gban` (username)
+          **Batalkan global ban pengguna**
+              `{0}ungban` (username)
+          **Lihat daftar pengguna yang di-gban**
+              `{0}gbanlist`</blockquote>
+          
+      <blockquote expandable>--**Perintah Gmute**--
+
+          **Global mute pengguna dari samua grup Ose sebagai admin**
+              `{0}gmute` (username)
+          **Batalkan global mute pengguna**
+              `{0}ungmute` (username)
+          **Lihat daftar pengguna yang di-gmute**
+              `{0}gmutelist`</blockquote>
+
+      <blockquote expandable>--**Perintah Laeng**--
+
+          **Kick pengguna dari samua grup Ose sebagai admin**
+              `{0}kickall` (username)</blockquote>
+      <b>   {1}</b>
+
+  graph:
+    name: "Graph"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Graph**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Upload teks atau media ke telegraph dan dapatkan URL**
+              `{0}tg` (reply teks/reply media)</blockquote>
+      <b>   {1}</b>
+
+  logs:
+    name: "Logs"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Logs**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Atur gruplog Ose, kalo diaktifkan, Ose akan biking gruplog dan terima pesan dari bot
+          par pesan pribadi masuk atau tag di grup**
+              `{0}logs` (on/off)
+
+          **Aktifkan/nonaktifkan mode topik di logs**
+              `{0}logs topic` (on/off)</blockquote>
+      <b>   {1}</b>
+
+  help:
+    name: "Help"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Help**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+
+          **Atur media inline help**
+              `{0}help picture`
+
+          **Nonaktifkan media inline help**
+              `{0}help disable`
+
+          **Lihat samua plugin**
+              `{0}help`</blockquote>
+
+      <b>   {1}</b>
+  
+  ignore:
+    name: "Ignore"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Ignore**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Nonaktifkan plugin kalo mau**
+          `{0}ignore` (nama plugin)
+        **Aktifkan plugin kalo mau**
+          `{0}reignore` (nama plugin)
+        **Lihat plugin yang dinonaktifkan**
+          `{0}ignored`</blockquote>
+          
+      <blockquote expandable>--**Perintah Sudo**--
+        **Nonaktifkan plugin par pengguna sudo**
+          `{0}ignore sudo` (nama plugin)
+        **Aktifkan plugin par pengguna sudo**
+          `{0}reignore sudo` (nama plugin)
+        **Lihat plugin yang dinonaktifkan par pengguna sudo**
+          `{0}ignored sudo`</blockquote>
+      <b>   {1}</b>
+  
+  image:
+    name: "Image"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Image**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Hapus latar belakang dari gambar**
+          `{0}rbg` (reply image)</blockquote>
+      
+      <blockquote expandable>--**Perintah Laeng**--
+        **Coba sendiri**
+          `{0}grayscale` (reply image)
+          `{0}sepia` (reply image)
+          `{0}invert` (reply image)
+          `{0}blur` (reply image)
+          `{0}sharpen` (reply image)
+          `{0}deepfry` (reply image)
+          `{0}hell` (reply image)</blockquote>
+      
+      <blockquote expandable>--**Perintah Pencarian**--
+        **Dapatkan gambar wallpaper keren**
+          `{0}wall`
+        **Dapatkan gambar anime cantik**
+          `{0}waifu`
+        **Dapatkan gambar deng perintah Ose**
+          `{0}pic` (prompt)
+        **Dapatkan gif deng perintah Ose**
+          `{0}gif` (prompt)</blockquote>
+      <b>   {1}</b>
+  
+  img2text:
+    name: "Img2text"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Img2 Text**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan prompt par biking gambar dari gambar yang dibalas**
+          `{0}img2text` (reply to image)</blockquote>
+      <b>   {1}</b>
+  
+  info:
+    name: "Info"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Info**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan informasi tentang pengguna**
+          `{0}info` (username/reply user)
+        **Dapatkan statistik akun Ose**
+          `{0}mestats`</blockquote>
+      <b>   {1}</b>
+  
+  inline:
+    name: "Inline"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Inline**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Buka help**
+          `@{0} help`
+        **Buka kalkulator**
+          `@{0} calc`
+        **Pencarian Google inline**
+          `@{0} google (kata kunci)`
+        **Pencarian LK21 inline**
+          `@{0} lk21 (kata kunci)`
+        **Pencarian Youtube inline**
+          `@{0} yt (kata kunci)`
+        **Pencarian Tiktok inline**
+          `@{0} tt (kata kunci)`
+        **Pencarian Pinterest inline**
+          `@{0} pint (kata kunci)`
+        **Pencarian Spotify inline**
+          `@{0} spot (kata kunci)`</blockquote>
+      <b>   {1}</b>
+  
+  invite:
+    name: "Invite"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Invite**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Undang pengguna ke obrolan**
+          `{0}invite` (username) atau (username1, username2)
+        **Undang samua pengguna dari grup laeng**
+          `{0}inviteall` (usernamegc)</blockquote>
+      <b>   {1}</b>
+  
+  kbbi:
+    name: "Kbbi"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Kbbi**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Cari kata dari KBBI**
+          `{0}kbbi` (teks/reply teks)</blockquote>
+      <b>   {1}</b>
+  
+  wapak:
+    name: "Wapak"
+    category: "Agama 📚"
+    help: |
+      <blockquote>Bantuan Perintah **Wapak**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Cek wapak seseorang**
+          `{0}wapak` (reply user/username)</blockquote>
+      <b>   {1}</b>
+  
+  locks:
+    name: "Locks"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **Locks**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Lihat tipe lock yang tersedia**
+          `{0}locktypes`
+        **Lihat izin dari obrolan**
+          `{0}locks`
+        **Kunci beberapa izin di obrolan**
+          `{0}lock` (tipe)
+        **Buka kunci beberapa izin di obrolan**
+          `{0}unlock` (tipe)</blockquote>
+      <b>   {1}</b>
+
+  maker:
+    name: "Maker"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Maker**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Biking efek par foto**
+          `{0}maker` (perintah) (reply photo)
+        **Perintah yang tersedia:**
+        - `sertifikat`</blockquote>
+      <b>   {1}</b>
+
+  maps:
+    name: "Maps"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **Maps**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan rute par lokasi** 
+          `{0}maps` (alamat) </blockquote>
+      <b>   {1}</b>
+
+  memify:
+    name: "Memify"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Memifiy**</blockquote> 
+      <blockquote expandable>--**Perintah Dasar**--
+        **Tambahkan teks di atas stiker**
+          `{0}mmf text` (reply sticker)
+        **Tambahkan teks di bawah stiker**
+          `{0}mmf ;text` (reply sticker)</blockquote>
+      <b>   {1}</b>
+
+  metaai:
+    name: "MetaAi"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **MetaAi**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Tanyakan ke AI MetaAi** 
+          `{0}metaai` (pertanyaan) 
+        **Tanyakan tentang gambar ke AI MetaAi** 
+          `{0}metaai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  news:
+    name: "News"
+    category: "Pencarian 🔍"
+    help: |
+      <blockquote>Bantuan Perintah **News**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan berita dari CNN Indonesia**
+          `{0}news`</blockquote>
+      <b>   {1}</b>
+
+  notes:
+    name: "Notes"
+    category: "Pengguna 👥"
+    help: |
+      <blockquote>Bantuan Perintah **Notes**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Simpan pesan deng perintah ini**
+          `{0}save` (nama catatan) (reply message)
+        **Dapatkan pesan yang disimpan**
+          `{0}get` (nama catatan)
+        **Lihat samua catatan yang disimpan**
+          `{0}notes`
+        **Hapus satu atau beberapa catatan**
+          `{0}clear` (nama catatan) atau (nama1, nama2, nama3)
+        **Hapus samua catatan yang disimpan**
+          `{0}clear all`</blockquote>
+      <b>   {1}</b>
+
+  ocr:
+    name: "Ocr"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Ocr**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan teks dari gambar**
+          `{0}ocr` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  pantun:
+    name: "Pantun"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Pantun**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Biking pantun deng tema**
+          `{0}pantun percintaan` 
+          `{0}pantun bijak`
+          `{0}pantun masa depan`
+          `{0}pantun motivasi`
+          `{0}pantun jenaka`
+          `{0}pantun nasihat`
+          `{0}pantun agama`
+          `{0}pantun random`</blockquote>
+        
+      <blockquote expandable>--**Perintah Tebakan**--
+        **Biking tebakan deng tema**
+          `{0}tebakan percintaan` 
+          `{0}tebakan bijak`
+          `{0}tebakan masa depan`
+          `{0}tebakan motivasi`
+          `{0}tebakan jenaka`
+          `{0}tebakan nasihat`
+          `{0}tebakan agama`
+          `{0}tebakan random`</blockquote>
+        
+      <blockquote expandable>--**Perintah Lelucon**--
+        **Biking lelucon deng tema**
+          `{0}lelucon percintaan` 
+          `{0}lelucon bijak`
+          `{0}lelucon masa depan`
+          `{0}lelucon motivasi`
+          `{0}lelucon jenaka`
+          `{0}lelucon nasihat`
+          `{0}lelucon agama`
+          `{0}lelucon random`</blockquote>
+        
+      <blockquote expandable>--**Perintah Quotes**--
+        **Biking quotes deng tema**
+          `{0}quotes percintaan` 
+          `{0}quotes bijak`
+          `{0}quotes masa depan`
+          `{0}quotes motivasi`
+          `{0}quotes jenaka`
+          `{0}quotes nasihat`
+          `{0}quotes agama`
+          `{0}quotes random`</blockquote>
+        
+      <blockquote expandable>--**Perintah Puisi**--
+        **Biking puisi deng tema**
+          `{0}puisi percintaan` 
+          `{0}puisi bijak`
+          `{0}puisi masa depan`
+          `{0}puisi motivasi`
+          `{0}puisi jenaka`
+          `{0}puisi nasihat`
+          `{0}puisi agama`
+          `{0}puisi random`</blockquote>
+      <b>   {1}</b>
+  
+  pastebin:
+    name: "Pastebin"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Pastebin** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Posting teks ke pastebin**
+          `{0}paste` (reply teks/dokumen)</blockquote>
+      <b>   {1}</b>
+
+  pmpermit:
+    name: "PMPermit"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **PMPermit** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Aktifkan pmpermit**
+          `{0}pmpermit set on`
+        **Nonaktifkan pmpermit**
+          `{0}pmpermit set off`
+        **Atur media par pmpermit, bisa foto atau video**
+          `{0}pmpermit media` (reply media)
+        **Ubah teks kustom par pesan pmpermit**
+          `{0}pmpermit teks` (teks/reply teks)
+        **Atur peringatan pmpermit par pesan masuk**
+          `{0}pmpermit warn` (angka) atau 10
+        **Nonaktifkan tombol inline**
+          `{0}pmpermit inline` (off) atau (on) par mengaktifkan
+        **Dapatkan status, teks, warn, dan media dari pmpermit**
+          `{0}pmpermit get` (query)</blockquote>
+
+      <blockquote expandable>--**Perintah Settings**--
+        **Izinkan pesan pengguna**
+          `{0}ok`
+        **Tolak pesan pengguna**
+          `{0}no`
+        **Aktifkan auto approve**
+          `{0}pmpermit auto ok on`
+        **Nonaktifkan auto approve**
+          `{0}pmpermit auto ok off`
+        **Hapus pengguna dari database approved**
+          `{0}pmpermit disapproved @username`
+        **Hapus samua pengguna dari database approved**
+          `{0}pmpermit disapproved all`</blockquote>
+        
+      <blockquote expandable>--**Contoh**--
+        `{0}pmpermit get status`
+        `{0}pmpermit get teks`
+        `{0}pmpermit get warn`
+        `{0}pmpermit get approved`
+        `{0}pmpermit get media`</blockquote>
+      <b>   {1}</b>
+
+  prefix:
+    name: "Prefix"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Prefix**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Atur handler atau trigger par userbot Ose**
+          `{0}setprefix` (trigger/simbol)</blockquote>
+      <b>   {1}</b>
+
+  primbon:
+    name: "Primbon"
+    category: "Agama 📚"
+    help: |
+      <blockquote>Bantuan Perintah **Primbon**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Cari primbon par arti nama**
+          `{0}artinama` (pertanyaan)
+        **Cari primbon par tafsir mimpi**
+          `{0}artimimpi` (pertanyaan)
+        **Cari primbon par zodiak**
+          `{0}zodiak` (kata kunci)</blockquote>
+      <b>   {1}</b>
+
+  profile:
+    name: "Profile"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Profile** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Lihat daftar admin grup Ose**
+          `{0}adminlist`
+        **Dapatkan statistik akun Ose, kayak jumlah grup, channel, bot, pesan pribadi**
+          `{0}mestats`
+        **Blokir pengguna kalo mau**
+          `{0}block` (username/reply user)
+        **Buka blokir pengguna**
+          `{0}unblock` (username/reply user)</blockquote>
+
+      <blockquote expandable>--**Perintah Profile**--
+        **Atur username baru par akun Ose**
+          `{0}setuname` (teks/reply teks)
+        **Hapus username dari akun Ose**
+          `{0}remuname`
+        **Ubah bio akun Ose**
+          `{0}setbio` (teks/reply teks)
+        **Atur nama baru par akun Ose**
+          `{0}setname` (teks/reply teks)
+        **Atur foto profil baru par akun Ose**
+          `{0}setpp` (reply media)</blockquote>
+      <b>   {1}</b>
+
+  qrcode:
+    name: "Qrcode"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Qr-Code** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Biking gambar qrcode dari teks**
+          `{0}qr gen` (kode)
+        **Dapatkan teks dari gambar qr**
+          `{0}qr read` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  quote:
+    name: "Quote"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Quote**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Biking quote dari pesan deng warna random**
+          `{0}q` (reply message)
+        **Biking quote dari pesan deng warna kustom**
+          `{0}q pink` (reply message)
+        **Biking quote palsu deng user**
+          `{0}q @navyfavbot` (reply message)
+        **Biking quote palsu deng user, reply, dan warna kustom**
+          `{0}q @navyfavbot pink -r` (reply message)</blockquote>
+
+      <blockquote expandable>--**Perintah Tambahan**--
+        **Biking quote teks deng reply**
+          `{0}q -r` (reply message)
+        **Biking quote teks deng reply dan warna kustom**
+          `{0}q -r pink` (reply message)
+        **Biking lebih banyak quote teks**
+          `{0}q 5 ` (reply message)
+        **Biking lebih banyak quote teks deng warna kustom**
+          `{0}q 5 pink` (reply message)
+        **Dapatkan warna yang didukung par quote**
+          `{0}qcolor`</blockquote>
+
+      <blockquote expandable>--**Perintah Laeng**--
+        **Biking quote kustom**
+          `{0}mq`
+        **Biking quote iPhone palsu**
+          `{0}iqc`</blockquote>
+      <b>   {1}</b>
+  
+  quran:
+    name: "Qur'an"
+    category: "Agama 📚"
+    help: |
+      <blockquote>Bantuan Perintah **Qur'an**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan informasi surah, kayak audio, qori, tempat dan kisah surah**
+          `{0}surat` (nama)
+        **Lihat samua nama surah**
+          `{0}listsurah`</blockquote>
+      <b>   {1}</b>
+
+  reaction:
+    name: "Reaction"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **Reaction** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Beri reaksi ke obrolan deng emoji kustom atau random**
+          `{0}react` (chatid) (emoji/random)
+        **Beri banyak reaksi ke 1 pesan deng userbot aktif**
+          `{0}react2` (reply message) (emoji/random)
+        **Hentikan task reaction deng taskid**
+          `{0}cancel` (taskid)
+          </blockquote>
+      <b>   {1}</b>
+
+  record:
+    name: "Record"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Record**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Mulai rekaman**
+          `{0}record start` (nama)
+        **Hentikan rekaman**
+          `{0}record stop`
+        **Daftar rekaman**
+          `{0}record list`
+        **Status rekaman**
+          `{0}record status`</blockquote>
+      <b>   {1}</b>
+
+  remini:
+    name: "Remini"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Remini HD**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Tingkatkan kualitas gambar jadi HD** 
+          `{0}remini` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  history:
+    name: "History"
+    category: "Pengguna 👥"
+    help: |
+      <blockquote>Bantuan Perintah **History** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan riwayat nama dari pengguna yang diinginkan**
+          `{0}sg` (userid/username)</blockquote>
+      <b>   {1}</b>
+
+  saweria:
+    name: "Saweria"
+    category: "Pembayaran 💳"
+    help: |
+      <blockquote>Bantuan Perintah **Saweria** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Login ke Saweria deng perintah ini**
+          `{0}saweria login` (reply message deng email dan username)
+        **Biking pembayaran baru deng jumlah**
+          `{0}saweria qris` (5000 beli kopi)
+      **Catatan**: par pake fitur ini, login dolo.</blockquote>
+      <b>   {1}</b>
+
+  settings:
+    name: "Settings"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Settings**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Atur teks kustom par ping**
+          `{0}set_text ping` (teks/reply teks)
+        **Atur teks kustom par uptime**
+          `{0}set_text uptime` (teks/reply teks)
+        **Atur teks kustom par owner**
+          `{0}set_text owner` (teks/reply teks)
+          
+        **Atur teks kustom par ubot**
+          `{0}set_text ubot` (teks/reply teks)
+        **Atur teks kustom par sukses gcast**
+          `{0}set_text sukses` (teks/reply teks)
+        **Atur teks kustom par proses**
+          `{0}set_text proses` (teks/reply teks)
+        **Atur teks kustom par inline help**
+          `{0}set_text help` (teks/reply teks)
+
+      **Catatan:** Pake `{0}ping` par cek perubahan dan `{0}help`</blockquote>
+      <b>   {1}</b>
+
+  spam:
+    name: "Spam"
+    category: "Otomatisasi 📡"
+    help: |
+      <blockquote>Bantuan Perintah **Spam**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Kirim spam deng delay**
+          `{0}dspam` (reply message) (jumlah) (delay)
+        **Kirim spam tanpa delay**
+          `{0}spam` (reply message) (jumlah)
+        **Batalkan task spam**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  spambot:
+    name: "Spambot"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Spambot**</blockquote> 
+      <blockquote expandable>--**Perintah Dasar**--
+        **Cek status akun dari limit @spambot**
+          `{0}limit`</blockquote>
+      <b>   {1}</b>
+
+  starnest:
+    name: "Starnest"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Starnest**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Biking gambar pake Starnest** 
+          `{0}starnest` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  sticker:
+    name: "Sticker"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Sticker**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Tambahkan stiker ke pack Ose**
+          `{0}kang` (reply sticker)
+        **Tambahkan pack ke pack baru Ose**
+          `{0}addpack` (reply sticker)
+        **Hapus stiker dari pack Ose**
+          `{0}unkang` (reply sticker)</blockquote>
+      <b>   {1}</b>
+
+  story:
+    name: "Story"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Story**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Posting media ke story Telegram** 
+          `{0}story post` (reply media)
+        **Dapatkan samua story di akun Ose**
+          `{0}story cek`
+        **Hapus story deng perintah ini**
+          `{0}story del` (story id)
+        **Salin story dari pengguna ke story Ose**
+          `{0}story copy` (link story)
+        **Ambil story dari pengguna**
+          `{0}story get` (link story)</blockquote>
+      <b>   {1}</b>
+
+  music:
+    name: "Music"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Music**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Pake `v` par putar video**
+          `{0}play` (judul) atau playlist par putar playlist
+          `{0}vplay` (judul)
+        **Lanjutkan pemutaran**
+          `{0}resume`
+        **Jeda pemutaran**
+          `{0}pause`
+        **Lewati pemutaran**
+          `{0}skip`
+        **Hentikan pemutaran**
+          `{0}end`</blockquote>
+          
+      <blockquote expandable>--**Perintah Channel**--
+        **Putar di channel, pake `v` par video**
+          `{0}cplay` (judul) 
+          `{0}cvplay` judul
+        **Lanjutkan pemutaran channel**
+          `{0}cresume`
+        **Jeda pemutaran channel**
+          `{0}cpause`
+        **Lewati pemutaran channel**
+          `{0}cskip`
+        **Hentikan pemutaran channel**
+          `{0}cend`
+        **Hubungkan channel ke obrolan**
+          `{0}channelplay linked`
+        **Nonaktifkan koneksi channel**
+          `{0}channelplay disable`
+        **Cek koneksi playback channel**
+          `{0}channelplay status`</blockquote>
+        
+      <blockquote expandable>--**Perintah Laeng**--
+        **Atur volume pemutaran, lalu coba keluar dan gabung kembali**
+          `{0}volume` (1-200)
+        **Dapatkan playlist yang sedang diputar**
+          `{0}playlist`</blockquote>
+      <b>   {1}</b>
+  
+  sudoers:
+    name: "Sudoers"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Sudoers**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Tambahkan pengguna sebagai sudo user**
+          `{0}addsudo` (username/reply user)
+        **Hapus pengguna dari sudo user**
+          `{0}delsudo` (username/reply user)
+        **Dapatkan samua sudo user**
+          `{0}sudolist`
+        **Hapus samua pengguna dari sudo user**
+          `{0}delsudo all`</blockquote>
+      <b>    {1}</b>
+
+  tagall:
+    name: "Tagall"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **Tagall**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Tag samua anggota dari obrolan**
+          `{0}tagall` (teks/reply teks)
+        **Tag hanya admin dari obrolan**
+          `@admins` (teks/reply teks)
+        **Hentikan task tag**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  textgen:
+    name: "Textgen"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Bantuan Perintah **Text Generator**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan bantuan prompt par biking gambar AI deng hasil maksimal**
+          `{0}textgen`</blockquote>
+      <b>   {1}</b>
+
+  tiny:
+    name: "Tiny"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Tiny**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Perkecil ukuran stiker**
+          `{0}tiny` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  toxic:
+    name: "Toxic"
+    category: "Hiburan 🎮"
+    help: |
+      <blockquote>Bantuan Perintah **Toxic**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Par toxic ke orang**
+          **`{0}ngentot` | `{0}hina` 
+          `{0}ngatain` | `{0}ngaca` 
+          `{0}goblok` | `{0}alay` 
+          `{0}yatim` | `{0}kontol`**</blockquote>
+
+      <blockquote expandable>--**Perintah Laeng**-- 
+        **Pake alfabet par toxic**
+          **`{0}a` | `{0}e` | `{0}i` | `{0}m` | `{0}r` | `{0}v`
+          `{0}b` | `{0}f` | `{0}j` | `{0}n` | `{0}s` | `{0}w`
+          `{0}c` | `{0}g` | `{0}k` | `{0}o` | `{0}t` | `{0}x`
+          `{0}d` | `{0}h` | `{0}l` | `{0}p` | `{0}u` | `{0}z`**</blockquote>
+      <b>   {1}</b>
+
+  translate:
+    name: "Translate"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Translate**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Terjemahkan pesan ke bahasa laeng**
+          `{0}tr` (teks/reply teks)
+        **Atur bahasa default par terjemahan**
+          `{0}setlang` (kode bahasa)
+        **Lihat daftar kode bahasa negara**
+          `{0}lang`</blockquote>
+      <b>   {1}</b>
+
+  vctools:
+    name: "Vctools"
+    category: "Obrolan 💬"
+    help: |
+      <blockquote>Bantuan Perintah **VcTools**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Mulai voice chat grup/channel**
+          `{0}startvc` 
+        **Hentikan voice chat grup/channel**
+          `{0}stopvc`
+        **Gabung voice chat grup/channel**
+          `{0}joinvc` (chatid)
+        **Keluar voice chat grup/channel**
+          `{0}leavevc` (chatid)</blockquote>
+
+      <blockquote expandable>--**Perintah Laeng**--
+        **Cek pendengar di voice chat**
+          `{0}listeners`
+        **Edit judul voice chat grup**
+          `{0}vctitle` (judul)</blockquote>
+      <b>   {1}</b>
+
+  video:
+    name: "Video"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Maker**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Bagi video jadi beberapa bagian**
+          `{0}vidsplit` (durasi detik) (reply video)
+        
+        **Biking teks jadi stiker**
+          `{0}vidstick` (teks atas;teks bawah)
+
+        **Ubah video jadi gif**
+          `{0}vidgif`
+        
+        **Tambahkan teks ke video**
+          `{0}vidtext` (teks atas;teks bawah) (reply video)
+
+        **Potong video dari awal sampe akhir**
+          `{0}vidtrim` (waktu mulai;waktu akhir) (reply video)
+        
+        **Ubah kecepatan video**
+          `{0}vidspeed` (kecepatan)</blockquote>
+      <b>   {1}</b>
+
+  voice:
+    name: "Voice"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Voice**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Ubah teks jadi suara**
+          `{0}tts` (teks/reply teks)
+        **Ubah suara jadi teks**
+          `{0}stt` (reply audio)
+        **Ekstrak instrumen dari media**
+          `{0}vremover` (reply audio)</blockquote>
+      <b>   {1}</b>
+
+  webdl:
+    name: "Webdl"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Webdl**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan kode HTML dari URL**
+          `{0}webdl` (url)</blockquote>
+      <b>   {1}</b>
+
+  webshot:
+    name: "Webshot"
+    category: "Utilitas 🔧"
+    help: |
+      <blockquote>Bantuan Perintah **Webshot** </blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Dapatkan screenshot web dari URL**
+          `{0}webss` (perangkat) (url)
+        **Daftar perangkat**
+          `hp`
+          `web`
+          `tablet`</blockquote>
+      <b>   {1}</b>
+
+  writer:
+    name: "Writer"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Bantuan Perintah **Writer**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Biking pesan tertulis**
+          `{0}write` (reply message)</blockquote>
+      <b>   {1}</b>
+  
+  language:
+    name: "Bahasa"
+    category: "Sistem ⚙️"
+    help: |
+      <blockquote>Bantuan Perintah **Bahasa**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Atur bahasa userbot**
+          `{0}ublang`</blockquote>
+      <b>   {1}</b>
+
+  vip:
+    name: "Vip"
+    category: "Pembayaran 💳"
+    help: |
+      <blockquote>Bantuan Perintah **Vip**</blockquote>
+      <blockquote expandable>--**Perintah Dasar**--
+        **Biking payment vip**
+          `{0}getvip` (chat_id) (harga)
+        **Cek member vip**
+          `{0}cekmemvip` (username) (chat_id)
+
+        **Catatan:**
+        Par pake fitur ini, login ke saweria dolo.</blockquote>
+      <b>   {1}</b>
+
+vip_valid: |
+  {0}**Format salah!**
+
+  **Pake format:** `{1} chat_id harga`
+  **Contoh:** `{1} -100398394983 15000`
+
+  **Kalo channel lebih dari 1 pake pemisah** `,`
+  **Contoh:** `{1} -100398394983,-100123456789 15000`
+
+  **Catatan:**
+  • Pastikan ose su jadi admin di channel/grup VIP
+  • Harga berlaku par samua channel
+  • Pisahkan chat_id deng koma tanpa spasi
+
+vip_ch_notvalid: "{0}**Channel berikut seng valid:**\n{1}"
+vip_notvalid_all: "{0}**Seng ada channel yang valid par buatkan link pembayaran!**"
+vip_cekmem_valid: |
+  {0}**Format salah!**
+
+  **Pake:**
+  • `{1} (balas pesan) chat_id_vip`
+  • `{1} user_id/username chat_id_vip`
+
+  **Contoh:**
+  • `{1} -100123456789` (balas pesan pengguna)
+  • `{1} 123456789 -100123456789`
+  • `{1} @username -100123456789`
+uservip_ischannel: |
+  {0}**Pengguna adalah member VIP!**
+
+  **User:** {1}
+  **Channel:** {2}
+  **Status:** Aktif sebagai VIP
+
+  **Hak Akses:**
+  • Berlangganan VIP
+  • Masih ada di channel"
+
+vipmem_getlink: |
+  {0}**User adalah VIP tapi su keluar!**
+
+  **User:** {1}
+  **Channel:** {2}
+  **Status:** Terdaftar VIP, su keluar dari channel
+
+  **{3} Link Invite Baru:**
+  `{4}`
+
+  **{5}Catatan:**
+  • Link cuma bisa dipake 1 kali
+  • Kasih link ini par user
+  • Link dibuat khusus par user ini
+
+vipmem_notmem: |
+  {0}**Pengguna bukang member VIP!**
+
+  **User:** {1}
+  **Channel:** {2}
+  **Status:** Seng terdaftar sebagai VIP"
+inline_vip: 
+  msg_pay: |
+      **💳 PEMBAYARAN VIP**
+          
+      **💰 Jumlah:** {0}
+      **• {1}**
+      
+      **📋 Detail Channel:**
+
+  msg_detail: |
+
+      **📊 Info Transaksi:**
+      • **ID Transaksi:** `{0}`
+      • **Waktu:** {1}
+      • **Batas Waktu:** {2} ({3})
+      
+      **📱 Cara Bayar:**
+      1. Scan QRIS di atas
+      2. Bayar sesuai nominal
+      3. Tunggu konfirmasi otomatis
+      
+      ✅ Pembayaran akan diverifikasi secara otomatis.
+      "**Makasih su pake katong pung layanan!** 🙏
+  msg_timeout: |
+      {0} **Waktu pembayaran abis**
+
+      Transaksi `{1}` su batal.
+      Silakan bikin transaksi baru kalo mau lanjut.
+  msg_sukses: |
+      **✅ PEMBAYARAN BERHASIL**
+
+      **📦 {0}**
+      **💰 Jumlah:** {1}
+      **📝 ID Transaksi:** `{2}`
+      **⏰ Waktu:** {3}
+
+      **🔗 Link VIP Ose:**
+  
+  msg_sukses2: |
+
+      **📌 Petunjuk:**
+      1. Klik link di atas par gabung
+      2. Link cuma bisa dipake 1 kali
+      **Makasih su langganan VIP!** 🎉"
+
+web_title_docs: "Dokumentasi"
+web_title_features: "Pengaturan Fitur"
+web_title_langs: "Bahasa"
+web_btn_back: "⬅️ Bale"
+web_loading: "Sabar brok..."
+web_nav_docs: "Docs"
+web_nav_feat: "Fitur"
+web_nav_lang: "Bahasa"
+web_feat_note: "Par autobc deng autofw silahkan tambah pesan atau link dolo sesuai deng bantuan perintah.<br><br>Par Grup Log kalo sebelumnya seng pernah kasih idup Logs maka aktifkan langsung lewat perintah ditelegram."
+web_feat_gruplog_warn: "Aktifkan Gruplog via perintah .logs on di Telegram!"
+web_nav_buy: "Beli"
+policy_trial: |
+  <blockquote expandable>
+  🎟️ **Trial Gratis Userbot**
+
+  🔹 Trial ini dibuat khusus buat kamu yang mau coba fitur-fitur userbot kita.
+  ⏰ **Masa aktif: 12 jam**
+  Lapa cuma 12 jam?
+  ➡️ So **cegah penyalahgunaan & maling akun**, trial dibatasi biar tetap aman.
+
+  ⚠️ **Peringatan:**
+  Kita **seng tanggung jawab** kalo akunmu kena limit atau banned dari Telegram pas pake trial ini.
+  Pake dengan hati-hati ⚡
+
+  Kamu mau lanjut trial ini?
+  </blockquote>

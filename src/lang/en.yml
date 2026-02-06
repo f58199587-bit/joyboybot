@@ -1,0 +1,3308 @@
+name: 🇺🇸 English
+natively: English
+
+authors:
+  - kenapasinan
+  - kynandevs
+
+# other
+valid_user: "{0}<b>You need to specify a user (either by reply or username/ID)!</b>"
+need_meet: "{0}<b>You need meet before interact!!</b>"
+go_heal: "{0}<b>Go to the heal now!</b>"
+user_is_dev: "{0}<b>User: {1}|{2} is a developer!!</b>"
+error: "{0}<b>An error occurred: {1}</b>"
+cberror: "{0}An error occurred: {1}"
+cbmediacaption_tolong: "Crop media help and set again!!"
+cbalert_text_tolong: "Alert text is too long, please keep it under 200 characters."
+cbmessage_not_found: "Message not found"
+reply_needed: "{0}<b>You need to reply to a message!</b>"
+reply_format_button: "{0}<b>Please reply to a message with the correct button format!</b>\n\nExample:\nText Here `[Button 1|https://example.com] [Button 2|https://example2.com]`"
+reply_member: "{0}<b>You need to reply to a member!</b>"
+only_admins: "{0}<b>This command is for admins only!</b>"
+only_private: "{0}<b>This command can only be used in private chats!</b>"
+only_groups: "{0}<b>This command can only be used in groups!</b>"
+only_seller: "{0}<b>This command is for sellers only!</b>"
+floodwait: "{0}<b>FloodWait waiting for `{1}` seconds!</b>"
+cbfloodwait: "{0}FloodWait waiting for `{1}` seconds!"
+is_member: "{0}<b>User is already a member!</b>"
+valid_command: "{0}<b>Please provide a valid command!</b>"
+reply_media: "{0}<b>You need to reply to a media message foto or video!</b>"
+reply_photo: "{0}<b>You need to reply to a photo message!</b>"
+reply_video: "{0}<b>You need to reply to a video message!</b>"
+reply_audio: "{0}<b>You need to reply to a audio message!</b>"
+reply_stickers: "{0}<b>You need to reply to a stickers message!</b>"
+reply_stick_pack: "{0} **Reply to a sticker to addpack**"
+reply_qrcode: "{0}<b>You need to reply to a qrcode photo!</b>"
+reply_document: "{0}<b>Please reply to document!!</b>"
+reply_text: "{0}<b>Please reply to message text or message caption</b>"
+reply_sticker_animated: "{0}<b>Please reply to message sticker animated or sticker video</b>"
+reply_db: "{0}<b>Please reply to file endswith .db or reply to backup zip.</b>"
+upload_by: "{0}<b>Uploaded by:</b> {1}"
+cannot_send_media: "{0}<b>Sending media is disabled in this chat!</b>"
+active: "{0}<b>Activated</b>"
+deactive: "{0}<b>Deactivated</b>"
+chat_not_forum: "{0}<b>This chat is not a forum!</b>"
+give_seconds: "{0}<b>Please provide the number of seconds!</b>"
+on_off: "{0}<b>Please provide 'on' or 'off'!</b>"
+give_prompt: "{0}<b>Please provide the prompt text!</b>"
+error_status: "{0}<b>Error status: {1}</b>"
+ai_ask_with: "**<u>{0}</u>**\n<b>Question:</b>\n<blockquote>{1}</blockquote>\n\n**Type `stopped ask` to end the conversation.**"
+ai_ask_with_2: "<b><u>{0}</u></b>\n<b>Question:\n<blockquote>{1}</blockquote>\n\nAnswer:\n</b>{2}\n\n**Type `stopped ask` to end the conversation.**"
+conversation_ended: "**Conversation ended.**"
+conversation_timeout: "**Session timeout!**\nThe conversation was terminated because it reached the 5 minute time limit.\n\nUse the command again to start a new conversation."
+running_tasks: "{0}<i>Task {1} running #<code>{2}</code>\nType <code>{3}cancel {2}</code> to cancel tasks!</i>"
+proses_msg: "{0}<b>Processing your request, please wait...</b>"
+cbproses_msg: "{0}Processing your request, please wait..."
+provide_cancel_tasks: "{0}**Please provide a tasks ID to cancel.\nType `{1}tasks` to view list tasks running.**"
+no_active_tasks: "{0}<b>No active tasks found with ID {1}!</b>"
+ended_task: "{0}<b>Ended task: #`{1}`</b>"
+chat_must_integer: "{0}<b>Chat ID must be an integer!</b>"
+max_characters: "{0}<b>Maximum characters is 4096 and no more!</b>"
+unsupported_type: "{0}<b>Unsupported file type!</b>"
+tasks_timeout: "{0}<b>Task timeout reached for ID {1}!</b>"
+profile_updated: "{0}<b>Profile updated successfully!</b>"
+sukses_join_group: "{0}<b>Successfully joined the private group</b>"
+sukses_join_group_batch: "{0}<b>Join Process Complete<b>\n\nJoined Successfully: {1}\n\nAlready Joined: {2}\n\nFailed: {3}"
+no_link_found: "{0}**No links found!**"
+join_progres: "{0}<b>Try joining the group {1}/{2}...\nLink: `{3}`</b>"
+sending_media: "{0}<b>Sending {1}...</b>"
+media_to_text: "{0}<b>Media:</b> <a href='{1}'>click here</a>\n<b>Result:</b> `{2}`"
+sticker_webp_only: "{0}<b>Please reply to sticker non-animated and not sticker video.</b>"
+valid_mmf: "{0}<b>Please usage command: `{1} text top;text bottom`</b>"
+result_text: "{0}<b>Result:</b>\n\n<code>{1}</code>"
+quotly_color: "{0}<b>List color for quotly:</b>"
+max_quotly_msg: "{0}<b>Max 10 messages</b>"
+empty_text: "{0}<b>Text cannot be empty</b>"
+give_lang: "{0}<b>Please language code, Example: `{1} en`</b>"
+langs_setto: "{0}<b>Successfully changed translate language to: {1}-{2}</b>"
+limit_audio: "{0}<b>Audio size is too large! The maximum media size limit is {1}.</b>"
+limit_video: "{0}<b>Video size is too large! The maximum media size limit is {1}.</b>"
+limit_duration_audio: "{0}<b>Audio duration is too long! The maximum media duration limit is 3 hours.</b>"
+file: "File"
+give_url: "{0}<b>Please give me valid web url.</b>"
+give_url_telegram: "{0}<b>Please give me valid telegram link</b>"
+error_tgs: "{0}<b>Error, please try another sticker.</b>"
+download_msg: "{0}<b>Please wait try to download {1}...</b>"
+no_task_running: "{0}**No task running!**"
+list_task_header: "<b>List task:\n\n</b>"
+task_item: "<b>{0}. <code>{1}</code></b>\n"
+give_number: "{0}<b>Please give number of integer no string</b>"
+group_call_dead: "{0}**There is no active voice/video chat in this group. Make sure voice chat has started.**"
+preparing: "Currently preparing..."
+file_not_found: "{0}<b>The process failed because the file was not found.</b>"
+download_file_info: |
+  **💡 Information {0}**
+
+  **🏷 Name: **{1}
+  **🧭 Duration: **{2}
+  **⚡ Downloaded by: **{3}
+dont_click_not_member: "Go to @{0} and buy it!!"
+cbtasks_not_found: "This task has been completed or canceled."
+cbdata_not_found: "Data not found appears to be outdated. Please repeat the request!!"
+
+# buttons
+btn_link_msg: "Link Message"
+btn_order_bot: "Make a purchase here"
+cb_order_bot: "Sorry bro!! You can't use this feature if you haven't purchased it\nClick the button below if you want to purchase it."
+cb_only_member: "Oh no, this feature is only for userbot members"
+iq_google_search: "🔍 Google Search - type: google [query]"
+iq_lk21_search: "🔍 LK21 Search - type: lk21 [query]"
+iq_otaku_search: "🔍 Otaku Search - type: otaku [query]"
+iq_yt_search: "🔍 YouTube Search - type: youtube [query]"
+iq_tt_search: "🔍 Tiktok Search - type: tiktok [query]"
+iq_spot_search: "🔍 Spotify Search - type: spot [query]"
+iq_pin_search: "🔍 Pinterest Search - type: pint [query]"
+my_owner: "👤 My Owner"
+btn_cancel_tasks: "🚫 Cancel Task {0}"
+btn_close: "🗑 Close"
+btn_user_link: "👤 User Link"
+btn_user_bio: "🖇 User Bio"
+btn_chat_link: "💬 Chat Link"
+btn_chat_bio: "🖇 Chat Bio"
+btn_chatgpt_text: "Chatgpt mode text"
+btn_chatgpt_audio: "Chatgpt mode audio"
+btn_next: "➡️ Next"
+btn_link_web: "📮 Link"
+btn_back: "🔙 Back"
+btn_bckcat: "🔙 Back Category"
+btn_refresh: "🔄 Refresh"
+btn_addplaylist: "✚ Playlist"
+btn_delplaylist: "🗑 Playlist"
+btn_ctrl_stream: "⚙️ Control"
+btn_search_inline: "🔍 Search Again"
+btn_preview_aud: "🎧 Preview"
+btn_play_audio: "🎧 Play Audio"
+btn_play_video: "📹 Play Video"
+btn_play_next: "❯"
+btn_play_prev: "❮"
+plan_lite: "⚡ Plan Lite"
+plan_basic: "🧩 Plan Basic"
+plan_pro: "💎 Plan Pro"
+buat_userbot: "✨ Start Creating a Userbot"
+buat_ulang_userbot: "✨ Userbot Remake"
+lanjut_buat_userbot: "✅ Continue Create Userbot"
+call_admins: "💬 Contact Admins"
+btn_token: "🔑 Warranty Claim"
+btn_trial: "🕰 Trial Userbot"
+btn_reset_emoji: "🔄 Reset Emoji"
+btn_reset_prefix: "🔄 Reset Prefix"
+btn_restart_ubot: "🔄 Restart Userbot"
+btn_reset_text: "🔄 Reset Text"
+btn_bahasa: "⚙️ Language Settings"
+btn_bulan: "{0} Month"
+btn_confirm_pay: "💰 Confirm and Pay"
+btn_aggre: "📃 I have read & agree"
+btn_my_phone: "☎️ My Contacts"
+btn_openmic: "🎙 Open Mic"
+btn_mutemic: "🔇 Mute Mic"
+btn_lvc: "❌ Leave VC"
+btn_listos: "👥 Listeners"
+btn_vctitle: "✏️ Set Title"
+cq_noacvc: "No active VC in {0}"
+cq_micopn: "Mic opened in {0} {1}"
+cq_micmute: "Mic mute in {0} {1}"
+cq_lvc: "Left VC in {0} {1}"
+btn_formatting: "Formatting"
+btn_fillings: "Fillings"
+btn_pause: "⏸️ Pause"
+btn_skip: "⏭️ Skip"
+btn_stop: "⏹️ Stop"
+btn_resume: "▶️ Resume"
+btn_dln: "📥 PM me" 
+btn_use_token: "🔑 Use Tokens"
+btn_revoke_token: "🔄 Revoke Token"
+btn_yes: "✅ Yes, claim guarantee token"
+btn_no: "❌ Cancel it"
+
+# inline
+inline_player:
+  msg_play: |
+    <blockquote>📌 **Title:** {0}
+    ⏱️ **Duration:** {1}
+    📚 **Result:** 1/{2}
+    </blockquote>
+  msg_playlist: |
+    <blockquote>📌 **Title:** {0}
+    ⏱️ **Duration:** {1}
+    📚 **Total Playlist:** 1/{2}
+    </blockquote>
+
+inline_spot_search:
+  msg_result2: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 Artist:</b> {1}
+    <b>⏱️ Duration:</b> {2}
+    <b>📊 Popularity:</b> {3}
+  msg_result: |
+    <blockquote>
+    <b>🎵 {0}</b>
+
+    <b>👤 Artist:</b> {1}
+    <b>💿 Album:</b> {2}
+    <b>⏱️ Duration:</b> {3}
+    <b>📅 Released:</b> {4}
+  preview_avail: "<b>🎧 Preview:</b> Available\n\n"
+  preview_notavail: "<b>🎧 Preview:</b> Not available\n\n"
+
+inline_pin_search:
+  btn_viewpin: "📌 View Pin"
+  btn_viewboard: "📁 View Board"
+  btn_pinner: "👤 Pinner" 
+  msg_result: |
+    <blockquote expandable>
+    <b>📌 {0}</b>
+
+    <b>👤 Pinner:</b> {1} (@{2})
+    <b>📊 Followers:</b> {3}
+    <b>📁 Board:</b> {4} ({5} pins)
+    <b>❤️ Reactions:</b> {6}
+    <b>📅 Created:</b> {7}
+    <b>🔗 Type:</b> {8}
+  desc: "<b>📝 Description:</b> {0}"
+
+inline_tiktok_search: 
+  btn_wm: "💧 Download Watermark"
+  btn_no_wm: "🎬 Download No Watermark"
+  msg_result: |
+    <blockquote expandable>
+    <b>📱 {0}</b>
+    <b>👤 Author:</b> {1} (@{2})
+    <b>⏱️ Duration:</b> {3}
+    <b>👁️ Views:</b> {4}
+    <b>❤️ Likes:</b> {5}
+    <b>💬 Comments:</b> {6}
+    <b>🔄 Shares:</b> {7}
+    <b>🎵 Music:</b> {7} - {8}
+
+    <i>Powered by @{9}</i></blockquote>
+
+inline_error_fallback:
+  title: "🚫 Failed Search {0}"
+  msg: "⚠️ Oh god please try again later, maybe server is down."
+
+inline_google_search:
+  msg: |
+    Description: {0}
+    
+    <blockquote><b>GoogleSearch - @{1}</blockquote></b>
+  btn_url: "🌐 Open Website"
+
+inline_lk21: 
+  tv_series: "TV Series"
+  movie: "Movie"
+  msg_result: |
+    <blockquote>"
+    <b>🎬 {0}</b>
+    <b>➜ Type:</b> {1} {2}
+    <b>➜ Year:</b> {3}
+    <b>➜ Quality:</b> {4}
+    <b>➜ Page:</b> <a href='{5}'>LK21</a>
+    <b>➜ Download:</b> <a href='{6}'>Click Here</a>
+
+    <i>Powered by @{7}</i>
+    </blockquote>
+  btn_view: "🎬 View Details"
+  btn_dl: "📥 Download"
+
+inline_yt_search:
+  btn_watch: "🎥 Watch in YouTube"
+  btn_dl_vid: "🎬 Download"
+  btn_dl_aud: "🎵 Download"
+
+  add_result: |
+    <blockquote>🎬 **{0}**
+
+    📺 **Channel:** `{1}`
+    ⏱️ **Duration:** `{2}`
+    👁️ **Views:** `{3}`
+
+    🔗 **<a href="{4}">Link Here</a>**
+
+    __🎯 Results {5} from YouTube__</blockquote>
+
+inline_streaming: 
+  msg_stream: |
+    <blockquote expandable>
+    <b>{0} Now Playing {1}</b>
+
+    <b>Title: {2}</b>
+    <b>Uploader: {3}</b>
+    <b>Duration: <code>{4}</code></b>
+    <b>Requested by: {5}</b>
+    </blockquote>
+inline_bmkg: |
+    <blockquote expandable>
+    <b>🔔 #Latest_Automatic_Earthquake</b>
+
+    📅 <b>Date:</b> <code>{0}</code>
+    🕒 <b>Hour:</b> <code>{1}</code>
+    📍 <b>Location:</b> <code>{2}</code>
+    📌 <b>Coordinates:</b> <code>{3}</code>
+    💥 <b>Magnitude:</b> <code>{4}</code>
+    📏 <b>Depth:</b> <code>{5}</code>
+    🌊 <b>Potential:</b> <code>{6}</code>
+    😵 <b>Perceived:</b> <code>{7}</code>
+    </blockquote>
+inline_chord: 
+    header: "<blockquote expandable><b>🎸 Chord Results</b>\n\n"
+    msg: |
+      <b>{0}. {1}</b>
+      🎤 {2}
+      🔗 <a href=\"{3}\">Open Chord</a>
+
+inline_font: "<b>Please choice fonts:</b>"
+inline_bola: "<b>Select a date to view football matches:</b>"
+cb_bola_match: "Football Matches on {0}\n\n"
+inline_apk_moddy: |
+    **Title:** {0}
+    **Rating:** {1} | {2}%
+    **Genre:** {3}
+inline_apkan1: |
+    **Title:** {0}
+    **Developer:** {1}
+    **Rating:** {2} | {3}%
+    **Type:** {4}
+inline_news: |
+    <blockquote expandable>
+    **Title:** {0}
+    **Uploaded:** {1}
+    **Content:** {2}
+    </blockquote>
+inline_comic: |
+    **Title:** {0}
+    **Chapters:** {1}
+    **Link:** {2}
+    **Uploaded:** {3}
+inline_donghua: |
+    **Title:** {0}
+    **Episode:** {1}
+    **Link:** {2}
+inline_anime: |
+    **Title:** {0}
+    **Episode:** {1}
+    **Release:** {2}
+    **Link:** <a href='{3}'>Here</a>
+inline_help_func:
+    title: "Inline Commands"
+    desc: "Help Related To Inline Usage."
+    input_msg: "Click A Button To Get Started."
+    source_code: "Source Code"
+    buy_source_code: "PM My Owner if you wanna buy it"
+    here_my_owner: "Here is my owner, You can contact him click on bellow button."
+
+inline_running_tasks: "<b>Task running #<code>{0}</code>. Click button for cancel task!</b>"
+inline_set_topic:
+    inline_title: "Select topic for message thread"
+    topic_list: "<blockquote expandable><b>List Topic {0}\nPlease select a topic to organize:\n</b>"
+    total_topic: "\n\n<b>Total topics: {0}</b></blockquote>"
+inline_info: 
+    info_msg_user: |
+      <blockquote expandable><b>UserInfo:</b>
+        <b>name:</b> <b><a href='tg://user?id={0}'>{1} {2}</a></b>
+            <b>id:</b> <code>{3}</code>
+            <b>dc_id:</b> {4}
+            <b>created_at:</b> {5}
+            <b>is_bot:</b> {6}
+            <b>is_gbanned:</b> {7}
+            <b>is_premium:</b> {8}
+    info_msg_chat: |
+      <blockquote expandable><b>ChatInfo:</b>
+        <b>name:</b> <b><a href='https://t.me/c/{0}'>{1}</a></b>
+            <b>dc_id:</b> {2}
+            <b>id:</b> <code>{3}</code>
+    info_same_group: "      <b>same_group:</b> {0}\n"
+    info_join_date: "      <b>joinned:</b> {0}\n"
+    info_chat_react: "      <b>reactions:</b> {0}\n"
+    info_chat_online: "      <b>online_count:</b> {0}\n"
+    info_chat_pinned: "      <b>pinned:</b> <b><a href='{0}'>Pinned Message</a></b>\n"
+    info_chat_linked: "      <b>linked_chat:</b> <b><a href='https://t.me/c/{0}/1'>Linked Chat</a></b>\n"
+inline_chatgpt: "**Please choose model for AI:**"
+inline_alive: 
+    status_admin: "[Admins]"
+    status_seller: "[Seller]"
+    status_member: "[Member]"
+    inline_msg: |
+      <blockquote><b>{0}</b>
+          <b>status:</b> {1} 
+          <b>dc_id:</b> <code>{2}</code>
+          <b>plan_ubot:</b> **{3}**
+          <b>ping_dc:</b> <code>{4} ms</code>
+          <b>anti_pm:</b> <code>{5}</code>
+          <b>peer_users:</b> <code>{6} users</code>
+          <b>peer_group:</b> <code>{7} group</code>
+          <b>peer_ubot:</b> <code>{8} ubot</code>
+          <b>uptime:</b> <code>{9}</code>
+          <b>expires:</b> <code>{10}</code>
+      </blockquote>
+
+
+# bot
+setplan_valid: "{0}<b>Use format: `{1} user_id/username plan`</b>\n<b>Example:</b> `{1} @username is_pro`"
+setplan_validplan: "{0}<b>Please provide plan `lite`, `basic` or `is_pro`.</b>"
+setplan_sukses: "{0}<b>User {1} has been set plan from: `{2}` to `{3}`.</b>"
+give_akses_valid: "{0}<b>Use format: `{1} [user_id/username - months]`</b>"
+akses_already_have: "{0}<b>User with ID: {1} already has access!</b>"
+akses_sukses: "{0}<b>{1} access given to {2}!! Please go to @{3}</b>"
+akses_none: "{0}<b>Data not found.</b>"
+unprem_sukses: "{0} <b>{1} successfully removed</b>"
+restart: "<b>✅ Bot stopped successfully. Trying to restart Userbot!!</b>"
+update_restart: "<blockquote expandable>{0}</blockquote>\n\n♻️ <i>Restarting to load changes...</i>"
+eval_sukses: "{0}{1}<b>INPUT:</b>\n<pre language='python'>{2}</pre>\n<b>OUTPUT:</b>\n<pre language='python'>{3}</pre>\nExecuted Time: {4}"
+eval_execute: "{0}<i>Processing eval pyrogram..</i>"
+execute_timeout: "<b>Timeout expired!!</b>"
+execute_sukses: "\n{0}<b>Command completed in `{1}` seconds.</b>"
+shell_execute: "{0}__Executing shell {1}...__"
+restore_sukses: "<blockquote>{0}<b>Successfully restoring the database, wait a moment for the bot to restart.</blockquote></b>"
+db_not_found: "{0}**There is no .db file in the file.**"
+contact_admins: "Please write the message you want to convey with the hashtag #ask and please wait for the admin to reply."
+deleted_user: "<b> ✅ {0} Deleted on database</b>"
+status_text_expired: "Expired"
+remaining_text_expired: "**Expired {0} days ago**"
+status_text_day_0: "Last day"
+remaining_text_day_0: "**{0} hours remaining**"
+status_text_day_3: "Ending Soon"
+status_text_aktif: "Active"
+remaining_text_aktif: "**{0} days left**"
+start_msg: |
+  <b>✨ Welcome, {0}!</b>
+
+  <b>🤖 I am <u>[{1}](https://t.me/{2})</u> a smart assistant that will help you create userbots easily and quickly.
+
+  🎯 <b>Excellent Features:</b>
+
+  • 📱 <b>Multi-Client</b> - Run multiple userbots at once
+  • 🌐 <b>Multi-Language</b> - Available in multiple languages
+  • ⚡ <b>High Performance</b> - Fast and efficient
+  • 🛠️ <b>Easy Setup</b> - Simple configuration
+  • 🔄 <b>Auto Update</b> - Always up to date
+start_msg_member: |
+  <b>🎉 Hello, {0}! Welcome back!</b> 👋
+
+  <b>━━━━━━━━━━━━━━━━━━━━</b>
+
+  <b>📊 <u>YOUR ACCOUNT STATUS</u></b>
+
+  <b>🏷️ <u>Package Information:</u></b>
+  ├ <b>Plan:</b> <code>{1}</code>
+  ╰ <b>Prefix:</b> <code>{2}</code>
+
+  <b>⏳ <u>Active Time:</u></b>
+  ├ <b>Status:</b> {3} <code>{4}</code>
+  ╰ <b>Remaining time:</b> {5}
+
+  <b>🔐 <u>Account Token:</u></b>
+  <code>{6}</code>
+
+category_text: |
+  <b>╭─   📁 Category: <u>{0}</u></b> 
+  <b>├ 👤 User: {1}</b> 
+  <b>├ {2}</b> 
+  <b>├ 🔰 Prefix:</b> <code>{3}</code>
+  <b>╰ 📦 Modules:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>Select module below</b>
+
+plan_help: |
+  <b>╭─   👤 User: {0}</b>
+  <b>├ {1}</b>
+  <b>├ 🔰 Prefix:</b> <code>{2}</code>
+  <b>├ 📦 Plugins:</b> <code>{3}</code>
+  <b>╰ 🗂️ Categories:</b> <code>{4}</code>
+  <blockquote>{5}</blockquote>
+  🎯 <b>Choose category:</b>
+see_markdown: "{0}**Please see Format on inline help**"
+help_media_set: "{0}<b>Help media set to: {1}"
+help_suggestion: "{0}<b><code>{1}</code> not found, did you mean <code>{2}</code>?</b>"
+help_not_found: "{0}<b><code>{1}</code> not found</b>"
+find_category: "{0}<b>No modules found in category <code>{1}</code></b>"
+found_category: |
+  <b>Category {0}</b>
+
+  <b>Available Modules ({1}):</b>
+final_category: "\n**Use <code>{0}help &lt;module_name&gt;</code> to see detailed help for each module.**"
+alive_media_disable: "{0}**Alive media has been disabled.**"
+reset_text_done: "{0}<b>Your costum text has been reset</b>"
+reset_emoji_done: "{0}<b>Your costum emoji has been reset.!!</b>"
+reset_prefix_done: "{0}<b>Your prefix has been reset to: `{1}` .</b>"
+restart_ubot_done: "{0}<b>Userbot has been restarted {1} {2} | {3}.</b>"
+request_bot: "Please use the /request command by replying to a text message or media with a caption. And explain the features you want in detail to make it easier for the admin."
+request_bot_sukses: "Your report has been successfully submitted. Please wait for a response from the admin."
+lapor_bug: "Please use the /bug command while replying to error text messages or media messages with captions."
+lapor_bug_sukses: "Your report has been successfully submitted. Please wait for a response from the admin."
+download_pmbot: "📥 **Downloading...**\n\n⏳ This may take a few minutes..."
+policy_message: |
+  <b>🤖 {0} -Policies & Conditions</b>
+
+  <b>💫 Refund Policy</b>
+  • You have the right to a refund within 48 hours of purchase
+  • Refunds are only valid if you have not used the service
+  • Use of any feature voids the right to a refund
+
+  <b>🛟 Customer Support</b>
+  • Complete guide is available in this bot
+  • Userbot risk information: [Read Here](https://telegra.ph/RESIKO-USERBOT-08-09)
+  • Purchase = Agreement to all risks
+
+  <b>✅ Next</b>
+    • Press 📃 <b>I Agree</b> to continue purchasing
+    • Press 🏠 <b>Main Menu</b> to return
+
+payment_text: |
+  <blockquote><b>Before continuing payment, please select the duration first.
+
+  Price per month: <code>{0}</code>
+
+  🎁 Discount: <code>{1}</code>
+  🔖 Total price: <code>{2}</code>
+  🗓️ Active period: <code>{3} months</code>
+  🛒 Plan: <code>{4}</code>
+
+  🎉 Discounts available if purchasing:
+    • 5 months or more: IDR 25,000 (up to 25%)
+    • 12 months or more: IDR 80,000 (up to 33%)
+
+  ✅ Click the Confirm button below to make payment.</b></blockquote>
+chose_plan: |
+  **⚡ Plan Lite**
+        <blockquote expandable>
+        Access to around 20 basic features that are lightweight and suitable for beginners.
+        Check the feature details on the ⚡ Plan Lite button.
+        The number of features can change according to the development of the developer.
+        </blockquote>
+
+  **🧩 Plan Basic**
+        <blockquote expandable>
+        Enjoy access to around 50 superior features that meet standard requirements.
+        Check all the features on the 🧩 Plan Basic button.
+        Features can increase or decrease according to development from the developer.
+        </blockquote>
+
+  **💎 Plan Pro**
+        <blockquote expandable>
+        Unlock all capabilities with around 90 very complete premium features!
+        See the full feature list on the 💎 Plan Pro button.
+        Features will continue to be developed and can change according to developer decisions.
+        </blockquote>
+
+  **Please select a plan!**
+max_create_ubot: |
+  <b>❌ Cannot create Userbot !</b>
+  <b>📚 Because it has achieved what has been determined: {0}</b>
+  <b>👮‍♂ Please Contact Admins. </b>
+cant_create_user_expired: "**Your active period `{0}` has exceeded the specified time limit, so you cannot install the userbot again\n\nPlease make another payment to install the userbot!!**"
+phone_ask: "<blockquote><b>Please click the <u>Contact Me</u> button to send your Telegram Phone Number.</b></blockquote>"
+sending_otp: "<b><blockquote>Currently Sending OTP Code...</blockquote></b>"
+check_otp: "<b><blockquote>Please Check the OTP Code from the Official <a href=tg://openmessage?user_id=777000>Telegram Account</a>. Send the OTP Code here after reading the Format below.</b>\n\nIf the OTP Code is <code>12345</code> Please <b>[ ADD SPACE ]</b> send Like this <code>1 2 3 4 5</code>.</blockquote></b>"
+canceled_proses: "<blockquote><b>Process aborted.</b></blockquote>"
+wrong_otp: "<b>❌ Incorrect OTP code. Try again.</b>"
+expired_otp: "<b>❌ OTP Code Expired. Please repeat the process.</b>"
+input_2step: "<b><blockquote>Your account has activated Two-Step Verification. Please send the password.</blockquote></b>"
+wrong_v2l: "<b>❌ The V2L you entered is wrong!!. Please enter it correctly.</b>"
+using_yourself: "<blockquote><b>Use your own account, not someone else's!!</b></blockquote>"
+userbot_activate: |
+  <blockquote expandable><b>🔥 {0} Activated successfully
+
+  ➡️ Account: <a href=tg://openmessage?user_id={1}>{2} {3}</a>
+  ➡️ ID: <code>{4}</code>
+  ➡️ Plan: <b>{5}</b>
+  ➡️ Prefixes: {6}
+  ➡️ Token: <code>{7}</code>
+  ➡️ Active Period: {8}</b></blockquote>
+
+  <blockquote><b>Your token is used to claim the Ubot guarantee, 
+  if you want to switch accounts or your account is banned by Telegram.
+  Please store your Token safely.</b></blockquote>
+text_markdown: "**To view markdown format please click on the button below.**"
+text_formatting: |
+    > **Markdown Formatting**
+    > You can format your messages using **bold**, _italic_, --underline--, ~~strikethrough~~, and more.
+    >
+    > `<code>codeword</code>`: Backward quotes are used for monospaced fonts. Displayed as: `code word`.
+    >
+    > `<i>italic</i>`: Underline is used for italic fonts. Displayed as: __italicized words__.
+    >
+    > `<b>bold</b>`: Asterisk is used for bold fonts. Displayed as: **bold words**.
+    >
+    > `<u>underline</u>`: Makes text --underline--.
+    >
+    > `<strike>strike</strike>`: Tilda is used for strikethrough. Displayed as: ~~strikethrough~~.
+    >
+    > `<spoiler>spoiler</spoiler>`: Double vertical lines are used for spoilers. Displayed as: ||spoiler||.
+    >
+    > `[hyperlink](example)`: This is the formatting used for hyperlinks.
+    >
+    > `<blockquote>quote text</blockquote>`: This is the formatting for > quote text >
+    >
+    > `Hello Here [Button 1|https://link.com]` : This is the formatting used to create the button.
+    > `Hello Here [Button 1|t.me/kynansupport][Button 2|t.me/kontenfilm|same]` : This will create side by side buttons.
+    >
+    > You can also create a callback_data button with `cb_` at the beginning
+    > If you want to make a copy of the text, use Hello Here `[Click To Copy|copy:1234]`
+    > Example of callback `Hello Here [Button 1|data][Button 2|data|same]`
+    >
+    > You can also create a callback answer button with an `alert:` sign at the beginning
+    > Example of callback answer `Hello Here [Button 1|alert: Bad click][Button 2|alert: Don't click but boong|same]`
+    >
+    > You can also create collapsed text with buttons
+    > Example `<blockquote expandable>I am NavyUbot developed by @kenpanan and I am the 3rd generation userbot after KN-Userbot I am more perfect than the previous generation because I was created with flexibility as a priority</blockquote> [Owner|https://t.me/kenapanan]`
+
+text_fillings: |
+  <blockquote expandable>
+  <b>Fillings</b>
+  
+  Anda juga dapat menyesuaikan isi pesan Anda dengan data kontekstual.
+  <b>Isian yang didukung:</b>
+  
+  <code>{first}</code>: Nama depan pengguna.
+  <code>{last}</code>: Nama belakang pengguna.
+  <code>{fullname}</code>: Nama lengkap pengguna.
+  <code>{username}</code>: Nama pengguna pengguna. Jika mereka tidak memiliki satu, akan menyebutkan pengguna tersebut.
+  <code>{mention}</code>: Menyebutkan pengguna dengan nama depan mereka.
+  <code>{id}</code>: ID pengguna.
+  <code>{date}</code>: Tanggal
+  <code>{day}</code>: Hari
+  <code>{month}</code>: Bulan
+  <code>{year}</code>: Tahun
+  <code>{hour}</code>: Jam
+  <code>{minute}</code>: Menit.</blockquote>
+new_titlevc_ask: "**Send me the new title for VC in {0}**\n\n__You have 2 minutes to send the title, this request will be canceled after 2 minutes.__"
+cq_canged_vctitle: "Changed VC title to '{0}' from {1}"
+
+
+# errors
+chat_restricted: "{0}<b>Chat is restricted {1}!</b>\n"
+chat_slowmode: "{0}<b>Chat is slowmode {1} seconds, {2}!</b>\n"
+chat_forbidden: "{0}<b>Chat is forbidden {1}!</b>\n"
+chat_send_plain: "{0}<b>Cannot send plain message to chat {1}!</b>\n"
+user_banned_channel: "{0}<b>User is banned in the channel {1}!</b>\n"
+chat_acceptable: "{0}<b>Chat is not acceptable {1}!</b>\n"
+chat_inline_disabled: "{0}<b>Chat has inline disabled {1}!</b>\n"
+
+# admins command
+kick: "{0}<b>Kicked user {1}</b>"
+unban: "{0}<b>Unbanned: {1}!</b>"
+ban: "{0}<b>Banned user {1}</b>"
+unpin: "{0}<b>Unpinned [this]({1}) message!</b>"
+pin: "{0}<b>Pinned [this]({1}) message!</b>"
+mute: "{0}<b>Muted user {1}!</b>"
+unmute: "{0}<b>Unmuted user {1}!</b>"
+promote: "{0}<b>Promoted user {1}!</b>"
+demote: "{0}<b>Demoted user {1}!</b>"
+ban_ghosts: "{0}<b>Succesfuly banned deleted account: `{1}`, failed: `{2}`!</b>"
+no_ghosts: "{0}<b>No deleted accounts here!</b>"
+reported: "{0}<b>Reported to admins, user: {1}!</b>"
+group_desc: "{0}<b>Please provide command specifications! `{1}group [desc, title, media]` [text here or reply to text]!</b>\n\nExample: `{1}group desc Welcome to our group!`"
+title_changed: "{0}<b>Group title changed to:</b> {1}"
+desc_changed: "{0}<b>Group description changed to:</b>\n{1}"
+media_changed: "{0}<b>Group photo changed!</b>"
+need_user_title: "{0}<b>Please provide a user and a title! Example: `{1}title [username or reply] [new title]`</b>"
+user_title_set: "{0}<b>Successfully set title user: {1} `{2}` to: `{3}`</b>"
+
+
+# autobroadcast
+autobc_need_text: "{0}<b>Please provide the broadcast text or reply to a message!</b>"
+autobc_turned: "{0}<b>Auto broadcast has been turned {1}!</b>"
+autobc_saved: "{0}<b>Auto broadcast message saved!</b>"
+autobc_delay: "{0}<b>Auto broadcast delay set to `{1}` seconds!</b>"
+autobc_del_need_value: "{0}<b>Please give a number or 'all' to delete all!</b>"
+autobc_deleted_all: "{0}<b>Deleted all auto broadcast messages!</b>"
+autobc_deleted: "{0}<b>Deleted auto broadcast message at index `{1}`!</b>"
+autobc_empty: "{0}<b>No auto broadcast messages found!</b>"
+autobc_list: "{0}<b>Your Auto Broadcast Messages:</b>\n\n"
+autobc_not_running: "No broadcast yet!"
+autobc_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> Auto Broadcast Status:\n\n<emoji id=5316727448644103237>👤</emoji> Status: {0}\n<emoji id=5260535596941582167>🗓️</emoji> Groups: {1}\n<emoji id=5258419835922030550>⌛</emoji> Delay: {2} second\n<emoji id=5296385246579670377>📑</emoji> Message Saved: {3} Pesan\n<emoji id=5260687119092817530>🔃</emoji> Rounds: {4} times\n<emoji id=5199457120428249992>⏰</emoji> Last Broadcast: {5}__</b></blockquote>"
+autobc_limit: "{0}<b>Auto limit turned {1}.</b>"
+autobc_topic_need_value: "{0}<b>Give me chat id or link invite and you must already joinned on chat.\nExample: `{1} topic -10032472835` or `{1} topic https://t.me/+C1v5xvq318dlNDMx`.</b>"
+
+# autoforward
+autofw_need_link: "{0}**Please add link before setting it on!!**\n**Example:** `{1} add https://t.me/kynansupport/1884`"
+autofw_turned: "{0}<b>Auto forward has been turned {1}!</b>"
+autofw_saved: "{0}<b>Auto forward saved!</b>"
+autofw_delay: "{0}<b>Auto forward delay set to `{1}` seconds!</b>"
+autofw_deleted: "{0}<b>Deleted auto forward message!</b>"
+autofw_empty: "{0}<b>No auto forward message found!</b>"
+autofw_found: "{0}<b>This is your link autoforward gcast: {1}</b>"
+autofw_status: "<blockquote expandable><b>\n__<emoji id=5258389041006518073>📑</emoji> Auto Forward Status:\n\n<emoji id=5316727448644103237>👤</emoji> Status: {0}\n<emoji id=5260535596941582167>🗓️</emoji> Groups: {1}\n<emoji id=5258419835922030550>⌛</emoji> Delay: {2} second\n<emoji id=5296385246579670377>📑</emoji> Message Saved: {3}\n<emoji id=5260687119092817530>🔃</emoji> Rounds: {4} times\n<emoji id=5199457120428249992>⏰</emoji> Last Forward: {5}__</b></blockquote>"
+
+# autoread
+autoread_time_set: "{0}<b>Auto read time set to `{1}` seconds!</b>"
+autoread_turned: "{0}<b>Auto read type {1} has been turned {2}!</b>"
+autoread_time: "{0}<b>Time Read: `{1}` seconds</b>"
+autoread_status: "{0}**Autoread Status**\n"
+
+# broadcast
+valid_bc_command: "{0}<code>{1}</code> <b>[group, private, all atau db, topic]</b>"
+error_bc: "{0}**Error {1}:**\n"
+broadcast_sent_error: "<blockquote expandable><b>{0}Broadcast succesed</b>\n\n<b>{1}Success: {2}</b>\n<b>{3}Failed: {4}</b>\n<b>{5}Type: {6}</b>\n<b>{7}Task ID: `{8}`</b>\n<b>{9}{10}</b>\n\n<b>Type <code>{11}bc-error</code> to view failed in broadcast.</b></blockquote>"
+broadcast_sent: "<blockquote expandable><b>{0}Broadcast succesed</b>\n\n<b>{1}Success: {2}</b>\n<b>{3}Failed: {4}</b>\n<b>{5}Type: {6}</b>\n<b>{7}Task ID: `{8}`</b>\n<b>{9}{10}</b></blockquote>"
+no_errors_found: "{0}<b>No errors found in log file.</b>"
+broadcast_log: "{0}<b>Broadcast Error Log:</b>\n\n<blockquote expandable>{1}</blockquote>"
+broadcast_no_db: "{0}<b>You don't have broadcastdb !!Please type `{1}add-bcdb` in the group or user.</b>"
+addbl_success: "{0}<b>Added chat to blacklist: {1}!</b>"
+is_addbl: "{0}<b>Chat is already in blacklist: {1}!</b>"
+removebl_success: "{0}<b>Removed chat from blacklist: {1}!</b>"
+is_not_addbl: "{0}<b>Chat is not in blacklist: {1}!</b>"
+delbl_all: "{0}<b>Deleted all chats from {1}!</b>"
+bl_empty: "{0}<b>No chats in blacklist!</b>"
+bl_list: "{0}<b>Your Blacklist Chats {1}:</b>\n\n"
+
+is_bcdb: "{0}<b>Chat is already in Broadcastdb: {1}!</b>"
+not_bcdb: "{0}<b>Chat is not in broadcastdb: {1}</b>"
+add_bcdb: "{0}<b>Added this chat to broadcastdb: {1}!</b>"
+remove_bcdb: "{0}<b>Removed this chat from broadcastdb: {1}!</b>"
+bcdb_empty: "{0}<b>Your Broadcastdb is empty!</b>"
+bcdb_list: "{0}<b>Your Broadcastdb Chats {1}:</b>\n\n"
+
+# spam
+valid_spam_command: "{0}<b>Usage `{1}{2}` [amount] {3}[text/reply text]`</b>"
+
+# chatbot
+chatbot_turned: "{0}<b>Chatbot has been turned {1}!</b>"
+
+# locks
+lock_types: "**Available Lock Types:**\n- `all` = Everything\n- `msg` = Messages\n- `media` = Media, such as Photo and Video.\n- `polls` = Polls\n- `invite` = Add users to Group\n- `pin` = Pin Messages\n- `info` = Change Group Info\n- `webprev` = Web Page Previews\n- `inline` = Inline bots\n- `games` = Game Bots\n- `stickers` = Stickers\n- `topic` = Manage Topics\n- `gifs` = Gifs\n- `audio` = Audio\n- `document` = Document\n- `photo` = Photo\n- `plain` = Plain Text\n- `video_note` = Video Note\n- `video` = Video\n- `voice` = Voice Messages"
+lock_need_type: "{0}<b>Please provide a {1} type!</b>"
+lock_invalid_type: "{0}<b>Invalid {1} Types: {2}!</b>\n<>Use <code>{3}locktypes</code> to get the {1} types."
+unlocked: "{0}Unlocked"
+locked: "{0}Locked"
+lock_msg_all: "{0} **all permission from this Chat!**"
+lock_changed: "{0} <b>{1}</b> for this Chat."
+lock_show_perm: "<b>{0}Chat Permissions:</b>\n\n<b>Manage Topic:</b> {1}\n<b>Webpage Preview:</b> {2}\n<b>Change Info:</b> {3}\n<b>Invite Users:</b> {4}</b>\n<b>Pin Messages:</b> {5}\n<b>Send Messages:</b> {6}\n<b>Send Media:</b> {7}\n<b>Send Stickers:</b> {8}\n<b>Send Polls:</b> {9}\n<b>Send Gifs:</b> {10}\n<b>Send Games:</b> {11}\n<b>Send Inline:</b> {12}\n<b>Send Audio:</b> {13}\n<b>Send Document:</b> {14}\n<b>Send Photo:</b> {15}\n<b>Send Plan:</b> {16}\n<b>Send Video Note:</b> {17}\n<b>Send Video:</b> {18}\n<b>Send Voice:</b> {19}"
+
+# chats
+getmute_empty: "{0}<b>No restricted found!</b>"
+getmute_list: "{0}<b>Restricted Chats:</b>\n\n{1}"
+
+valid_leave_command: "{0}**Please specify command!**\n**Example: `{1}` [group, channel, mute or global].**"
+leave_mute_sukses: "{0}<b>Successfully left muted {1} chats!</b>"
+leave_command_sukses: "{0}<b>Successfully left {1} from chats {2} failed {3}!</b>"
+
+isbl_leave: "{0}<b>ChatID {1} is already in blacklist leave!</b>"
+notbl_leave: "{0}<b>ChatID {1} is not in blacklist leave!</b>"
+bl_leave_added: "{0}<b>ChatID {1} has been added to blacklist leave!</b>"
+bl_leave_delete: "{0}<b>ChatID {1} has been removed from blacklist leave!</b>"
+bl_leave_all: "{0}<b>Succesfuly deleted all chats from blacklist leave!</b>"
+bl_leave_empty: "{0}<b>Blacklist leave empty!</b>"
+bl_leave_list: "{0}<b>Your Blacklist Leave Chats:</b>\n\n"
+
+endchat_done: "{0}<b>Succesfuly ended chat {1}!</b>"
+
+create_need_type: "{0}<b>Please usage: `{1} gc` to create a group, or `{1} ch` to create a channel.</b>"
+create_success: "{0}<b>Succesfully created {1}: [{2}]({3})</b>"
+
+getlink_success: "{0}<b>Invite Link Created!</b>\n\n<b>Chat ID:</b> `{1}`\n<b>Member Limit:</b> `{2}`\n<b>Link:</b> {3}"
+
+chat_member_count: "{0}<b>Total members in group: {1} is `{2}` members.</b>"
+chat_online_count: "{0}<b>There are currently `{1}` members online in the group: {2}.</b>"
+chat_msg_count: "{0}<b>Total messages sent by {1} in {2} is `{3}` messages.</b>"
+
+invite_added: "{0}<b>Succesfully invited {1}!</b>"
+invite_error: "{0}<b>Cannot invite because:</b>\n\n"
+invite_not_mutual: "<b>Cannot invite {0}, user is not mutual contact!</b>\n"
+invite_private: "<b>Cannot invite {0}, user privacy settings do not allow to be added to groups/channels!</b>\n"
+invite_peerflood: "<b>Cannot invite {0}, PeerFloodError: Too many requests!</b>\n"
+invite_success: "{0}<b>Succesfully invited user: `{1}`, failed: `{2}` of {3}</b>"
+
+valid_inviteall: "{0}<b>Please provide command specifications! `{1} [chat_id]` or `https://t.me/xxxxxxxx`</b>"
+inviteall_invalid_source: "{0}<b>Invalid source chat: {1}!\nSource chat must be a group, supergroup, or channel.</b>"
+inviteall_proses: "{0}<b>Inviting members from {1} to {2}, please wait...</b>"
+inviteall_done: "{0}<b>Inviting members from {1} to {2} done!\nTotal members: `{3}`\nSuccesed: `{4}`\nSkipped: `{5}`</b>"
+
+delmute_added: "{0}<b>User: {1} added to delete mute!</b>"
+delmute_deleted_all: "{0}<b>All delete mute users have been removed!</b>"
+delmute_deleted: "{0}<b>User number: {1} removed from delete mute!</b>"
+delmute_empty: "{0}<b>No delete mute users found!</b>"
+delmute_list: "{0}<b>Delete Mute Users:</b>\n\n"
+
+invalid_tr_format: "{0}**Invalid usage! Use:**\n• `{1} [target_lang]` (reply to message)\n• `{1} [text]`\n• `{1} [text] [target_lang]`"
+vromver_result: "{0}<blockquote expandable>**Status error:** {1}\n**Status message:** {2}\n**Vocal of the <a href='{3}'>media</a>:** <a href='{4}'>here</a>\n**Instruments of the <a href='{5}'>media</a>:** <a href='{6}'>here</a></blockquote>"
+copy_sukses: "{0}<b>Copying completed.\nTotal links processed: {1}\nSuccessfully copied: {2}\nSkipped messages: {3}</b>"
+valid_location: "{0}<b>Please give me valid location, Example: `{1} Bali`</b>"
+cuaca_result: "🌤️ **Current Weather**\n\n📍 Location: `{0}`\n📍 Coordinates: `{1}, {2}`\n🌡️ Temperature: `{3}`\n💧 Humidity: `{4}`\n☁️ Weather: `{5}` — `{6}`\n🌬️ Wind: `{7}`\n📈 Air Pressure: `{8}`"
+
+# emoji command
+
+message_id: "<b>Message ID</b>: <code>{0}</code>\n"
+message_usrid: "<b>Your ID</b>: <code>{0}</code>\n"
+message_chatid: "<b>Chat ID</b>: <code>{0}</code>\n"
+
+reply_section_header: "\n<b>Replied Message Information:</b>\n"
+reply_message_id: "<b>├ Message ID:</b> <code>{0}</code>\n"
+reply_user_id: "<b>├ User ID:</b> <code>{0}</code>\n"
+
+emoji_id: "<b>╰ Emoji ID:</b> <code>{0}</code>\n"
+photo_file_id: "<b>╰ Photo File ID:</b> <code>{0}</code>\n"
+video_file_id: "<b>╰ Video File ID:</b> <code>{0}</code>\n"
+sticker_file_id: "<b>╰ Sticker File ID:</b> <code>{0}</code>\n"
+gif_file_id: "<b>╰ GIF File ID:</b> <code>{0}</code>\n"
+document_file_id: "<b>╰ Document File ID:</b> <code>{0}</code>\n"
+
+mentioned_group: "\n<b>Mentioned Group ID:</b> <code>{0}</code>\n"
+mentioned_channel: "\n<b>Mentioned Channel ID:</b> <code>{0}</code>\n"
+mentioned_user: "\n<b>Mentioned User ID:</b> <code>{0}</code>\n"
+mentioned_bot: "\n<b>Mentioned Bot ID:</b> <code>{0}</code>\n"
+
+current_emojis: |
+  <b>Your current emojis:</b>
+  ├ Ping: {ping}
+  ├ Msg: {msg}
+  ├ Success: {sukses}
+  ├ Failed: {gagal}
+  ├ Process: {proses}
+  ├ Warn: {warn}
+  ├ Block: {block}
+  ├ Owner: {owner}
+  ├ Uptime: {uptime}
+  ├ Robot: {robot}
+  ├ Clip: {klip}
+  ├ Net: {net}
+  ├ Up: {up}
+  ├ Down: {down}
+  ├ Speed: {speed}
+  ╰ Profile: {profil}
+
+setemoji_format: "{0}<b>Please use format: <code>{1} [query] [value]</code></b>"
+provide_on_off: "{0}<b>Please give me value on or off.</b>"
+invalid_on_off: "{0}<b>Please give me value on or off.</b>"
+
+emoji_already_enabled: "{0}<b>Emoji already enabled.</b>"
+emoji_enabled: "{0}<b>Emoji has been enabled.</b>"
+emoji_already_disabled: "{0}<b>Emoji already disabled.</b>"
+emoji_disabled: "{0}<b>Emoji has been disabled.</b>"
+
+query_not_found: "{0}<b>Query not found!</b>"
+
+emoji_set: "{0}<b>Successfully set emoji {1} to:</b> {2}"
+emoji_set_with_id: "{0}<b>Successfully set emoji {1} to:</b> <emoji id={2}>{3}</emoji>"
+
+premium_required: "{0}<b>Please subscribe to Telegram Premium first.</b>"
+reply_premium_emoji: "{0}<b>Please reply to a premium emoji.</b>"
+not_premium_user: "{0}<b>You're not a Telegram Premium user.</b>"
+status_emoji_set: "{0}<b>Successfully set status emoji to: <emoji id={1}>😭</emoji></b>"
+
+# fake command
+
+mail_no_query: "{0}**Please give query. Example: `{1} gen` (for generate mail) or `{1} otp` (for get otp)**"
+mail_generated: "{0}**Here your temp mail**\n\n**Email**: {1}\n**ID**: `{2}`"
+mail_no_id: "{0}**Please give id temp mail!!**"
+mail_inbox: "{0}**Email**: {1}\n**ID**: `{2}`\n**Inbox**: {3}"
+mail_item: " - **Mail {idx}**:\n**Sender**: {sender}\n**From**: {from_addr}\n**Subject**: {subject}\n**Message**: {message}\n**Received**: <t:{received}:F>\n"
+
+fake_action_usage: |
+  **Usage:** `{0} <action> [duration]`
+
+  **Available Actions:**\n{1}
+
+  **Example:**
+  `fake typing 60` - Typing for 60 seconds
+  `fake record_voice` - Record voice (default 3600s)
+  `fake upload_photo 120` - Upload photo for 2 minutes
+
+action_not_supported: "{0}**Action is not supported:** `{1}`\n\n{2}**Available actions:**\n{3}"
+invalid_duration_range: "{0}**Duration must be between 1-86400 seconds!**"
+
+failed_start_task: "{0}**Failed started task:** {1}"
+fake_action_started: |
+  {0}**Fake Action Started**
+
+  **Action:** `{1}`
+  **Duration:** `{2}` seconds
+  **Task ID:** `{3}`
+
+  Type `{4}cancel {3}` to stop!
+
+fake_tweet_format: |
+  **{0}**Incorrect format!**
+  Example:
+  {1} (reply to messages)
+  {1}  @target (reply to messages)
+  {1}  @target text
+
+fake_ig_format: |
+  **{0}**Incorrect format!**
+  Example:
+  {1} (reply caption photo)
+  {1}  @target (reply caption photo)
+
+# global ban, mute, kick
+
+already_gbanned: "{0}<b>User: {1} already in {2}</b>"
+not_gbanned: "{0}<b>User: {1} has not gbanned</b>"
+gbanned_result: |  
+  <blockquote expandable>
+  <b>{0}Type: {1}</b>
+
+  <b>{2}Success: {3}</b>
+  <b>{4}Failed: {5}</b>
+  <b>{6}Task ID: `{7}`</b>
+  <b>{8}User: {9}</b>
+  </blockquote>
+gbanlist_empty: "{0}**{1} empty**"
+gbanlist: "{0}**{1} Users:**\n\n"
+
+# gruplog
+logs_enable: "{0}**Succesfully enabled logs!! Please check {1}**"
+logs_already_on: "{0}**Logs already on.**"
+logs_already_off: "{0}**Logs already off.**"
+logs_disable: "{0}**Logs disable.**"
+notif_group: |
+  📨 <b><u>Group Notifications</u></b>
+
+  • <b>Name Group: {0}</b>
+  • <b>ID Group:</b> <code>{1}</code>
+  • <b>From User: {2}</b>
+
+  • <b>From User ID: `{3}`</b>
+  • <b>Message:</b> <blockquote>{4}</blockquote>
+  • <b>Message Type:</b> <u><b>{5}</b></u>
+
+  • <b>Date:</b> <b>{6}</b>
+notif_private: |
+  📨 <b><u>Private Notifications</u></b>
+
+  • <b>From: {0}</b>
+  • <b>From User ID: <code>{1}</code></b>
+
+  • <b>Message:</b> <blockquote>{2}</blockquote>
+  • <b>Message Type:</b> <u><b>{3}</b></u>
+
+  • <b>Date:</b> <b>{4}</b>
+notif_edited: |
+  #<b><u>Edited Message</u></b>
+
+  • <b>From: {0}</b>
+  • <b>From User ID: `{1}`</b>
+
+  • <b>Before:</b> <blockquote>{2}</blockquote>
+  • <b>After:</b> <blockquote>{3}</blockquote>
+
+  • <b>Date:</b> <b>{4}</b>
+notif_deleted: |  
+  #<b><u>Deleted Message</u></b>
+
+  • <b>From: {0}</b>
+  • <b>From User ID: `{1}`</b>
+
+  • <b>Message:</b> <blockquote>{2}</blockquote>
+
+  • <b>Message Date:</b> <b>{3}</b>
+
+# media
+vidsplit_value: "{0}**Usage command: `{1} 10` (reply video)**"
+vidsplit_sukses: "{0}**Successfully sent {1} media\n\n{2}"
+vidstick_format: "{0}<b>Use format:</b>\n<code>{1} (reply message)</code>"
+vid_addtext: "{0}<b>Use format:</b>\n<code>{1} top text;bottom text</code>\n\n**Example:**: `{1} KynanDevs;NSDevs`"
+vid_trim_format: "{0}<b>Use format:</b>\n<code>{1} (reply video) start time;end time</code>\n\n**Example:** <code>{1} 10;20</code>"
+vid_speed_format: "{0}<b>Use format:</b>\n<code>{1} (reply video) speed</code>\n\n**Example:** <code>{1} 5</code>"
+
+# metai
+metai_results: "{0}**Successfully sent {1} media**\n📸 Photos: `{2}` | 🎥 Videos: `{3}`\n{4}"
+ttdl_result: "{0}**Successfully sent {1} media\n📸 Photos: `{2}` | 🎥 Videos: `{3}` | 🎙 Audio: `{4}`**\n{5}"
+
+#notes
+notes_need_name: "{0}**Please reply message and give note name**"
+note_name_exist: "{0}**Note {1} already exist!**"
+note_added: "{0}**Saved {1} note!!**"
+note_notfound: "{0}**Note {1} not found!**"
+note_give_name: "{0}**Please give note name!**"
+notes_empty: "{0}**You dont have any notes!**"
+notes_list: "{0}**List of Notes:**\n\n"
+notes_name: "**• Name: `{0}` | Type: `{1}`**\n"
+note_name_to_delete: "{0}**Which note do you want to delete?**"
+note_deletedall_sukses: "{0}**Succesfully deleted all notes!**"
+note_sukses_delete: "{0}**Note `{1}` successfully deleted.**"
+note_gagal_delete: "{0}**Note `{1}` not found!**"
+
+
+# pmpermit
+pmpermit_msg: "Hey {mention} 👋.  Don't spam or you'll be blocked!!"
+pmpermit_button:
+  join_here: "🔗 Join Here"
+  block_report: "🚫 Block & Report"
+  warn: "⚠️ Warn {0} of {1} !!"
+  approve: "✅ Approve"
+  disapprove: "❌ Disapprove"
+pmpermit_seto: "{0}**PMPermit {1} set to: {2}**"
+pmpermit_already_on: "{0}**PMPermit already on."
+pmpermit_already_off: "{0}**PMPermit already off."
+pmpermit_dis_all: "{0}**Succesfully deleted all users in approved database.**"
+pmpermit_disa: "{0}**Succesfully deleted {1} in approved database.**"
+pmpermit_get: "{0}<b>PMPermit {1}:</b> {2}"
+pmpermit_approve_empty: "{0}<b>PMPermit approve empty!</b>"
+pmpermit_fsub_query: |
+  {0}**Please give query `username or chat_id` for enable fsub or `off` for disable fsub.**
+  **Example:**
+  `{1} fsub @kynansupport` (enable pmpermit fsub to @kynansupport)
+  `{1} fsub off` (disable pmpermit fsub)
+pmpermit_already_approve: "{0}**User already approved.**"
+pmpermit_already_disa: "{0}**User already disapproved to send message**"
+pmpermit_approve: "{0}**User approved to send message.**" 
+pmpermit_disapprove: "{0}**User disapproved to send message**"
+pmpermit_blocked: "{0}**SPAM DETECTED, {1}BLOCKED USER AUTOMATICALLY!**"
+cq_pmpermit_warn: "⚠️ You have a chance {0}/{1} ❗\n\nIf you insist on sending messages continuously then you will be ⛔ blocked automatically and we will 📢 report your account as spam"
+
+# recording
+recording_is_aktif: "{0}**There is already active recording in this group.**"
+recording_joined: "{0}**Join a voice group chat and start recording...**"
+recording_started: |
+  <emoji id=4926956800005112527>🔴</emoji> **Recording starts**!
+
+  <emoji id=5452165780579843515>📁</emoji> **File:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **Started by: {2}**
+  <emoji id=5258258882022612173>⏱</emoji> **Start:** {3}
+
+  **Use `{4}record stop` to stop.**
+recording_stopped: "{0}**Stop recording...**"
+recording_file_empty: "{0}**Recording stopped, but the file is too small or empty: {1}**."
+recording_complete: |
+  {0}**Recording is complete**!
+
+  <emoji id=5452165780579843515>📁</emoji> **File:** `{1}_{2}.mp3`
+  <emoji id=5258258882022612173>⏱</emoji> **Duration:** {3}
+  <emoji id=5257965810634202885>💾</emoji> **Size:** {4} MB
+  <emoji id=5258260149037965799>📁</emoji> **Location:** `{5}`
+
+recording_caption: "<emoji id=5260652149469094137>🎙</emoji> **Recordings {0}**\n<emoji id=5258258882022612173>⏱</emoji> **Duration:** {1}"
+recording_stopped_error: "{0}**Recording was stopped, but the file was not found. Make sure voice chat has audio active."
+recording_no_files: "<emoji id=5452165780579843515>📁</emoji> **There are no recording files saved.**"
+recording_file_list: "<emoji id=5452165780579843515>📁</emoji> **List of Recording Files**:\n\n"
+recording_no_aktif: "{0}**There are no active recordings in this group.**"
+recording_status: |
+  <emoji id=4926956800005112527>🔴</emoji> **Recording active**
+
+  <emoji id=5452165780579843515>📁</emoji> **File:** `{0}_{1}.mp3`
+  <emoji id=5316727448644103237>👤</emoji> **Started by: {2}**
+  <emoji id=5258258882022612173>⏱</emoji> **Duration:** {3}
+  <emoji id=5258260149037965799>📁</emoji> **Output:** `{4}`"
+
+
+# saweria
+saweria_valid_cmd: |
+  {0}**Please give me valid query: `login`, `qris`**
+  **Example:**
+  `{0} login` (reply message with format email and saweria username)
+  `{0} qris 5000 beli kopi`
+saweria_login_format: "{0}**Usage:** `{1} login (reply to message with format: email@.com username)`"
+saweria_need_login: "{0}**Please login first using `{1} login` command.**"
+saweri_qris_valid: "{0}**Usage:** `{1} qris 5000 beli kopi`"
+saweria_wait_pay: |
+  <b>📃「 Waiting Payment 」</b>
+
+  <blockquote expandable><b><i>{0}Item: `{1}`
+  {2}Price: `{3}`
+  {4}Total Payment: `{5}`
+  {6}Expires At: `{7}`
+
+  Scan QRIS above to pay.</i></b></blockquote>
+
+  <blockquote>© Auto Payment @{8}</blockquote>
+payment_timeout: "{0}<b><i>Payment canceled due to timeout.</i></b>"
+saweria_pay_receive: |
+  <blockquote><b><i>{0}Payment received!
+
+  {1}Item: `{2}`
+  {3}Price: `{4}`
+  {5}Total Paid: `{6}`</i></b></blockquote>
+
+# search
+alkitab_word_notfound: "{0}**No results found for the word:** `{1}`"
+alkitab_word_found: "{0}<b>Hasil pencarian:</b>\n\n{1}"
+khodam_result: |
+  {0}<b>Here is the Khodam <code>{1}</code>:
+  
+  <blockquote expandable><code>{2}</blockquote></code>
+  
+  {3} Checked by: {4}
+kbbi_result: "**KBBI Result:**\n\n"
+kbbi_desc: "**Deskripsi:**\n"
+kbbi_other_word: "**Kata Dasar Lain:**\n"
+kbbi_base: "**baseWord:**\n"
+pastebin: "{0}<b>Succesed <a href='{1}'>link</a></b>"
+artinama: |
+  <blockquote expandable>**🔍 Arti Nama: {0}**
+
+  <b>📖 {1}</b>
+  </blockquote>"
+zodiak_need_query: "{0}**Please give zodiak name\n\n<code>{1}</code>**"
+zodiak_example: |
+  {0} <b>Zodiak not found!</b>
+
+  <b>Zodiac List:</b>
+  <code>{1}</code>
+zodiak_result: |
+  <blockquote expandable>
+
+  <b>♈ Zodiac:</b> {0}
+  <b>🔢 Lucky Number:</b> {1}
+  <b>🌸 Lucky Scent:</b> {2}
+  <b>🪐 Ruling Planet:</b> {3}
+  <b>🌼 Lucky Flower:</b> {4}
+  <b>🎨 Lucky Color:</b> {5}
+  <b>💎 Lucky Stone:</b> {6}
+  <b>🌪️ Element:</b> {7}
+  
+  <b>❤️ Come on the Zodiac & Personal Personality:<blockquote>{8}</blockquote>
+  </blockquote>"
+tafsir_mimpi_noresult: "<i>(There is no direct interpretation for this dream.)</i>"
+tafsir_mimpi_result: |
+  <b>🌙 Dream Interpretation</b>
+
+  <b>🔑 Keyword:</b> {0}
+  <b>📊 Total Found:</b> {1}
+
+  <b>📖 Interpretation Results:</b>
+  {2}
+
+  <b>💡 Solution:</b>
+  <blockquote expandable>{3}</blockquote>
+
+# sosmed
+sosmedl: |
+  {0}<b>Please give a link!</b>
+  **Example:** 
+
+  `{1} https://open.spotify.com/track/0pmyq5KBXP3agRdxl1SZXx?si=3k3nnok6QtCkMF-XRzBo5w`
+  `{1} https://x.com/eskacangkhu/status/1921732123213398212?t=72ASOxnYYvYCltwOHzuXrw&s=19`
+  `{1} https://youtube.com/`
+
+# vctools:
+vctools_result: |
+  <b>Voice Chat Tools
+  Chat: <code>{0}</code>
+  ID: <code>{1}</code></b>
+vctools_participant_mute: "🔇 Muted" 
+vctools_participant_speak: "🔊 Speaking"
+vctools_no_participant: "No participants in {0}"
+cbvctools_listeners: |
+  <b>Voice Chat Listeners:
+
+  Chat: <code>{0}</code>.
+  Total: <code>{1}</code> people.
+  Title: <code>{2}</code>
+
+  Participants:
+  {3}</b>
+
+
+# callback
+cq_anime_rest: |
+  **Title:** `{0}`
+  **Episode:** {1}
+  **Release:** {2}
+  **Link:** <a href='{3}'>Here</a>
+  
+cq_donghua_rest: |
+  **Title:** {0}
+  **Episode:** {1}
+  **Link:** {2}
+
+cq_komik_rest: |
+  **Title:** {0}
+  **Chapters:** {1}
+  **Link:** {2}
+  **Uploaded:** {3}
+
+cq_news_rest: |
+  <blockquote expandable>
+  **Title:** {0}
+  **Uploaded:** {1}
+  **Content:** {2}
+  </blockquote>
+cq_chatgpt_audio: "<b>Please select model voice first.</b>"
+cq_page_mentok: "There is no next page."
+cq_chord: |
+  <blockquote expandable>
+  <b>🎵 {0}</b>
+  🎤 {1}
+  🔗 <a href=\"{2}\">Open Chord</a>
+
+  <code>{song["3}</code>
+  </blockquote>
+cq_an1: |
+  **Title:** {0}
+  **Developer:** {1}
+  **Rating:** {2} | {3}%
+  **Type:** {4}
+cq_moddy: |
+  **Title:** {0}
+  **Rating:** {1} | {2}%
+  **Genre:** {3}
+cq_gempa: "📊 Displays a list of {0} {1} of the {2} total earthquakes."
+cq_gempa_2: |
+  <blockquote expandable>
+  <b>📍 Location:</b> {0}
+  📅 <b>Date:</b>{1}
+  🕒 <b>Hour:</b> {2}
+  💥 <b>Magnitude:</b> {3}
+  📏 <b>Depth:</b> {4}
+  📌 <b>Coordinates:</b> {5}
+  🌊 <b>Potential:</b> {6}
+  😵 <b>Perceived:</b> {7}
+
+  <i>Source: BMKG</i>
+cq_set_topic: |
+  ✅ **Topic successfully set!**
+  **Chat:** `{0}`
+  **Topic:** {1}
+  **Topic ID:** `{2}`
+cq_topic_title: "Topic set: {0}"
+
+# streaming
+
+cq_stream_pause: "Stream paused."
+cq_stream_resume: "Stream resumed."
+cq_stream_stop: "Stream stopped."
+cq_stream_noqueue: "No more stream in queue."
+cq_stream_is_addplst: "Already on your playlist"
+cq_stream_addplst: "Added to you playlist"
+cq_stream_noplst: "This song not in your playlist"
+cq_stream_delplst: "Deleted from playlist"
+cq_dlpm: "Click the button below to download in PM:"
+cq_no_result: "No more results"
+cq_first_result: "This is the first result"
+cq_msplayer: "<blockquote>📌 **Title:** {0}\n⏱️ **Duration:** {1}\n📚 **Result:** {2}/{3}</blockquote>" 
+cq_msplyer_play: |
+  <blockquote expandable>
+  <b>{0} Now Playing {1}</b>
+
+  <b>Title: {2}</b>
+  <b>Duration: <code>{3}</code></b>
+  <b>Requested by: {4}</b>
+  </blockquote>
+cq_add_queue: "<b>Added to queue #{0}:</b> {1} | {2}"
+cq_add_len_queue: "{0}**Added `{1}` songs to queue**"
+group: "Group"
+channel: "Channel"
+private_group: "Private Group"
+sticker_rmv_fpack: "{0}**Sticker removed from your pack.**"
+sticker_rmv_fail: "{0}**Failed to remove sticker from your pack.**"
+no_ac_group_calls: "{0}<b>No media is currently playing.</b>"
+no_track_calls: "{0}<b>No next track available.</b>"
+play_valid_prompt: "{0}<b>Use the command by replying to a Music, Video, or provide a youtube title/link</b>"
+cplay_need_chat: "{0}<b>You dont have linked a Channel for {1}.\n\nUse the following command to link a Channel:\n<code>{2}channelplay linked</code></b>"
+audio_telegram: "Audio Telegram"
+video_telegram: "Video Telegram"
+calls_resuming: |
+  <b>🎧 Continued playing</b>
+  🎵 Title: <code>{0}</code>
+  🎤 Singer: <code>{1}</code>
+  ⏲️ Duration: <code>{2}</code>
+calls_paused: |
+  <b>Paused playing</b>
+  🎵 Title: <code>{0}</code>
+  🎤 Singer: <code>{1}</code>
+  ⏲️ Duration: <code>{2}</code>
+calls_stoped: "{0}<b>Successfully stopped the media.</b>"
+calls_no_queue: "{0}<b>There is no media in the queue.</b>"
+calls_playlist: |
+  <b>• Currently playing</b>
+  Title: <code>{current_song_name}</code>
+  Singer: <code>{current_singer}</code>
+  Duration: <code>{duration}</code>
+
+calls_playlist_next: "\n\n<b>• Playlist</b>\n"
+calls_volume_number: "{0}<b>Give numbers from 1 - 200 to change the volume of media.</b>"
+calls_volume_changed: "{0}<b>Succeeded in setting the volume of the media to be: <code>{1}%</code></b>"
+cplay_seto: "{0}<b>Succesfully channelplay linked set to:</b> {1}"
+cplay_needadmin: "{0}<b>Make me an admin with permission to manage voting chat.</b>"
+cplay_seto_valid: "{0}**Please use command `{1} linked @kynansupport`"
+cplay_none: "{0}<b>No channelplay is linked.</b>"
+cplay_linked: "{0}<b>Group {1} is connected to:</b> {2}"
+need_spotify_api: "{0}<b>Spotify Api not configured</b>"
+play_addlen_queue: "{0}**Processing playlist with `{1}` songs...**"
+user_playlist_none: "{0}**Sorry you dont have any playlist.\nTry play one song then addto playlist.**"
+play_playlist_cmd: "{0}**Failed to send inline mode.\n\nUse commad: `{1} playlist audio` for play audio or `{1} playlist video` for play video.**"
+
+# sudo
+user_already_sudo: "{0}<b>[{1} {2}](tg://user?id={3}) Already in sudoers.</b>"
+user_addto_sudo: "{0}<b>[{1} {2}](tg://user?id={3}) Succesfully add to sudo users.</b>"
+user_deleted_allsudo: "{0}<b>Successfully deleted all sudoers.</b>"
+user_notin_sudo: "{0}<b>User {1} is not in sudoers.</b>"
+user_delete_sudo: "{0}<b>Successfully deleted user {1} from sudoers.</b>"
+sudolist_empty: "{0}<b>You dont have sudoers.</b>"
+user_sudolist: "<b>❒ List of Sudoers:</b>\n"
+user_sudolist_deleted: "{0}<b>All user has been deleted because error when get sudoers.</b>"
+
+# surah
+list_of_surah: "{0}<b>Name of Surah, Number of Verses, Place of Surah Descended</b>:\n\n"
+surah_info: |
+  **Nomor Surah**: `{0}`
+  **Nama Surah**: `{1}`
+  **Nama Surah (Latin)**: `{2}`
+  **Jumlah Ayat**: `{3}`
+  **Tempat Turun**: `{4}`
+  **Arti**: `{5}`
+  **Deskripsi**: `{6}`
+surah_none: "{0}<b>Surah: <i>{surah_name}</i> not found.</b>"
+
+
+# token
+token_information: |
+  <blockquote expandable><b>🔑 TOKEN SYSTEM</b>
+
+  <b>What is a Token?</b>
+  Your token is used to claim the Ubot guarantee under the following conditions:
+  • If you want to switch Telegram accounts
+  • If your account is banned by Telegram
+  • If you need to reinstall userbot
+
+  <b>Attention:</b>
+  • Each token has a maximum usage limit of 3 times
+  • Tokens can only be used by their owners
+  • Store your tokens safely, do not share them
+
+  <b>How it Works:</b>
+  The token acts as an access key to move userbot services from one account to another without having to pay again.
+
+  <b>IMPORTANT:</b> Please store your Token safely!</blockquote>
+token_ask: "<b>Please send the token you have, to check first!! or type /cancel to cancel the process.</b>"
+token_input_invalid: "<b>The token you sent is invalid, and cannot be used!!</b>"
+token_data_info: |
+  <blockquote expandable><b>Token Data</b>
+
+  ➡️ <b>Owner: {0}</b>
+  ➡️ <b>Token</b>: <code>{1}</code>
+  ➡️ Plan: <b>{2}</b>
+  ➡️ <b>Usage</b>: <code>{3}</code>
+  ➡️ <b>Maximum usage</b>: <code>{4}</code>
+  ➡️ <b>Remaining usage</b>: <code>{5}</code>
+  ➡️ <b>Usage history</b>:
+
+  {6}
+  ➡️ <b>Creation Date</b>: <code>{7}</code></blockquote>
+  
+  <b>Do you want to use the token to claim a guarantee or switch accounts to a userbot? If you agree, click `Yes` or click `No` to cancel.</b>
+token_send_oldowner: "<b>User {0} tried to use your token. If it's not you, please revoke the token.</b>"
+dont_have_token: "<b>Sorry, you are not a user of this userbot and you do not have a token.</b>"
+
+# usermod
+blocked_users: "{0}**Users as bloked is `{1}`.**"
+unblock_all: "{0}**Successfully unblocked a total of `{1}` users out of {2} users.**"
+set_text: "{0}**Successfully updated custom text: <u>{1}</u>**"
+usage_setprefix: |
+  {0}<b>Please provide the Prefix/Handler you want to use.</b>
+  Example:
+  <code>{1}, . ? : ;</code>
+  Or use <code>none</code> if you want to use commands without a Prefix/Handler.
+prefix_setto: "{0}<b>Successfully set the Prefix to:</b> {1}"
+usage_setonline: "{0}<b>Use the command like this:</b>\n<code>{1} on or off</code>."
+online_setto: "{0}<b>Successfully changed online status to: <code>{1}</code></b>"
+blocked_user: "{0}<b>Successfully {1} {2}.</b>"
+setname_valid: "{0}<b>Provide text or reply to a message to set as your name.</b>"
+setname_setto: "{0}<b>Successfully changed name to: <code>{1} {2}</code></b>"
+setusername_valid: "{0}<b>Provide text or reply to a message to set as your username.</b>"
+setusername_setto: "{0}<b>Successfully changed username to: <code>{1}</code></b>"
+setusername_taken: "{0}<b><code>{1}</code> is already taken by another user.</b>"
+setuserame_none: "{0}<b>Username successfully removed.</b>"
+setbio_valid: "{0}<b>Please give text or reply text to set a bio.</b>"
+setbio_setto: "{0}<b>Successfully changed bio to: <code>{1}</b>"
+adminslist: "<b>❒ List of groups where you are admin:</b>\n┃\n"
+adminslist_empty: "{0}<b>You are not an admin in any group.</b>"
+mestats: |
+  {0}<b>Successfully extracted your data in <code>{1}</code> seconds:
+
+  • <code>{2}</code> Private Messages.
+  • <code>{3}</code> Groups.
+  • <code>{4}</code> Super Groups.
+  • <code>{5}</code> Channels.
+  • <code>{6}</code> Admin Chats.
+  • <code>{7}</code> Bots.
+  • <code>{8}</code> Problematic Groups.
+
+  I encountered issues with these chats: 
+  • <code>{9}</code></b>
+react_valid: "{0}**Please use format `{1}` [@username/chat_id] [emoji/random]**"
+react_result: "<b>{0}Succesfully send reaction to chat: {1}, emoji: {2}.\n\nSucces: {3}, Failed: {4}.</b>"
+react2_valid: "{0}**Please use format `{1}` [emoji/random]**"
+story_usage: "{0}<b>Please give query [post, cek, get, del, or copy]</b>"
+story_cek: "{0}<b>Your stories:</b>\n\n"
+story_cek_list: "{0}<b>• Story ID: `{1}` | Story Link: [Click Here]({2})</b>\n"
+story_del_usage: "<b>{0} That's not how it works!! Provide your story ID.\nExample: `{1}story del` 5\n\nOr you can type `{1}story cek` to see your story IDs!! </b>"
+story_del_sukses: "{0}<b>Successfully deleted Story ID: `{1}`!!</b>"
+story_post: "{0}<b>Succesfully upload to [Story]({1})!</b>"
+
+ignore_valid: "{0}**Please give plugins name for disable**"
+reignore_valid: "{0}**Please give plugins name for enable**"
+ignore_plugins_none: "{0}**Plugins {1} is not defined**"
+plugins_already_dis: "{0}**Plugins {1} already disabled**"
+disabled_plugins: "{0}**Disabled plugins: `{1}`.**"
+plugins_sudo_already_dis: "{0}**Plugins {1} for sudo already disabled**"
+disabled_plugins_sudo: "{0}**Disabled plugins: `{1}` for sudo users.**"
+plugins_already_en: "{0}**Plugins {1} already enable**"
+enable_plugins: "{0}**Enable plugins: `{1}`.**"
+plugins_sudo_already_en: "{0}**Plugins {1} for sudo already enable**"
+enable_plugins_sudo: "{0}**Enable plugins: `{1}` for sudo users.**"
+ignore_empty: "{0}**You dont have disabled plugins.**"
+ignore_list: "**List disabled plugins:**\n\n"
+ignore_sudo_empty: "{0}**You dont have disabled plugins for sudo users.**"
+ignore_sudo_list: "**List disabled plugins for sudo users:**\n\n"
+
+# vctools
+group_call_aktif: "{0}<b>Voice chat already exists:\n{1}Group: <code>{2}</code>\n{3}Title: <code>{4}</code></b>"
+gorup_call_start: "<b>{0}Starting Voice Chat:\n{1}Group: <code>{2}</code>\n{3}Title: <code>{4}</code></b>"
+group_call_ended: "{0}<b>Stopped Voice Chat:\n{1}Group: <code>{2}</code>.</b>"
+user_idiot: "{0}**Idiot, wrong format.**"
+no_acvc: "{0}**{1} (No active VC)**"
+vc_invalid: "{0}**{1} (Invalid Chat ID)**"
+jvc_result: "<b>{0} Join Voice Chat Result:</b>\n\n"
+jvc_sukses: "{0}<b>Success:</b>\n"
+jvc_gagal: "{0}<b>Failed:</b>\n"
+lvc_result: "<b>{0}Leave Voice Chat Result:</b>\n\n"
+vcnot_in: "{0}**{1} (Not joined VC)**"
+no_participant: "{0}<b>No one is in the Voice Chat.</b>"
+vctools_listeners: |
+  {0}<b>Voice Chat Listeners:
+  {1}Chat: <code>{2}</code>.
+  {3}Total: <code>{4}</code> people.
+  {5}Title: <code>{6}</code>
+
+  Participants:
+  {7}</b>
+setvc_title_valid: "{0}<b>Provide text/reply to text to set as Voice Chat Title.</b>"
+setvc_title_sukses: "{0}<b>Successfully changed Voice Chat Title:\n{1}Group: <code>{2}</code>.\n{3}Title: <code>{4}</code>.</b>"
+joinos_result: |
+  <b>{0} Successful Up Os:
+  Target: `{1}`
+  Success `{2}`
+  Failed `{3}`
+  From Total Userbot: {4}</b>"
+turunos_result: |
+  <b>{0} Successful Down Os:
+  Target: `{1}`
+  Success `{2}`
+  Failed `{3}`
+  From Total Userbot: {4}</b>"
+current_langs: |
+  <b>Current language:</b> {0}
+  Please click the button below to change the language.
+user_set_langs: "{0}<b>Language has been set to:</b> {1}"
+
+# modules
+modules:
+  admins:
+    name: "Admins"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **Admins**</blockquote>
+      <blockquote expandable>--**Moderation Commands**--
+
+          **Kick user from chat**
+              `{0}kick` (username/reply user)
+          **Kick user with delete the messages**
+              `{0}delkick` (username/reply user)
+              
+          **Ban user from chat**    
+              `{0}ban` (username/reply user)
+          **Ban user with delete th messages**
+              `{0}delban` (username/reply user)
+          **Unban user from chat**
+              `{0}unban` (username/reply user)
+              
+          **Mute user from chat**
+              `{0}mute` (username/reply user)
+          **Mute user with delete message**
+              `{0}delmute` (username/reply user)
+          **Unmute user from chat**
+              `{0}unmute` (username/reply user)
+              
+          **Banned deleted account from chat**
+              `{0}zombies`</blockquote>
+              
+      <blockquote expandable>--**Management Commands**--
+
+          **Pin the message from chat**    
+              `{0}pin` (reply message) 
+          **Unpin the message from chat**    
+              `{0}unpin` (reply message)
+              
+          **Delete the message from chat**    
+              `{0}del` (reply message) 
+          **Delete your message from chat**    
+              `{0}purgeme` (number)
+          **Delete all message from chat**    
+              `{0}purge` (reply message)
+              
+          **Add user to admins**    
+              `{0}promote` (username/reply user)
+          **Add user to admins with full acces**    
+              `{0}fullpromote` (username/reply user)
+          **Delete user from admins**    
+              `{0}demote` (username/reply user)
+              
+          **Get admins from chat**
+              `{0}staff` 
+          **Change user admin title from chat**
+              `{0}title` (username/reply user) (title)
+          **Change description group**
+              `{0}group desc` (text/reply text)
+          **Change title group**
+              `{0}group title` (text/reply text)
+          **Change media photo group**
+              `{0}group media` (text/reply text)</blockquote>
+      <b>   {1}</b>
+
+  afk:
+    name: "AFK"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **AFK**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can set status to AFK mode**
+              `{0}afk` (reason)
+          **After AFK mode on, you can set to UNAFK mode**
+              `{0}unafk`
+          **You can set afk to reply animation sticker**
+              `{0}afk anim` (on/off)
+          **You can set mode private/all, if mode set to private afk message only working on private**
+              `{0}afk mode` (private/all)</blockquote>
+      <b>   {1}</b>
+
+  alive:
+    name: "Alive"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Alive**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can set inline alive media**
+              `{0}alive media`
+
+          **You can disable inline alive media**
+              `{0}alive disable`
+
+          **View status bot**
+              `{0}alive`</blockquote>
+
+      <b>   {1}</b>
+
+  alkitab:
+    name: "Alkitab"
+    category: "Religion 📚"
+    help: |
+      <blockquote>Command Help **Alkitab**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Search by word in the bible**
+              `{0}alkitab` (query)</blockquote>
+      <b>   {1}</b>
+
+  animasi:
+    name: "Animasi"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Animasi**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can use this command for anims**
+              **`{0}dino` | `{0}nakal` | `{0}ange` 
+              `{0}kocok` | `{0}hack` | `{0}syg`
+              `{0}kntl` | `{0}ajg` | `{0}heli`
+              `{0}nah` | `{0}piss` | `{0}hmm`
+              `{0}tank` | `{0}awk` | `{0}loveyou`
+              `{0}lipkol` | `{0}rumah` | `{0}tembak`
+              `{0}bundir` | `{0}y` | `{0}tq`**</blockquote>
+      <b>   {1}</b>
+
+  apk:
+    name: "Apk"
+    category: "Downloader 📥"
+    help: |
+      <blockquote>Command Help **Apk**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Search apk from an1.com site**
+              `{0}an1` (query)
+
+          **Search apk from apkmoddy site**
+              `{0}moddy` (query)</blockquote>
+      <b>   {1}</b>
+
+  asupan:
+    name: "Asupan"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Asupan**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can get girl photo**
+              `{0}cewek`
+          **You can get boy photo**
+              `{0}cowok`
+          **You can get pap random**
+              `{0}pap`
+          **You can get couple photo**
+              `{0}ppcp`
+          **Get random asupan video**
+              `{0}asupan`</blockquote>
+      <b>   {1}</b>
+
+  autobc:
+    name: "Autobc"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Autobc**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Add text for autobc**
+              `{0}autobc add` (reply text)
+          **Set auto gcast on or off, before you set this please add text first**
+              `{0}autobc` (on/off)
+          **Delete text from list auto gcast**
+              `{0}autobc del` (number)
+          **You can set on for notification check limit from @spambot**
+              `{0}autobc limit` (on/off)
+          **You can set delay for auto gcast**
+              `{0}autobc delay` (number)
+          **You can check all message text auto gcast**
+              `{0}autobc get`
+          **You can set where to send on topic mode**
+              `{0}autobc topic`
+
+      **Note**: please add the text first, before enable autobc.</blockquote>
+      <b>{1}</b>
+
+  autofw:
+    name: "Autofw"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Autofw**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Add text for auto gcast forward**
+              `{0}autofw add` (link)
+          **Set auto gcast forward on or off, before you set this please add link first**
+              `{0}autofw` (on/off)
+          **Delete text from src.database auto forward gcast**
+              `{0}autofw del`
+          **You can set delay for auto forward gcast**
+              `{0}autofw delay` (number)
+          **You can check message text auto forward gcast**
+              `{0}autofw get`
+      
+      **Note**: please add the link first, before enable autofw.</blockquote>
+      <b>   {1}</b>
+
+  autoread:
+    name: "Autoread"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Autoread**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **This command for autoread group messages**
+              `{0}autoread group on`
+              `{0}autoread group off`
+          **This command for autoread private messages**
+              `{0}autoread private on`
+              `{0}autoread private off`
+          **This command for autoread channel messages**
+              `{0}autoread channel on`
+              `{0}autoread channel off`
+
+          **This command for autoread bot messages**
+              `{0}autoread bot on`
+              `{0}autoread bot off`
+          **This command for autoread tagged messages**
+              `{0}autoread tag on`
+              `{0}autoread tag off`
+          **This command for autoread all messages**
+              `{0}autoread all on`
+              `{0}autoread all off`
+              
+          **This command for settings autoread time**
+              `{0}autoread time 3600`
+          **Check status for autoread**
+              `{0}autoread status`</blockquote>
+      <b>   {1}</b>
+
+  autorep:
+    name: "Autorep"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Autorep**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can turned on autorep for allchats if someone reply your messages**
+              `{0}autorep` (on)
+          **You can turned off autorep for allchats if someone reply your messages**
+              `{0}autorep` (off)
+
+      **Note:** This feature will work if someone replies to your message.</blockquote>
+      <b>   {1}</b>
+
+  bingai:
+    name: "Bingai"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Bingai**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can generate image ai with Bingai from prompt command**
+              `{0}bingai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  blackbox:
+    name: "Blackbox"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Blackbox**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can answer question to blackbox ai** 
+              `{0}blackbox` (question) 
+          **You can answer about image to blackbox ai** 
+              `{0}blackbox` (reply photo) (question) 
+          **You can generate image to blackbox ai** 
+              `{0}blackbox generate` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  blocked:
+    name: "Blocked"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **Blocked**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Unblock all users**
+              `{0}unblockall`
+          **Get blocked users**
+              `{0}blocked`</blockquote>
+      <b>   {1}</b>
+
+  bola:
+    name: "Bola"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Bola**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Get news schedule football today's**
+              `{0}bola`</blockquote>
+      <b>   {1}</b>
+
+  brat:
+    name: "Brat"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Brat**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can make brat video using costum text**
+              `{0}vbrat` (text)
+          **You can make brat image using costum text**
+              `{0}brat` (text)</blockquote>
+      <b>   {1}</b>
+
+  broadcast:
+    name: "Broadcast"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Broadcast**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Send broadcast message to chats db**
+              `{0}bc db` (text/reply text)
+          **Send broadcast message to chats group**
+              `{0}bc group` (text/reply text)
+          **Send broadcast message to chats group and private**
+              `{0}bc all` (text/reply text)
+          **Send broadcast message to private chat**
+              `{0}bc private` (text/reply text)
+          **Set custom topic for message**
+              `{0}bc topic` (chat_id)
+          **Cancel broadcast message, give taskid**
+              `{0}cancel` (taskid)</blockquote>
+
+      <blockquote expandable>--**Blacklist Commands**--
+
+          **Add chat to blacklist broadcast**
+              `{0}addbl` (chatid)
+          **Delete chat from blacklist broadcast**
+              `{0}delbl` (chatid)
+          **View all chat from blacklist broadcast**
+              `{0}listbl`</blockquote>
+
+      <blockquote expandable>--**Bcdb Commands**--
+
+          **Add chat to broadcast db**
+              `{0}add-bcdb` (chatid)
+          **Delete chat to broadcast db**
+              `{0}del-bcdb` (chatid)
+          **View all chats on broadcast db**
+              `{0}list-bcdb`</blockquote>
+      <b>   {1}</b>
+
+  button:
+    name: "Button"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Button** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can create buttons from the text**
+              `{0}button` (reply text)</blockquote>
+      <b>   {1}</b>
+
+  calculator:
+    name: "Calculator"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Calculator**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Get inline calculator**
+              `{0}calc`</blockquote>
+      <b>   {1}</b>
+
+  carbon:
+    name: "Carbon"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Carbon**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can generate carbonara from text**
+              `{0}carbon` (reply text)</blockquote>
+      <b>   {1}</b>
+
+  cat:
+    name: "Cat"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Cat**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can get random image cute cats**
+              `{0}cats`</blockquote>
+      <b>   {1}</b>
+
+  chatai:
+    name: "ChatAI"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **ChatAI**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can answer to ai**
+              `{0}ask` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  chats:
+    name: "Chats"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **Chats**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can delete all message user from chat**
+              `{0}cc` (username/reply user)
+          **You can clear all history chat from bot**
+              `{0}endchat bot`
+          **You can clear all history chat from private messages**
+              `{0}endchat private`
+          **This command will clear all history chat from bot and private messages**
+              `{0}endchat all`
+          **You can clear history chat from target**
+              `{0}endchat` (username/reply user)</blockquote>
+
+      <blockquote expandable>--**Chats Commands**--
+
+          **You can create a channel with this command**
+              `{0}create ch`
+          **You can create a super group with this command**
+              `{0}create gc`
+          **You can get invite link chats**
+              `{0}getlink` (chatid: opsional, admins only) (2: for member limit)
+          **Check total members from chat**
+              `{0}cekmember`
+          **Get online members from chat**
+              `{0}cekonline`
+          **Get total messages user from chat**
+              `{0}cekmsg` (username/reply user)</blockquote>
+      <b>   {1}</b>
+
+  chord:
+    name: "Chord"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Chord**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can get chord from the songs**
+              `{0}chord` (title)</blockquote>
+      <b>   {1}</b>
+
+  cardinfo:
+    name: "Cardinfo"
+    category: "User 👥"
+    help: |
+      <blockquote>Command Help **Cardinfo**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Generate card info style 1**
+              `{0}pcard` (username/reply user)
+
+          **Generate card info style 2**
+              `{0}pcard2` (username/reply user)</blockquote>
+      <b>   {1}</b>
+
+  clone:
+    name: "Clone"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Clone**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Clone user profile**
+              `{0}clone` (username/reply user)
+          **Restore own profile**
+              `{0}clone restore`</blockquote>
+      <b>   {1}</b>
+  
+  comic:
+    name: "Comic"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Comic**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Get news update Comic**
+              `{0}comic`</blockquote>
+      <b>   {1}</b>
+
+  convert:
+    name: "Convert"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Convert**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Convert message stiker to photo if you want**
+              `{0}toimg` (reply sticker)
+          **You can change photo to sticker with this command**
+              `{0}tosticker` (reply image)
+          **You can convert video  to gif**
+              `{0}togif` (reply video)
+          **You can extract or convert the audio from replied video**
+              `{0}toaudio` (reply video)</blockquote>
+      <b>   {1}</b>
+
+  copy:
+    name: "Copy"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Copy**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **This command can steal or get message**
+              `{0}copymsg`.</blockquote>
+      <b>   {1}</b>
+
+  cuaca:
+    name: "Cuaca"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Cuaca** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Get weather information of the country**
+              `{0}cuaca` (country)</blockquote>
+      <b>   {1}</b>
+
+  dalle:
+    name: "Dalle"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Dalle**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can generate image** 
+              `{0}dalle` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  deepseek:
+    name: "Deepseek"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Deepseek**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can answer question to deepseek ai** 
+              `{0}deepseek` (question)</blockquote>
+      <b>   {1}</b>
+
+  dmute:
+    name: "Dmute"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Dmute**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Added user to database dmute**
+              `{0}dmute` (username)
+          **Remove user from src.database dmute**
+              `{0}undmute` (number)
+          **View user on dmute database**
+              `{0}getdmute`</blockquote>
+      <b>   {1}</b>
+
+  donghua:
+    name: "Donghua"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Donghua**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Get news update Donghua**
+              `{0}donghua`</blockquote>
+      <b>   {1}</b>
+
+  download:
+    name: "Download"
+    category: "Downloader 📥"
+    help: |
+      <blockquote>Command Help **Download**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can download any media from link**
+              `{0}dl` (url)
+
+          **Supported links**:
+              - instagram
+              - pinterest
+              - twitter
+              - telegram
+              - tiktok
+              - spotify
+              - threads
+              - youtube</blockquote>
+      <b>   {1}</b>
+  
+  emoji:
+    name: "Emoji"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Emoji**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can set ping emoji with this command**
+              `{0}setemoji ping` (emoji)
+          **You can set uptime emoji with this command**
+              `{0}setemoji uptime` (emoji)
+          **You can set profile emoji with this command**
+              `{0}setemoji profil` (emoji)
+          **You can set robot emoji with this command**
+              `{0}setemoji robot` (emoji)
+
+          **You can set msg emoji with this command**
+              `{0}setemoji msg` (emoji)
+          **You can set warn emoji with this command**
+              `{0}setemoji warn` (emoji)
+          **You can set block emoji with this command**
+              `{0}setemoji block` (emoji)
+          **You can set gagal emoji with this command**
+              `{0}setemoji gagal` (emoji)
+          
+          **You can set sukses emoji with this command**
+              `{0}setemoji sukses` (emoji)
+          **You can set owner emoji with this command**
+              `{0}setemoji owner` (emoji)
+          **You can set klip emoji with this command**
+              `{0}setemoji klip` (emoji)
+          **You can set net emoji with this command**
+              `{0}setemoji net` (emoji)
+
+          **You can set up emoji with this command**
+              `{0}setemoji up` (emoji)
+          **You can set down emoji with this command**
+              `{0}setemoji down` (emoji)
+          **You can set speed emoji with this command**
+              `{0}setemoji speed` (emoji)
+          **You can set proses emoji with this command**
+              `{0}setemoji proses` (emoji)
+          **You can set status emoji with this command**
+              `{0}setemoji status` (emoji)
+              
+          **You can set id emoji or media with this command**
+              `{0}id` (reply message)
+          **Get all youre emoji set**
+              `{0}getemoji`
+          **You can enable emoji**
+              `{0}setemoji emoji on`
+          **You can disable emoji**
+              `{0}setemoji emoji off`
+          
+          
+      **Note**: Emoji status only working on premium users.</blockquote>
+      <b>   {1}</b>
+
+  extras:
+    name: "Extras"
+    category: "User 👥"
+    help: |
+      <blockquote>Command Help **Extras**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can leave all channel from your account, except youre admin and blacklist leave**
+              `{0}leave channel`
+          **You can leave all channel and group, except youre admin and blacklist leave**
+              `{0}leave global`
+          **You can leave all chat group if you restricted**
+              `{0}leave mute`
+          **You can leave all chat group, except youre admin and blacklist leave**
+              `{0}leave group`
+
+          **You can leave this chat now**
+              `{0}kickme`
+          **This command for check, where you has been restricted from chat**
+              `{0}getmute`
+          **You can join to chat use id, url, or username**
+              `{0}join` (chatid)</blockquote>
+
+      <blockquote expandable>--**BL-Leave Commands**--
+
+          **Add chat to blacklist leave if you want**
+              `{0}bl-leave` (chatid)
+          **Delete chat from blacklist leave from  your account**
+              `{0}unbl-leave` (chatid)
+          **You can view all chats on blacklist leave**
+              `{0}getbl-leave`
+          **Or you can clear or delete all chats on blacklist leave**
+          `{0}cleardb-leave`
+
+      **Note**: For the blacklist leave, when you use the leave command then you will not leave from db leave blacklist. </blockquote>
+      <b>   {1}</b>
+
+  fake:
+    name: "Fake"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Fake**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can fake send typing to chat, default duration is 3600 seconds**
+              `{0}fake` (action) (duration)</blockquote>
+      <b>   {1}</b>
+
+  fake-2:
+    name: "Fake-2"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Fake 2**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Fake WhatsApp message**
+              `{0}wa` (reply message)
+          **Fake Instagram post**
+              `{0}ig` (reply message)
+          **Fake Twitter post**
+              `{0}tweet` (reply message)</blockquote>
+      <b>   {1}</b>
+
+  fonts:
+    name: "Fonts"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Fonts**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can make text to awesome from this command**
+              `{0}font` (text/reply text)</blockquote>
+      <b>   {1}</b>
+
+  markdown:
+    name: "Markdown"
+    category: "Utility 🔧"
+    help: "<blockquote>**To view markdown format please click on the button below.**</blockquote>"
+
+  games:
+    name: "Games"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Games**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can send inline catur game to chat**
+              `{0}catur`
+          **For this command, you can send inline random games to this chat**
+              `{0}game`</blockquote>
+      <b>   {1}</b>
+
+  gemini:
+    name: "Gemini"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Gemini**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can answer question to Gemini ai** 
+              `{0}gemini` (question) 
+          **You can answer about image to Gemini ai** 
+              `{0}gemini` (reply photo) (question) 
+          **You can asnwer about video to Gemini ai** 
+              `{0}gemini` (reply video) (question)</blockquote>
+      <b>   {1}</b>
+
+  gempa:
+    name: "Gempa"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Gempa**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can check information gempa today's**
+              `{0}gempa`</blockquote> 
+      <b>   {1}</b>
+
+  genai:
+    name: "Genai"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Genai**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can generate image naked girl**
+              `{0}genai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  mail:
+    name: "Mail"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Temp Mail**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can generate fake email from this command**
+              `{0}mail gen`
+          **After you generate fake mail, get otp from this command**
+              `{0}mail otp` (id)
+          **You can view list email after you generated**
+              `{0}mail list`</blockquote>
+      <b>   {1}</b>
+
+  global:
+    name: "Global"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **Global**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can global banned user from all chats youre admins**
+              `{0}gban` (username)
+          **Un-global ban user from all chats youre admins**
+              `{0}ungban` (username)
+          **View user you have gbanned**
+              `{0}gbanlist`</blockquote>
+          
+      <blockquote expandable>--**Gmute Commands**--
+
+          **Mute the user from all chats youre admins**
+              `{0}gmute` (username)
+          **Un-global mute the user from all chats youre admins**
+              `{0}ungmute` (username)
+          **View user you have gmuted**
+              `{0}gmutelist`</blockquote>
+
+      <blockquote expandable>--**Other Commands**--
+
+          **Kick user from all chat youre admnins**
+              `{0}kickall` (username)</blockquote>
+      <b>   {1}</b>
+
+  graph:
+    name: "Graph"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Graph**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can upload text or media to telegraph then get url**
+              `{0}tg` (reply text/reply media)</blockquote>
+      <b>   {1}</b>
+
+  logs:
+    name: "Logs"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Logs**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **Set your gruplog, if you set on, you will create gruplog and receive message from bot
+          for incoming private message or tag in chat group**
+              `{0}logs` (on/off)
+
+          **You can enable or disable topic mode on logs**
+              `{0}logs topic` (on/off)</blockquote>
+      <b>   {1}</b>
+
+  help:
+    name: "Help"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Help**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+
+          **You can set inline help media**
+              `{0}help picture`
+
+          **You can disable inline help media**
+              `{0}help disable`
+
+          **View all plugins**
+              `{0}help`</blockquote>
+
+      <b>   {1}</b>
+  
+  ignore:
+    name: "Ignore"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Ignore**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can disable plugins if you want**
+          `{0}ignore` (name plugins)
+        **You can enable plugins if you want**
+          `{0}reignore` (name plugins)
+        **You can view disabled plugins**
+          `{0}ignored`</blockquote>
+          
+      <blockquote expandable>--**Sudo Commands**--
+        **You can disable plugins for sudo users**
+          `{0}ignore sudo` (name plugins)
+        **You can enable plugins for sudo users**
+          `{0}reignore sudo` (name plugins)
+        **You can view disabled plugins for sudo users**
+          `{0}ignored sudo`</blockquote>
+      <b>   {1}</b>
+  
+  image:
+    name: "Image"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Image**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can remove background from image**
+          `{0}rbg` (reply image)</blockquote>
+      
+      <blockquote expandable>--**Other Commands**--
+        **Try your self**
+          `{0}grayscale` (reply image)
+          `{0}sepia` (reply image)
+          `{0}invert` (reply image)
+          `{0}blur` (reply image)
+          `{0}sharpen` (reply image)
+          `{0}deepfry` (reply image)
+          `{0}hell` (reply image)</blockquote>
+      
+      <blockquote expandable>--**Search Commands**--
+        **Get awesome image for wallpaper**
+          `{0}wall`
+        **Get beautiful anime image**
+          `{0}waifu`
+        **Get image with your command**
+          `{0}pic` (prompt)
+        **Get gif with your command**
+          `{0}gif` (prompt)</blockquote>
+      <b>   {1}</b>
+  
+  img2text:
+    name: "Img2text"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Img2 Text**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Get prompt command for generate image from reply image**
+          `{0}img2text` (reply to image)</blockquote>
+      <b>   {1}</b>
+  
+  info:
+    name: "Info"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Info**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can get information about user**
+          `{0}info` (username/reply user)
+        **You can get statistics your account**
+          `{0}mestats`</blockquote>
+      <b>   {1}</b>
+  
+  inline:
+    name: "Inline"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Inline**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Open help**
+          `@{0} help`
+        **Open calculator**
+          `@{0} calc`
+        **Inline search Google**
+          `@{0} google (query)`
+        **Inline search LK21**
+          `@{0} lk21 (query)`
+        **Inline search Youtube**
+          `@{0} yt (query)`
+        **Inline search Tiktok**
+          `@{0} tt (query)`
+        **Inline search Pinterest**
+          `@{0} pint (query)`
+        **Inline search Spotify**
+          `@{0} spot (query)`</blockquote>
+      <b>   {1}</b>
+  
+  invite:
+    name: "Invite"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Invite**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can invite user or multiple user to chat**
+          `{0}invite` (username) or (username1, username2)
+        **You can invite all user from other chat**
+          `{0}inviteall` (usernamegc)</blockquote>
+      <b>   {1}</b>
+  
+  kbbi:
+    name: "Kbbi"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Kbbi**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Search words from KBBI**
+          `{0}kbbi` (text/reply text)</blockquote>
+      <b>   {1}</b>
+  
+  wapak:
+    name: "Wapak"
+    category: "Religion 📚"
+    help: |
+      <blockquote>Command Help **Wapak**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can check wapak of person**
+          `{0}wapak` (reply user/username)</blockquote>
+      <b>   {1}</b>
+  
+  locks:
+    name: "Locks"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **Locks**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **To view lock type**
+          `{0}locktypes`
+        **View permisson from chat**
+          `{0}locks`
+        **You can lock some permission from chat**
+          `{0}lock` (type)
+        **You can unlock some permission from chat**
+          `{0}unlock` (type)</blockquote>
+      <b>   {1}</b>
+
+  maker:
+    name: "Maker"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Maker**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can make effect for photo**
+          `{0}maker` (command) (reply photo)
+        **Available command:**
+        - `sertifikat`</blockquote>
+      <b>   {1}</b>
+
+  maps:
+    name: "Maps"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **Maps**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Get rute for location** 
+          `{0}maps` (addres) </blockquote>
+      <b>   {1}</b>
+
+  memify:
+    name: "Memify"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Memifiy**</blockquote> 
+      <blockquote expandable>--**Basic Commands**--
+        **Add text on top the sticker**
+          `{0}mmf text` (reply sticker)
+        **Add text on bottom the sticker**
+          `{0}mmf ;text` (reply sticker)</blockquote>
+      <b>   {1}</b>
+
+  metaai:
+    name: "MetaAi"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **MetaAi**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can answer question to MetaAi** 
+          `{0}metaai` (question) 
+        **You can answer about image to MetaAi ai** 
+          `{0}metaai` (prompt)</blockquote>
+      <b>   {1}</b>
+
+  news:
+    name: "News"
+    category: "Search 🔍"
+    help: |
+      <blockquote>Command Help **News**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can get news from CNN Indonesia**
+          `{0}news`</blockquote>
+      <b>   {1}</b>
+
+  notes:
+    name: "Notes"
+    category: "User 👥"
+    help: |
+      <blockquote>Command Help **Notes**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can save message with this command**
+          `{0}save` (note name) (reply message)
+        **Get saved message you are**
+          `{0}get` (note name)
+        **View all saved note**
+          `{0}notes`
+        **You can clear or delete the one note or many note**
+          `{0}clear` (note name) or (name1, name2, name2)
+        **For this command you can delete all saved note**
+          `{0}clear all`</blockquote>
+      <b>   {1}</b>
+
+  ocr:
+    name: "Ocr"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Ocr**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **This command can get text from the image**
+          `{0}ocr` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  pantun:
+    name: "Pantun"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Pantun**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can create pantun with the theme**
+          `{0}pantun percintaan` 
+          `{0}pantun bijak`
+          `{0}pantun masa depan`
+          `{0}pantun motivasi`
+          `{0}pantun jenaka`
+          `{0}pantun nasihat`
+          `{0}pantun agama`
+          `{0}pantun random`</blockquote>
+        
+      <blockquote expandable>--**Tebakan Commands**--
+        **You can create tebakan with the theme**
+          `{0}tebakan percintaan` 
+          `{0}tebakan bijak`
+          `{0}tebakan masa depan`
+          `{0}tebakan motivasi`
+          `{0}tebakan jenaka`
+          `{0}tebakan nasihat`
+          `{0}tebakan agama`
+          `{0}tebakan random`</blockquote>
+        
+      <blockquote expandable>--**Lelucon Commands**--
+        **You can create lelucon with the theme**
+          `{0}lelucon percintaan` 
+          `{0}lelucon bijak`
+          `{0}lelucon masa depan`
+          `{0}lelucon motivasi`
+          `{0}lelucon jenaka`
+          `{0}lelucon nasihat`
+          `{0}lelucon agama`
+          `{0}lelucon random`</blockquote>
+        
+      <blockquote expandable>--**Quotes Commands**--
+        **You can create quotes with the theme**
+          `{0}quotes percintaan` 
+          `{0}quotes bijak`
+          `{0}quotes masa depan`
+          `{0}quotes motivasi`
+          `{0}quotes jenaka`
+          `{0}quotes nasihat`
+          `{0}quotes agama`
+          `{0}quotes random`</blockquote>
+        
+      <blockquote expandable>--**Puisi Commands**--
+        **You can create puisi with the theme**
+          `{0}puisi percintaan` 
+          `{0}puisi bijak`
+          `{0}puisi masa depan`
+          `{0}puisi motivasi`
+          `{0}puisi jenaka`
+          `{0}puisi nasihat`
+          `{0}puisi agama`
+          `{0}puisi random`</blockquote>
+      <b>   {1}</b>
+  
+  pastebin:
+    name: "Pastebin"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Pastebin** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can post text to pastebin**
+          `{0}paste` (reply text/document)</blockquote>
+      <b>   {1}</b>
+
+  pmpermit:
+    name: "PMPermit"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **PMPermit** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Set to on pmpermit**
+          `{0}pmpermit set on`
+        **Set to off pmpermit**
+          `{0}pmpermit set off`
+        **You can set media to your pmpermit, media can be set photo, video**
+          `{0}pmpermit media` (reply media)
+        **You can change costum text to your pmpermit message**
+          `{0}pmpermit teks` (text/reply text)
+        **You can set warning pmpermit for incoming message**
+          `{0}pmpermit warn` (number) or 10
+        **You can disable inline button**
+          `{0}pmpermit inline` (off) or (on) for enable it
+        **For this command, you can get status, text, warn, and media from pmpermit or you can see example below**
+          `{0}pmpermit get` (query)</blockquote>
+
+      <blockquote expandable>--**Settings Commands**--
+        **This command for approve user message**
+          `{0}ok`
+        **This command for disapprove user message**
+          `{0}no`
+        **This command for enable auto approve**
+          `{0}pmpermit auto ok on`
+        **This command for disable auto approve**
+          `{0}pmpermit auto ok off`
+        **Delete user from approved database**
+          `{0}pmpermit disapproved @username`
+        **Delete all user from approved database**
+          `{0}pmpermit disapproved all`</blockquote>
+        
+      <blockquote expandable>--**Example**--
+        `{0}pmpermit get status`
+        `{0}pmpermit get teks`
+        `{0}pmpermit get warn`
+        `{0}pmpermit get approved`
+        `{0}pmpermit get media`</blockquote>
+      <b>   {1}</b>
+
+  prefix:
+    name: "Prefix"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Prefix**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can set handler or trigger to your userbot**
+          `{0}setprefix` (trigger/symbol)</blockquote>
+      <b>   {1}</b>
+
+  primbon:
+    name: "Primbon"
+    category: "Religion 📚"
+    help: |
+      <blockquote>Command Help **Primbon**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Search primbon for arti nama**
+          `{0}artinama` (question)
+        **Search primbon for tafsir mimpi**
+          `{0}artimimpi` (question)
+        **Search primbon for zodiak**
+          `{0}zodiak` (query)</blockquote>
+      <b>   {1}</b>
+
+  profile:
+    name: "Profile"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Profile** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **This command for check list your admins group**
+          `{0}adminlist`
+        **Get stats your account, like group counts, channel, bot, private messages**
+          `{0}mestats`
+        **You can block the user if you want**
+          `{0}block` (username/reply user)
+        **Unblock the user**
+          `{0}unblock` (username/reply user)</blockquote>
+
+      <blockquote expandable>--**Profile Commands**--
+        **You can set new username to your account**
+          `{0}setuname` (text/reply text)
+        **You delete the username from your account**
+          `{0}remuname`
+        **You can change bio from your account**
+          `{0}setbio` (text/reply text)
+        **You can set new name to your account**
+          `{0}setname` (text/reply text)
+        **You can set new profile photo to your account**
+          `{0}setpp` (reply media)</blockquote>
+      <b>   {1}</b>
+
+  qrcode:
+    name: "Qrcode"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Qr-Code** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Generate image qrcode from text**
+          `{0}qr gen` (code)
+        **Get text code from qr image**
+          `{0}qr read` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  quote:
+    name: "Quote"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Quote**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can make quote from text random color**
+          `{0}q` (reply message)
+        **You can make quote from text using costum color**
+          `{0}q pink` (reply message)
+        **You can make fake quote user the message with this message**
+          `{0}q @navyfavbot` (reply message)
+        **You can make fake quote user with replies and costum color**
+          `{0}q @navyfavbot pink -r` (reply message)</blockquote>
+
+      <blockquote expandable>--**Extras Commands**--
+        **You can make quote text with replies**
+          `{0}q -r` (reply message)
+        **You can make quote text with replies and costum color**
+          `{0}q -r pink` (reply message)
+        **You can make more quote text**
+          `{0}q 5 ` (reply message)
+        **You can make more quote text using costum color**
+          `{0}q 5 pink` (reply message)
+        **Get supported color for quote**
+          `{0}qcolor`</blockquote>
+
+      <blockquote expandable>--**Other Commands**--
+        **You can make quote costum**
+          `{0}mq`
+        **You can make quote iphone fake**
+          `{0}iqc`</blockquote>
+      <b>   {1}</b>
+  
+  quran:
+    name: "Qur'an"
+    category: "Religion 📚"
+    help: |
+      <blockquote>Command Help **Qur'an**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Get information from surah, like audio, qory, place and story of surah**
+          `{0}surat` (name)
+        **View all name surah**
+          `{0}listsurah`</blockquote>
+      <b>   {1}</b>
+
+  reaction:
+    name: "Reaction"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **Reaction** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Give reactions to chat with costum emoji or random**
+          `{0}react` (chatid) (emoji/random)
+        **Give many reactions to 1 message with active userbot**
+          `{0}react2` (reply message) (emoji/random)
+        **Stop task reaction with taskid**
+          `{0}cancel` (taskid)
+          </blockquote>
+      <b>   {1}</b>
+
+  record:
+    name: "Record"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Record**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Start recording**
+          `{0}record start` (name)
+        **Stop recording**
+          `{0}record stop`
+        **List recording**
+          `{0}record list`
+        **Status recording**
+          `{0}record status`</blockquote>
+      <b>   {1}</b>
+
+  remini:
+    name: "Remini"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Remini HD**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Enchancer image to hd** 
+          `{0}remini` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  history:
+    name: "History"
+    category: "User 👥"
+    help: |
+      <blockquote>Command Help **History** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Get history name from user you want**
+          `{0}sg` (userid/username)</blockquote>
+      <b>   {1}</b>
+
+  saweria:
+    name: "Saweria"
+    category: "Payment 💳"
+    help: |
+      <blockquote>Command Help **Saweria** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can login to saweria with this command**
+          `{0}saweria login` (reply message with email and username)
+        **You can create a new payment with amount**
+          `{0}saweria qris` (5000 beli kopi)
+      **Note**: if you want use this feature, please login first.</blockquote>
+      <b>   {1}</b>
+
+  settings:
+    name: "Settings"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Settings**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can set costum text ping**
+          `{0}set_text ping` (text/reply text)
+        **You can set costum text uptime**
+          `{0}set_text uptime` (text/reply text)
+        **You can set costum text owner**
+          `{0}set_text owner` (text/reply text)
+          
+        **You can set costum text ubot**
+          `{0}set_text ubot` (text/reply text)
+        **You can set costum text sukses gcast**
+          `{0}set_text sukses` (text/reply text)
+        **You can set costum text proses**
+          `{0}set_text proses` (text/reply text)
+        **You can set costum text inline help**
+          `{0}set_text help` (text/reply text)
+
+      **Note:** Use `{0}ping` to check the changes and `{0}help`</blockquote>
+      <b>   {1}</b>
+
+  spam:
+    name: "Spam"
+    category: "Automation 📡"
+    help: |
+      <blockquote>Command Help **Spam**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Send spam with delay**
+          `{0}dspam` (reply message) (amount) (delay)
+        **Send spam without delay**
+          `{0}spam` (reply message) (amount)
+        **Cancel task spam**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  spambot:
+    name: "Spambot"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Spambot**</blockquote> 
+      <blockquote expandable>--**Basic Commands**--
+        **Check your status account from limit @spambot**
+          `{0}limit`</blockquote>
+      <b>   {1}</b>
+
+  starnest:
+    name: "Starnest"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Starnest**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can generate image using Starnest** 
+          `{0}starnest` (prompt) </blockquote>
+      <b>   {1}</b>
+
+  sticker:
+    name: "Sticker"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Sticker**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Add sticker to your pack**
+          `{0}kang` (reply sticker)
+        **Add pack to new your pack**
+          `{0}addpack` (reply sticker)
+        **Delete sticker from your pack**
+          `{0}unkang` (reply sticker)</blockquote>
+      <b>   {1}</b>
+
+  story:
+    name: "Story"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Story**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can post media to telegram story** 
+          `{0}story post` (reply media)
+        **Get all stories on your account**
+          `{0}story cek`
+        **You can delete story with this command**
+          `{0}story del` (strory id)
+        **You can copy story from user to your story**
+          `{0}story copy` (link story)
+        **You can steal story from user**
+          `{0}story get` (link story)</blockquote>
+      <b>   {1}</b>
+
+  music:
+    name: "Music"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Music**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Use `v` for play video**
+          `{0}play` (title) or playlist to play playlist
+          `{0}vplay` (title)
+        **Resume playing**
+          `{0}resume`
+        **Pause playing**
+          `{0}pause`
+        **Skip playing**
+          `{0}skip`
+        **End playing**
+          `{0}end`</blockquote>
+          
+      <blockquote expandable>--**Channels Commands**--
+        **Playing to channel, use `v` for playing video**
+          `{0}cplay` (title) 
+          `{0}cvplay` title
+        **Resume playing channel**
+          `{0}cresume`
+        **Pause playing channel**
+          `{0}cpause`
+        **Skip playing channel**
+          `{0}cskip`
+        **End playing channel**
+          `{0}cend`
+        **Linked channel to chat**
+          `{0}channelplay linked`
+        **Disable linked channel**
+          `{0}channelplay disable`
+        **Check linked playback channel**
+          `{0}channelplay status`</blockquote>
+        
+      <blockquote expandable>--**Other Commands**--
+        **Set volume playing, then try leave voice chat and join again**
+          `{0}volume` (1-200)
+        **Get playlist playing now**
+          `{0}playlist`</blockquote>
+      <b>   {1}</b>
+  
+  sudoers:
+    name: "Sudoers"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Sudoers**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Add user to sudo user**
+          `{0}addsudo` (username/reply user)
+        **Remove user from sudo user**
+          `{0}delsudo` (username/reply user)
+        **Get all user from sudo user**
+          `{0}sudolist`
+        **You can delete all user from sudo user with this command**
+          `{0}delsudo all`</blockquote>
+      <b>    {1}</b>
+
+  tagall:
+    name: "Tagall"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **Tagall**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Tag member from chat**
+          `{0}tagall` (text/reply text)
+        **Tag only admins from chat**
+          `@admins` (text/reply text)
+        **Stop task tag**
+          `{0}cancel` (taskid)</blockquote>
+      <b>   {1}</b>
+
+  textgen:
+    name: "Textgen"
+    category: "Ai 🤖"
+    help: |
+      <blockquote>Command Help **Text Generator**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Get help prompt command for generate image ai for maximal result**
+          `{0}textgen`</blockquote>
+      <b>   {1}</b>
+
+  tiny:
+    name: "Tiny"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Tiny**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can resize the sticker to small**
+          `{0}tiny` (reply image)</blockquote>
+      <b>   {1}</b>
+
+  toxic:
+    name: "Toxic"
+    category: "Fun 🎮"
+    help: |
+      <blockquote>Command Help **Toxic**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **For toxic to people**
+          **`{0}ngentot` | `{0}hina` 
+          `{0}ngatain` | `{0}ngaca` 
+          `{0}goblok` | `{0}alay` 
+          `{0}yatim` | `{0}kontol`**</blockquote>
+
+      <blockquote expandable>--**Others Commands**-- 
+        **Use alphabet to toxic**
+          **`{0}a` | `{0}e` | `{0}i` | `{0}m` | `{0}r` | `{0}v`
+          `{0}b` | `{0}f` | `{0}j` | `{0}n` | `{0}s` | `{0}w`
+          `{0}c` | `{0}g` | `{0}k` | `{0}o` | `{0}t` | `{0}x`
+          `{0}d` | `{0}h` | `{0}l` | `{0}p` | `{0}u` | `{0}z`**</blockquote>
+      <b>   {1}</b>
+
+  translate:
+    name: "Translate"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Translate**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Translate message to other language**
+          `{0}tr` (text/reply text)
+        **Set default language for translate**
+          `{0}setlang` (lang code)
+        **You can view list language code country**
+          `{0}lang`</blockquote>
+      <b>   {1}</b>
+
+  vctools:
+    name: "Vctools"
+    category: "Chat 💬"
+    help: |
+      <blockquote>Command Help **VcTools**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Start voice chat group/channel**
+          `{0}startvc` 
+        **End voice chat group/channel**
+          `{0}stopvc`
+        **Join voice chat group/channel**
+          `{0}joinvc` (chatid)
+        **Leave voice chat group/channel**
+          `{0}leavevc` (chatid)</blockquote>
+
+      <blockquote expandable>--**Others Commands**--
+        **Check listeners from voice chat**
+          `{0}listeners`
+        **Edit title voice chat group**
+          `{0}vctitle` (title)</blockquote>
+      <b>   {1}</b>
+
+  video:
+    name: "Video"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Maker**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Make some split from video**
+          `{0}vidsplit` (duration seconds) (reply video)
+        
+        **Make text to stick**
+          `{0}vidstick` (text up;text bot)
+
+        **Convert video to gif**
+          `{0}vidgif`
+        
+        **Adding text to video**
+          `{0}vidtext` (text up;text bot) (reply video)
+
+        **Trim video start from end **
+          `{0}vidtrim` (start time;end time) (reply video)
+        
+        **Change video speed**
+          `{0}vidspeed` (speed)</blockquote>
+      <b>   {1}</b>
+
+  voice:
+    name: "Voice"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Voice**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **You can convert text to voice**
+          `{0}tts` (text/reply text)
+        **You can convert text from voice**
+          `{0}stt` (reply audio)
+        **You can extract instruments from media**
+          `{0}vremover` (reply audio)</blockquote>
+      <b>   {1}</b>
+
+  webdl:
+    name: "Webdl"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Webdl**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Get html code from url**
+          `{0}webdl` (url)</blockquote>
+      <b>   {1}</b>
+
+  webshot:
+    name: "Webshot"
+    category: "Utility 🔧"
+    help: |
+      <blockquote>Command Help **Webshot** </blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Get screenshot web from url**
+          `{0}webss` (device) (url)
+        **List of device**
+          `hp`
+          `web`
+          `tablet`</blockquote>
+      <b>   {1}</b>
+
+  writer:
+    name: "Writer"
+    category: "Media 🎨"
+    help: |
+      <blockquote>Command Help **Writer**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Create a written message**
+          `{0}write` (reply message)</blockquote>
+      <b>   {1}</b>
+  
+  language:
+    name: "Language"
+    category: "System ⚙️"
+    help: |
+      <blockquote>Command Help **Language**</blockquote>
+      <blockquote expandable>--**Basic Commands**--
+        **Set userbot language**
+          `{0}ublang`</blockquote>
+      <b>   {1}</b>
+  vip:
+    name: "Vip"
+    category: "Payment 💳"
+    help: |
+        <blockquote>**Vip Commands Help**</blockquote>
+        <blockquote expandable>--**Basic Commands**--
+            **Create vip payment**
+            `{0}getvip` (chat_id) (price)
+            **Check vip member**
+            `{0}cekmemvip` (username) (chat_id)
+
+            **Note**:
+            To use this feature, login to Saweria first.</blockquote>
+        <b>   {1}</b>
+
+vip_valid: |
+  {0}**Wrong format!**
+
+  **Use format:** `{1} chat_id price`
+  **Example:** `{1} -100398394983 15000`
+
+  **If more than 1 channel use separator** `,`
+  **Example:** `{1} -100398394983,-100123456789 15000`
+
+  **Note:**
+  • Make sure you are admin in VIP channel/group
+  • Price applies to all channels
+  • Separate chat_id with comma without spaces
+
+vip_ch_notvalid: "{0}**The following channels are invalid:**\n{1}"
+vip_notvalid_all: "{0}**No valid channels found to create payment link!**"
+vip_cekmem_valid: |
+  {0}**Wrong format!**
+
+  **Use:**
+  • `{1} (reply to message) chat_id_vip`
+  • `{1} user_id/username chat_id_vip`
+
+  **Example:**
+  • `{1} -100123456789` (reply to user message)
+  • `{1} 123456789 -100123456789`
+  • `{1} @username -100123456789`
+
+uservip_ischannel: |
+  {0}**User is a VIP member!**
+
+  **User:** {1}
+  **Channel:** {2}
+  **Status:** Active as VIP
+
+  **Access Rights:**
+  • VIP Subscription
+  • Still in channel
+
+vipmem_getlink: |
+  {0}**User is VIP but has left!**
+
+  **User:** {1}
+  **Channel:** {2}
+  **Status:** Registered VIP, left channel
+
+  **{3} New Invite Link:**
+  `{4}`
+
+  **{5}Note:**
+  • Link can only be used once
+  • Give this link to user
+  • Link created specifically for this user
+
+vipmem_notmem: |
+  {0}**User is not a VIP member!**
+
+  **User:** {1}
+  **Channel:** {2}
+  **Status:** Not registered as VIP
+
+inline_vip:
+  msg_pay: |
+      **💳 VIP PAYMENT**
+          
+      **💰 Amount:** {0}
+      **• {1}**
+      
+      **📋 Channel Details:**
+
+  msg_detail: |
+
+      **📊 Transaction Info:**
+      • **Transaction ID:** `{0}`
+      • **Time:** {1}
+      • **Expiry:** {2} ({3})
+      
+      **📱 How to Pay:**
+      1. Scan QRIS above
+      2. Pay exact amount
+      3. Wait for automatic confirmation
+      
+      ✅ Payment will be verified automatically.
+      **Thank you for using our service!** 🙏
+
+  msg_timeout: |
+      {0} **Payment time expired**
+
+      Transaction `{1}` has been cancelled.
+      Please create new transaction to continue.
+
+  msg_sukses: |
+      **✅ PAYMENT SUCCESSFUL**
+
+      **📦 {0}**
+      **💰 Amount:** {1}
+      **📝 Transaction ID:** `{2}`
+      **⏰ Time:** {3}
+
+      **🔗 Your VIP Links:**
+
+  msg_sukses2: |
+
+      **📌 Instructions:**
+      1. Click links above to join
+      2. Links can only be used once
+      **Thank you for subscribing to VIP!** 🎉
+
+web_title_docs: "Documentation"
+web_title_features: "Feature Settings"
+web_title_langs: "Language"
+web_btn_back: "⬅️ Back"
+web_loading: "Loading..."
+web_nav_docs: "Docs"
+web_nav_feat: "Features"
+web_nav_lang: "Language"
+web_feat_note: "For autobc and autofw, please add messages or links first according to the command help.<br><br>For Group Log, if you have never enabled Logs before, activate it directly via the command on Telegram."
+web_feat_gruplog_warn: "Enable Grouplog via command .logs on in Telegram!"
+web_nav_buy: "Buy"
+policy_trial: |
+  <blockquote expandable>
+  🎟️ **Userbot Free Trial**
+
+  🔹 This trial was created specifically for those of you who want to try our userbot features.  
+  ⏰ **Active period: 12 hours**  
+  Why only 12 hours?  
+  ➡️ To **avoid misuse & account theft**, trials are limited to stay safe.  
+
+  ⚠️ **Disclaimer / Warning:**  
+  We are **not responsible** if your account is limited or banned from Telegram when using this trial.  
+  Use wisely ⚡
+
+  Do you want to continue this trial?
+  </blockquote>

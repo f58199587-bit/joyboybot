@@ -1,0 +1,420 @@
+import asyncio
+import os
+import shutil
+import traceback
+
+from pyrogram import enums
+from pyrogram.errors import BadRequest, PeerIdInvalid, StickersetInvalid
+from pyrogram.file_id import FileId
+from pyrogram.raw.functions.messages import GetStickerSet, SendMedia
+from pyrogram.raw.functions.stickers import (
+    AddStickerToSet,
+    CreateStickerSet,
+    RemoveStickerFromSet,
+)
+from pyrogram.raw.types import (
+    DocumentAttributeFilename,
+    InputDocument,
+    InputMediaUploadedDocument,
+    InputStickerSetItem,
+    InputStickerSetShortName,
+)
+
+from src.config import LOG_BACKUP, ctx
+from src.helpers import Tools, animate_proses
+
+
+async def make_pack(self, message, langs):
+    prog_msg = await message.edit_or_reply("⏳ Mengambil semua stiker dari balasan...")
+    reply = message.reply_to_message
+
+    if not reply or not reply.sticker or not reply.sticker.set_name:
+        return await prog_msg.edit("⚠️ Harap balas ke salah satu stiker dari sebuah pack.")
+
+    from_user = message.from_user
+    user = await self.resolve_peer(from_user.id)
+
+    animated = reply.sticker.is_animated
+    videos = reply.sticker.is_video
+    sticker_emoji = reply.sticker.emoji or "😄"
+
+    pack_prefix = "anim" if animated else "vid" if videos else "a"
+    packnum = 0
+
+    if len(message.command) > 1:
+        if message.command[1].isdigit():
+            packnum = int(message.command[1])
+        if len(message.command) > 2:
+            sticker_emoji = "".join(set(Tools.get_emoji_regex().findall("".join(message.command[2:])))) or sticker_emoji
+
+    packname = f"{pack_prefix}_{packnum}_{from_user.id}_by_{self.me.username}"
+    type_name = "AnimPack" if animated else "VidPack" if videos else "Pack"
+    version = f" v{packnum}" if packnum > 0 else ""
+    title = f"{from_user.first_name} {version}{type_name}"
+
+    folder = f"downloads/stickers_pack/{from_user.id}"
+    os.makedirs(folder, exist_ok=True)
+
+    try:
+        stickerset = await self.invoke(
+            GetStickerSet(
+                stickerset=InputStickerSetShortName(short_name=reply.sticker.set_name),
+                hash=0,
+            )
+        )
+        masks = stickerset.set.masks
+
+        items = []
+        count = 0
+        for doc in stickerset.documents:
+            items.append(
+                InputStickerSetItem(
+                    document=InputDocument(
+                        id=doc.id,
+                        access_hash=doc.access_hash,
+                        file_reference=doc.file_reference,
+                    ),
+                    emoji=sticker_emoji,
+                )
+            )
+            count += 1
+            if count >= 120:
+                break
+
+        await prog_msg.edit("🚀 Membuat pack baru...")
+
+        await self.invoke(
+            CreateStickerSet(
+                user_id=user,
+                title=title,
+                short_name=packname,
+                stickers=items,
+                masks=masks,
+            )
+        )
+
+        await prog_msg.edit(
+            f"✅ <b>Paket stiker berhasil dibuat!</b>\n"
+            f"<a href=https://t.me/addstickers/{packname}>Klik di sini untuk melihat</a>"
+        )
+
+    except Exception as e:
+        print(traceback.format_exc())
+        await prog_msg.edit(f"❌ Gagal membuat pack: <code>{e}</code>")
+
+    finally:
+        shutil.rmtree(folder, ignore_errors=True)
+
+
+async def make_stickers(self, message, langs):
+    prog_msg = await message.edit_or_reply("Processing...")
+    sticker_emojis = "🤔"
+    sticker_emoji = message.command[1] if len(message.command) > 1 else sticker_emojis
+    packnum = 0
+    packname_found = False
+    resize = False
+    animated = False
+    videos = False
+    convert = False
+    reply = message.reply_to_message
+    user = await self.resolve_peer(message.from_user.id)
+
+    if reply and reply.media:
+        if reply.photo:
+            resize = True
+        elif reply.animation:
+            videos = True
+            convert = True
+        elif reply.video:
+            convert = True
+            videos = True
+        elif reply.document:
+            if "image" in reply.document.mime_type:
+                # mime_type: image/webp
+                resize = True
+            elif reply.document.mime_type in (
+                enums.MessageMediaType.VIDEO,
+                enums.MessageMediaType.ANIMATION,
+            ):
+                # mime_type: application/video
+                videos = True
+                convert = True
+            elif "tgsticker" in reply.document.mime_type:
+                # mime_type: application/x-tgsticker
+                animated = True
+        elif reply.sticker:
+            if not reply.sticker.file_name:
+                return await prog_msg.edit_text("Stiker tidak memiliki nama.")
+            if reply.sticker.emoji:
+                sticker_emoji = reply.sticker.emoji
+            animated = reply.sticker.is_animated
+            videos = reply.sticker.is_video
+            if videos:
+                convert = False
+            elif not reply.sticker.file_name.endswith(".tgs"):
+                resize = True
+        else:
+            return await prog_msg.edit_text()
+
+        pack_prefix = "anim" if animated else "vid" if videos else "a"
+        packname = f"{pack_prefix}_{message.from_user.id}_by_{self.me.username}"
+
+        if len(message.command) > 1 and message.command[1].isdigit() and int(message.command[1]) > 0:
+            # provide pack number to kang in desired pack
+            packnum = message.command.pop(1)
+            packname = f"{pack_prefix}{packnum}_{message.from_user.id}_by_{self.me.username}"
+        if len(message.command) > 1:
+            # matches all valid emojis in input
+            sticker_emoji = "".join(set(Tools.get_emoji_regex().findall("".join(message.command[1:])))) or sticker_emoji
+        filename = await self.download_media(message.reply_to_message)
+        if not filename:
+            # Failed to download
+            await prog_msg.delete()
+            return
+    elif message.entities and len(message.entities) > 1:
+        pack_prefix = "a"
+        filename = "sticker.png"
+        packname = f"c{message.from_user.id}_by_{self.me.username}"
+        img_url = next(
+            (message.text[y.offset : (y.offset + y.length)] for y in message.entities if y.type == "url"),
+            None,
+        )
+
+        if not img_url:
+            await prog_msg.delete()
+            return
+        try:
+            r = await Tools.fetch.get(img_url)
+            if r.status_code == 200:
+                with open(filename, mode="wb") as f:
+                    f.write(r.read())
+        except Exception as r_e:
+            return await prog_msg.edit_text(f"{r_e.__class__.__name__} : {r_e}")
+        if len(message.command) > 2:
+            # message.command[1] is image_url
+            if message.command[2].isdigit() and int(message.command[2]) > 0:
+                packnum = message.command.pop(2)
+                packname = f"a{packnum}_{message.from_user.id}_by_{self.me.username}"
+            if len(message.command) > 2:
+                sticker_emoji = (
+                    "".join(set(Tools.get_emoji_regex().findall("".join(message.command[2:])))) or sticker_emoji
+                )
+            resize = True
+    else:
+        return await prog_msg.edit_text("Ingin saya menebak stikernya? Harap tandai stiker.")
+    try:
+        if resize:
+            filename = Tools.resize_image(filename)
+        elif convert:
+            filename = await Tools.convert_video(filename)
+            if filename is False:
+                return await prog_msg.edit_text("Error")
+        max_stickers = 50 if animated else 120
+        while not packname_found:
+            try:
+                stickerset = await self.invoke(
+                    GetStickerSet(
+                        stickerset=InputStickerSetShortName(short_name=packname),
+                        hash=0,
+                    )
+                )
+                if stickerset.set.count >= max_stickers:
+                    packnum += 1
+                    packname = f"{pack_prefix}_{packnum}_{message.from_user.id}_by_{self.me.username}"
+                else:
+                    packname_found = True
+            except StickersetInvalid:
+                break
+        file = await self.save_file(filename)
+        media = await self.invoke(
+            SendMedia(
+                peer=(await self.resolve_peer(LOG_BACKUP)),
+                media=InputMediaUploadedDocument(
+                    file=file,
+                    mime_type=self.guess_mime_type(filename),
+                    attributes=[DocumentAttributeFilename(file_name=filename)],
+                ),
+                message=f"#Sticker kang by UserID -> {message.from_user.id}",
+                random_id=self.rnd_id(),
+            ),
+        )
+        msg_ = media.updates[-1].message
+        stkr_file = msg_.media.document
+        if packname_found:
+            await prog_msg.edit_text("Menggunakan paket stiker yang ada...")
+            await self.invoke(
+                AddStickerToSet(
+                    stickerset=InputStickerSetShortName(short_name=packname),
+                    sticker=InputStickerSetItem(
+                        document=InputDocument(
+                            id=stkr_file.id,
+                            access_hash=stkr_file.access_hash,
+                            file_reference=stkr_file.file_reference,
+                        ),
+                        emoji=sticker_emoji,
+                    ),
+                )
+            )
+        else:
+            await prog_msg.edit_text("Membuat paket stiker baru...")
+            stkr_title = f"{message.from_user.first_name}"
+            if animated:
+                stkr_title += " AnimPack"
+            elif videos:
+                stkr_title += " VidPack"
+            if packnum != 0:
+                stkr_title += f" v{packnum}"
+            try:
+                await self.invoke(
+                    CreateStickerSet(
+                        user_id=user,
+                        title=stkr_title,
+                        short_name=packname,
+                        stickers=[
+                            InputStickerSetItem(
+                                document=InputDocument(
+                                    id=stkr_file.id,
+                                    access_hash=stkr_file.access_hash,
+                                    file_reference=stkr_file.file_reference,
+                                ),
+                                emoji=sticker_emoji,
+                            )
+                        ],
+                        # animated=animated,
+                        # videos=videos,
+                    )
+                )
+            except PeerIdInvalid:
+                return await prog_msg.edit_text(
+                    "Tampaknya Anda belum pernah berinteraksi dengan saya dalam obrolan pribadi, Anda harus melakukannya dulu.."
+                )
+    except BadRequest:
+        return await prog_msg.edit_text(
+            "Paket Stiker Anda penuh jika paket Anda tidak dalam Tipe v1 /kang 1, jika tidak dalam Tipe v2 /kang 2 dan seterusnya."
+        )
+    except Exception as all_e:
+        return await prog_msg.edit_text(f"{all_e.__class__.__name__} : {all_e}")
+    else:
+        await prog_msg.edit_text(
+            f"<b>Sticker Anda Berhasil Dibuat!</b>\n<b><a href=https://t.me/addstickers/{packname}>👀 Lihat Paket Sticker Disini</a></b>\n<b>Emoji:</b> {sticker_emoji}"
+        )
+        await self.delete_messages(chat_id=LOG_BACKUP, message_ids=msg_.id, revoke=True)
+        try:
+            os.remove(filename)
+        except OSError:
+            pass
+    return
+
+
+async def remove_stickers(self, message, langs):
+    rep = message.reply_to_message.sticker
+
+    try:
+        sticker_id = rep.file_id
+        decoded = FileId.decode(sticker_id)
+        sticker = InputDocument(
+            id=decoded.media_id,
+            access_hash=decoded.access_hash,
+            file_reference=decoded.file_reference,
+        )
+        await self.invoke(RemoveStickerFromSet(sticker=sticker))
+        await message.edit_or_reply("Stiker berhasil dihapus dari paket Anda.")
+        return
+    except Exception as e:
+        await message.edit_or_reply(
+            f"Gagal menghapus stiker dari paket Anda.\n\nError: <code>{e}</code>",
+        )
+        return
+
+
+async def unkang_cmd(self, message, langs):
+
+    reply = message.reply_to_message
+    await self.unblock_user(ctx.bot.me.username)
+    if not reply or not reply.sticker:
+        return await message.edit_or_reply(langs("reply_stickers").format(self.gagal))
+
+    pros = await animate_proses(message, self.proses, langs)
+    ai = await self.forward_messages(ctx.bot.me.username, message.chat.id, message_ids=reply.id)
+    await self.send_message(ctx.bot.me.username, "/unkang", reply_to_message_id=ai.id)
+    await asyncio.sleep(0.5)
+
+    if await resleting(self, message) == "Stiker berhasil dihapus dari paket Anda.":
+        return await pros.edit(langs("sticker_rmv_fpack").format(self.sukses))
+    else:
+        return await pros.edit(langs("sticker_rmv_fail").format(self.gagal))
+
+
+async def kang_cmd(self, message, langs):
+
+    reply = message.reply_to_message
+    cekemo = self.get_arg(message)
+    await self.unblock_user(ctx.bot.me.username)
+    if not reply:
+        return await message.edit_or_reply(langs("reply_stickers").format(self.gagal))
+
+    pros = await animate_proses(message, self.proses, langs)
+    await self.send_message(ctx.bot.me.username, "/start")
+    try:
+        ai = await self.forward_messages(ctx.bot.me.username, message.chat.id, message_ids=reply.id)
+    except Exception:
+        media_msg = await self.get_messages(message.chat.id, reply.id)
+        if media_msg.photo:
+            media = await self.download_media(media_msg.photo.file_id)
+            ai = await self.send_photo(ctx.bot.me.username, media)
+        elif media_msg.video:
+            media = await self.download_media(media_msg.video.file_id)
+            ai = await self.send_video(ctx.bot.me.username, media)
+        elif media_msg.sticker:
+            media = await self.download_media(media_msg.sticker.file_id)
+            ai = await self.send_sticker(ctx.bot.me.username, media)
+        elif media_msg.animation:
+            media = await self.download_media(media_msg.animation.file_id)
+            ai = await self.send_animation(ctx.bot.me.username, media)
+    if len(message.command) == 2:
+        await self.send_message(ctx.bot.me.username, f"/kang {cekemo}", reply_to_message_id=ai.id)
+    else:
+        await self.send_message(ctx.bot.me.username, "/kang", reply_to_message_id=ai.id)
+
+    await asyncio.sleep(5)
+    async for tai in self.search_messages(ctx.bot.me.username, query="Sticker Anda Berhasil Dibuat!", limit=1):
+        await asyncio.sleep(5)
+        await tai.copy(message.chat.id)
+        await self.delete_messages(ctx.bot.me.username, tai.id)
+
+    await ai.delete()
+    return await pros.delete()
+
+
+async def addpack_cmd(self, message, langs):
+
+    reply = message.reply_to_message
+    cekemo = self.get_arg(message)
+    await self.unblock_user(ctx.bot.me.username)
+    if not reply:
+        return await message.edit_or_reply(langs("reply_stick_pack").format(self.gagal))
+
+    pros = await animate_proses(message, self.proses, langs)
+    await self.send_message(ctx.bot.me.username, "/addpack")
+    try:
+        ai = await self.forward_messages(ctx.bot.me.username, message.chat.id, message_ids=reply.id)
+    except Exception:
+        bh = await self.get_messages(message.chat.id, reply.id)
+        ai = await bh.copy(ctx.bot.me.username)
+    if len(message.command) == 2:
+        await self.send_message(ctx.bot.me.username, f"/addpack {cekemo}", reply_to_message_id=ai.id)
+    else:
+        await self.send_message(ctx.bot.me.username, "/addpack", reply_to_message_id=ai.id)
+
+    await asyncio.sleep(5)
+    async for tai in self.search_messages(ctx.bot.me.username, query="Paket stiker berhasil dibuat!", limit=1):
+        await asyncio.sleep(5)
+        await tai.copy(message.chat.id)
+        await self.delete_messages(ctx.bot.me.username, tai.id)
+
+    await ai.delete()
+    return await pros.delete()
+
+
+async def resleting(self, message):
+    return [x async for x in self.get_chat_history(ctx.bot.me.username, limit=1)][0].text

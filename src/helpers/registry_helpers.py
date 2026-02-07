@@ -421,7 +421,7 @@ class HandlerRegistry:
                 if hasattr(message, "edit_or_reply"):
                     await message.edit_or_reply(
                         text="<blockquote><b>Maaf, masa aktif Bot Sewa Private Anda sudah habis!!\n"
-                        "Silahkan kontak @navycode or @kenapasinan untuk memperpanjang masa aktif clients.bot.</b></blockquote>"
+                        "Silahkan kontak @viinotpii untuk memperpanjang masa aktif clients.bot.</b></blockquote>"
                     )
                 return False
 

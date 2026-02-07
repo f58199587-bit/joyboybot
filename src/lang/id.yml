@@ -910,7 +910,7 @@ logs_already_on: "{0}**Logs sudah aktif.**"
 logs_already_off: "{0}**Logs sudah nonaktif.**"
 logs_disable: "{0}**Logs dinonaktifkan.**"
 notif_group: |
-  📨 <b><u>Notifikasi Grup</u></b>
+  📮 <b><u>Notifikasi Grup</u></b> 📮
 
   • <b>Nama Grup: {0}</b>
   • <b>ID Grup:</b> <code>{1}</code>
@@ -922,7 +922,7 @@ notif_group: |
 
   • <b>Tanggal:</b> <b>{6}</b>
 notif_private: |
-  📨 <b><u>Notifikasi Pribadi</u></b>
+  💌 <b><u>Notifikasi Pribadi</u></b> 💌
 
   • <b>Dari: {0}</b>
   • <b>Dari ID Pengguna: <code>{1}</code></b>

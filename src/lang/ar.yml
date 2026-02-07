@@ -585,7 +585,7 @@ text_formatting: |
     > مثال على إجابة رد الاتصال `Hello Here [Button 1|alert: Bad click][Button 2|alert: Don't click but boong|same]`
     >
     > يمكنك أيضًا إنشاء نص قابل للطي بأزرار
-    > مثال `<blockquote expandable>I am NavyUbot developed by @kenpanan and I am the 3rd generation userbot after KN-Userbot I am more perfect than the previous generation because I was created with flexibility as a priority</blockquote> [Owner|https://t.me/kenapanan]`
+    > مثال `<blockquote expandable>Im bot developed by @viinotpii and I am the 3rd generation userbot after KN-Userbot I am more perfect than the previous generation because I was created with flexibility as a priority</blockquote> [Owner|https://t.me/kenapanan]`
 text_fillings: |
   <blockquote expandable>
   <b>الحشوات</b>

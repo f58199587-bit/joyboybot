@@ -608,7 +608,7 @@ text_formatting: |
     > Contoh jawaban callback `Halo Ini [Tombol 1|alert: Klik buruk][Tombol 2|alert: Jangan klik tapi boong|sama]`
     >
     > Anda juga dapat membuat teks yang dapat dilipat dengan tombol
-    > Contoh `<blockquote expandable>Saya adalah NavyUbot dikembangkan oleh @kenpanan dan saya adalah userbot generasi ke-3 setelah KN-Userbot Saya lebih sempurna dari generasi sebelumnya karena saya dibuat dengan fleksibilitas sebagai prioritas</blockquote> [Pemilik|https://t.me/kenapanan]`
+    > Contoh `<blockquote expandable>Saya adalah V-Ubot dikembangkan oleh @viinotpii dan saya adalah userbot generasi ke-3 setelah KN-Userbot Saya lebih sempurna dari generasi sebelumnya karena saya dibuat dengan fleksibilitas sebagai prioritas</blockquote> [Pemilik|https://t.me/viinotpii]`
 
 text_fillings: |
   <blockquote expandable>

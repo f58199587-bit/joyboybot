@@ -608,7 +608,7 @@ text_formatting: |
     > Contoh jawaban callback `Halo Ini [Tombol 1|alert: Klik buruk][Tombol 2|alert: Jangan klik tapi boong|sama]`
     >
     > Bisa juga bikin teks yang bisa dilipat pake tombol
-    > Contoh `<blockquote expandable>Gua NavyUbot dikembangin sama @kenpanan dan gua userbot generasi ke-3 setelah KN-Userbot Gua lebih sempurna dari generasi sebelumnya soalnya gua dibuat dengan fleksibilitas jadi prioritas</blockquote> [Pemilik|https://t.me/kenapanan]`
+    > Contoh `<blockquote expandable>Gua V-Ubot dikembangin sama @viinotpii dan gua userbot generasi ke-3 setelah KN-Userbot Gua lebih sempurna dari generasi sebelumnya soalnya gua dibuat dengan fleksibilitas jadi prioritas</blockquote> [Pemilik|https://t.me/viinotpii]`
 
 text_fillings: |
   <blockquote expandable>
@@ -910,7 +910,7 @@ logs_already_on: "{0}**Logs udah nyala cok.**"
 logs_already_off: "{0}**Logs udah mati anj.**"
 logs_disable: "{0}**Logs dimatiin.**"
 notif_group: |
-  📨 <b><u>Notifikasi Grup</u></b>
+  📮 <b><u>Notifikasi Grup</u></b> 📮
 
   • <b>Nama Grup: {0}</b>
   • <b>ID Grup:</b> <code>{1}</code>
@@ -922,7 +922,7 @@ notif_group: |
 
   • <b>Tanggal:</b> <b>{6}</b>
 notif_private: |
-  📨 <b><u>Notifikasi Pribadi</u></b>
+  💌 <b><u>Notifikasi Pribadi</u></b> 💌
 
   • <b>Dari: {0}</b>
   • <b>Dari ID User: <code>{1}</code></b>

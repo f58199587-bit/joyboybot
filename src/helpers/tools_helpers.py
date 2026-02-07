@@ -310,7 +310,7 @@ class Tools:
                     await ctx.db.add_to_var(client.me.id, "BLACKLIST_GCAST", chat_id)
                 return link
             else:
-                des = "Jangan Keluar Dari Grup Log Ini\n\nPowered by: NAVY TEAM"
+                des = "Jangan Keluar Dari Grup Log Ini\n\nPowered by: Vii Project"
                 gc = await client.create_supergroup(nama, des)
                 photo = await Tools.get_logo()
                 gmbr = {"video": photo} if photo.endswith(".mp4") else {"photo": photo}

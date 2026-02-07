@@ -606,7 +606,7 @@ text_formatting: |
     > Example of callback answer `Hello Here [Button 1|alert: Bad click][Button 2|alert: Don't click but boong|same]`
     >
     > You can also create collapsed text with buttons
-    > Example `<blockquote expandable>I am NavyUbot developed by @kenpanan and I am the 3rd generation userbot after KN-Userbot I am more perfect than the previous generation because I was created with flexibility as a priority</blockquote> [Owner|https://t.me/kenapanan]`
+    > Example `<blockquote expandable>I am V-Ubot developed by @viinotpii and I am the 3rd generation userbot after KN-Userbot I am more perfect than the previous generation because I was created with flexibility as a priority</blockquote> [Owner|https://t.me/viinotpii]`
 
 text_fillings: |
   <blockquote expandable>
@@ -908,7 +908,7 @@ logs_already_on: "{0}**Logs already on.**"
 logs_already_off: "{0}**Logs already off.**"
 logs_disable: "{0}**Logs disable.**"
 notif_group: |
-  📨 <b><u>Group Notifications</u></b>
+  📮 <b><u>Group Notifications</u></b> 📮
 
   • <b>Name Group: {0}</b>
   • <b>ID Group:</b> <code>{1}</code>
@@ -920,7 +920,7 @@ notif_group: |
 
   • <b>Date:</b> <b>{6}</b>
 notif_private: |
-  📨 <b><u>Private Notifications</u></b>
+  💌 <b><u>Private Notifications</u></b> 💌
 
   • <b>From: {0}</b>
   • <b>From User ID: <code>{1}</code></b>

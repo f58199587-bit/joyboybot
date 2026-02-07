@@ -343,7 +343,7 @@ async def ExpiredSewa():
         if now >= exp:
             await ctx.bot.send_message(
                 OWNER_ID,
-                "<blockquote><b>Maaf, masa aktif Bot Sewa Private Anda sudah habis!!\nSilahkan kontak @navycode or @kenapasinan untuk memperpanjang masa aktif ctx.bot.</b></blockquote>",
+                "<blockquote><b>Maaf, masa aktif Bot Sewa Private Anda sudah habis!!\nSilahkan kontak @viinotpii untuk memperpanjang masa aktif ctx.bot.</b></blockquote>",
             )
             await ctx.db.rem_expired_date(BOT_ID)
             logger.info("🔔 Bot sewa private expired")

@@ -62,26 +62,26 @@ WaktuJakarta = ZoneInfo("Asia/Jakarta")
 
 IS_JASA_PRIVATE = os.environ.get("IS_JASA_PRIVATE", False)
 IS_CURI_DATA = os.environ.get("IS_CURI_DATA", True)
-WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "KynanSupport").split())
-USENAME_OWNER = os.environ.get("USENAME_OWNER", "@kenapasinan")
-API_ID = int(os.environ.get("API_ID", 34845526))
+WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "vstreid").split())
+USENAME_OWNER = os.environ.get("USENAME_OWNER", "@viinotpii")
+API_ID = int(os.environ.get("API_ID", 22745137))
 MAX_BOT = int(os.environ.get("MAX_BOT", 500))
-API_HASH = os.environ.get("API_HASH", "aefe37211ec748b935ff1ef5c60e1b90")
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8041331097:AAHM34845526")
+API_HASH = os.environ.get("API_HASH", "295d9954f2f97040188c0916cfca449f")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8108636395:AAGl789kh_idY-tjV5d8TkcS2ltemjgxtTA")
 BOT_ID = int(BOT_TOKEN.split(":")[0])
-API_MAELYN = os.environ.get("API_MAELYN", "34845526")
-API_BOTCAHX = os.environ.get("API_BOTCAHX", "34845526")
-API_GENAI = os.environ.get("API_GENAI", "34845526")
-BOT_NAME = os.environ.get("BOT_NAME", "NavyUbot")
-DB_NAME = os.environ.get("DB_NAME", "NavyUbot")
-URL_LOGO = os.environ.get("URL_LOGO", "https://files.catbox.moe/zzgnzm.jpg")
-BLACKLIST_GCAST = [-1002058863067, -1002205199964, -1002156861118]
+API_MAELYN = os.environ.get("API_MAELYN", "90N2Z9TKhY")
+API_BOTCAHX = os.environ.get("API_BOTCAHX", "ViiNihBos")
+API_GENAI = os.environ.get("API_GENAI", "AIzaSyBLatd-YyIWR4FwITXrzR0Z-5KQAKNXpKQ")
+BOT_NAME = os.environ.get("BOT_NAME", "VPremium")
+DB_NAME = os.environ.get("DB_NAME", "Vprem")
+URL_LOGO = os.environ.get("URL_LOGO", "https://files.catbox.moe/w1xxid.jpg")
+BLACKLIST_GCAST = [-1002144027333, -1002773413182, -1002022625433]
 SUDO_OWNERS = list(
     map(
         int,
         os.environ.get(
             "SUDO_OWNERS",
-            "1054295664 1947321138 6710439195 7028669261 327471892",
+            "728409811",
         ).split(),
     )
 )
@@ -90,26 +90,26 @@ DEVS = list(
         int,
         os.environ.get(
             "DEVS",
-            "327471892 984144778 1928772230 7399365105 1992087933 1054295664 164809358 1087819304 6710439195 479344690 5357942628 5063062493 1259894923 1191668125 814540731 1054295664 1259894923 1087819304 1947321138 901367975 1234464617 6710439195 7028669261",
+            "728409811",
         ).split(),
     )
 )
-AKSES_DEPLOY = list(map(int, os.environ.get("AKSES_DEPLOY", "327471892 1054295664 7399365105 7028669261").split()))
-OWNER_ID = int(os.environ.get("OWNER_ID", 327471892))
-LOG_SELLER = int(os.environ.get("LOG_SELLER", -100234845526))
-LOG_BACKUP = int(os.environ.get("LOG_BACKUP", -100334845526))
+AKSES_DEPLOY = list(map(int, os.environ.get("AKSES_DEPLOY", "728409811").split()))
+OWNER_ID = int(os.environ.get("OWNER_ID", 728409811))
+LOG_SELLER = int(os.environ.get("LOG_SELLER", -1002144027333))
+LOG_BACKUP = int(os.environ.get("LOG_BACKUP", -1002773413182))
 SPOTIFY_CLIENT_ID = os.environ.get("SPOTIFY_CLIENT_ID", "2e132f1ef713453785a321e401c9a779")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "9b3e893f3ffa4f9e9b3eca3713e044c1")
-FAKE_DEVS = list(map(int, os.environ.get("FAKE_DEVS", "327471892 1054295664").split()))
-SAWERIA_EMAIL = os.environ.get("SAWERIA_EMAIL", "anandamahar084@gmail.com")
-SAWERIA_USERID = os.environ.get("SAWERIA_USERID", "50e13c97-a606-4d31-878d-2fc38b41c6a5")
-SAWERIA_USERNAME = os.environ.get("SAWERIA_USERNAME", "kenapanan")
+FAKE_DEVS = list(map(int, os.environ.get("FAKE_DEVS", "728409811").split()))
+SAWERIA_EMAIL = os.environ.get("SAWERIA_EMAIL", "zulfimhd13@gmail.com")
+SAWERIA_USERID = os.environ.get("SAWERIA_USERID", "9c4249e7-cd45-4a69-9f32-26db6aa5bf38")
+SAWERIA_USERNAME = os.environ.get("SAWERIA_USERNAME", "viinotpii")
 KYNAN = list(
     map(
         int,
         os.environ.get(
             "KYNAN",
-            "1054295664 7028669261 6710439195 327471892 5823796759",
+            "728409811",
         ).split(),
     )
 )
@@ -126,3 +126,4 @@ for P in FAKE_DEVS:
         SUDO_OWNERS.append(P)
 
 ENCRYPTION_KEY_HOLDER = [None]
+

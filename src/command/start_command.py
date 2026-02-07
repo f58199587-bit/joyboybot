@@ -15,17 +15,17 @@ from src.logs import logger
 from .help_command import general_plugins
 
 funny_stick = [
-    "CAACAgUAAxkBAAEEQ95ooL7ElYynWeMWqkw_alRBDk64cAACwRkAAocNCVUu77XVdoCEFR4E",
-    "CAACAgUAAxkBAAEEQ-NooL7f5uxTwS7cvl8W6da9dL96bgACyRYAAq2ZCFVissEM8Qs2Jh4E",
-    "CAACAgUAAxkBAAEEQ-ZooL74f-RfvnekTap8R2RcQr3OnwAC5hUAAqeuAAFV8v6_dyvy5SYeBA",
-    "CAACAgUAAxkBAAEEQ-looL8AAb9KDs4GrcorBP72mqchDwIAAgkZAAI7HwABVWXxfagNSrARHgQ",
-    "CAACAgUAAxkBAAEEQ-xooL8FDx8dD1NKLLA5nYDDs5d25AACgBoAAgNxCVWg-3RYMtryOh4E",
-    "CAACAgUAAxkBAAEEQ-9ooL8eWprEDX0lnOj7fuPrr55CXQACVBgAAmcBAAFVq3-1pKGczsAeBA",
-    "CAACAgUAAxkBAAEEQ_NooL8vZhSqcJljKu9MVSQ2FjJp0gACPBUAAnwmCFXgvfeUg9bhMx4E",
-    "CAACAgUAAxkBAAEEQ_ZooL84KQAB2lZPOUM39nj5GAwOPZMAAjQZAALswwABVYB3QyArOvGoHgQ",
-    "CAACAgUAAxkBAAEEQ_looL89u67UG72ox2F4-IiJmdYKGwACjBcAAp_ZCVWljJ-1AbASTh4E",
-    "CAACAgUAAxkBAAEEQ_1ooL9ERfaGqju9LHf0Oz5AuzqTFAACCBgAAoekCFUF1BsdPoXBsh4E",
-    "CAACAgUAAxkBAAEERAABaKC_SuCiBzBsJj1sBsHQqRLmJHcAAg8hAAK2MQlVqD3ucUB7VqseBA",
+    "CAACAgUAAx0Ef8tCxQACliZotX4YuhjG7zk_ZuoPc9KZwZx_wQACvhkAArcksVXWFcvt4SdDjx4E",
+    "CAACAgUAAx0Ef8tCxQAClidotX4ZeTIWUcgq3uWy2nBYh2uAfAACgRkAAndDqFV27FwejrkQ_R4E",
+    "CAACAgUAAx0Ef8tCxQAClihotX4aoF1Lp3KtAAHBmgEY8hTh8FYAAlEcAAIthrBV6lKM2JLWz9AeBA",
+    "CAACAgUAAx0Ef8tCxQAClilotX4bA7Owfsyxgkcll6nxfORBvwACVRgAAi63qVVeC_odxB5CBx4E",
+    "CAACAgUAAx0Ef8tCxQAClipotX4c_kYeTadbFvkp5hqkdp20xAACvBcAArIGqVWOiO3O0jrllR4E",
+    "CAACAgUAAx0Ef8tCxQAClitotX4guMKG6W4bvmliVrewpThyMwAC6hoAAn9OsFXyazwoPZMtrR4E",
+    "CAACAgUAAx0Ef8tCxQAClixotX4qiZkyaPaiU9IkoqYt4wyNfAACMBcAAghYsVUW1FqYsJk1SR4E",
+    "CAACAgUAAx0Ef8tCxQACli1otX4sPhlQq5bGPtPcdf-4ItK0OgACxBYAAn36qVWoUkbxHQp_nh4E",
+    "CAACAgUAAx0Ef8tCxQACli5otX4xWX8oF6eIPZ2A7NUEjagZQAACyBcAAjeYqVWh7_gX6TUMix4E",
+    "CAACAgUAAx0Ef8tCxQACli9otX47w_vpyHP-_IC7QWxZHklw3AACHhoAAijxsFXoieA6ZjBcLR4E",
+    "CAACAgUAAx0Ef8tCxQACljBotX5Pvijw4vY6uI5p5K9gxoCa8QAC7BwAAoQNsFVMtHxPdh_ZLB4E",
 ]
 
 
@@ -252,3 +252,4 @@ async def back_home(client, callback, langs):
         reply_markup=buttons,
         disable_web_page_preview=True,
     )
+

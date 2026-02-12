@@ -15,17 +15,11 @@ from src.logs import logger
 from .help_command import general_plugins
 
 funny_stick = [
-    "CAACAgUAAx0Ef8tCxQACliZotX4YuhjG7zk_ZuoPc9KZwZx_wQACvhkAArcksVXWFcvt4SdDjx4E",
-    "CAACAgUAAx0Ef8tCxQAClidotX4ZeTIWUcgq3uWy2nBYh2uAfAACgRkAAndDqFV27FwejrkQ_R4E",
-    "CAACAgUAAx0Ef8tCxQAClihotX4aoF1Lp3KtAAHBmgEY8hTh8FYAAlEcAAIthrBV6lKM2JLWz9AeBA",
-    "CAACAgUAAx0Ef8tCxQAClilotX4bA7Owfsyxgkcll6nxfORBvwACVRgAAi63qVVeC_odxB5CBx4E",
-    "CAACAgUAAx0Ef8tCxQAClipotX4c_kYeTadbFvkp5hqkdp20xAACvBcAArIGqVWOiO3O0jrllR4E",
-    "CAACAgUAAx0Ef8tCxQAClitotX4guMKG6W4bvmliVrewpThyMwAC6hoAAn9OsFXyazwoPZMtrR4E",
-    "CAACAgUAAx0Ef8tCxQAClixotX4qiZkyaPaiU9IkoqYt4wyNfAACMBcAAghYsVUW1FqYsJk1SR4E",
-    "CAACAgUAAx0Ef8tCxQACli1otX4sPhlQq5bGPtPcdf-4ItK0OgACxBYAAn36qVWoUkbxHQp_nh4E",
-    "CAACAgUAAx0Ef8tCxQACli5otX4xWX8oF6eIPZ2A7NUEjagZQAACyBcAAjeYqVWh7_gX6TUMix4E",
-    "CAACAgUAAx0Ef8tCxQACli9otX47w_vpyHP-_IC7QWxZHklw3AACHhoAAijxsFXoieA6ZjBcLR4E",
-    "CAACAgUAAx0Ef8tCxQACljBotX5Pvijw4vY6uI5p5K9gxoCa8QAC7BwAAoQNsFVMtHxPdh_ZLB4E",
+    "CAACAgUAAyEFAAS-9Fm9AAIJzWmN5MNruTcMg8CP3dP_frJWNBCHAAJkHQACRyFwVMyzvdXaBk13HgQ",
+    "CAACAgUAAyEFAAS-9Fm9AAIJzmmN5Mboic2cNJ2I70QNmPBBMEdvAALdGwACDu1oVO9UQ2MYVN9pHgQ",
+    "CAACAgUAAyEFAAS-9Fm9AAIJz2mN5NBeGMPcxHm_kL-cMZBAu3f4AALKGQACWCjwV-bqoqOUegK2HgQ",
+    "CAACAgUAAyEFAAS-9Fm9AAIJ0GmN5NbDN-xViHM0BKPMEV_VzTJ8AAKjGAACMPj4V6NLXCXvinBIHgQ",
+    "CAACAgUAAyEFAAS-9Fm9AAIJ0WmN5Ns7OXB-ztIoDUQNlNCi-WIkAAI2GAACyzT5V3q2QwyGBkLwHgQ",
 ]
 
 
@@ -252,4 +246,5 @@ async def back_home(client, callback, langs):
         reply_markup=buttons,
         disable_web_page_preview=True,
     )
+
 

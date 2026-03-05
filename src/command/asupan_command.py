@@ -13,7 +13,7 @@ async def asupan_cmd(client, message, langs):
     await asyncio.sleep(3)
     try:
         asupannya = []
-        async for asupan in client.search_messages("@asupanpenyegarrr", filter=enums.MessagesFilter.VIDEO):
+        async for asupan in client.search_messages("@vip_asupan", filter=enums.MessagesFilter.VIDEO):
             asupannya.append(asupan)
         video = random.choice(asupannya)
         try:
@@ -126,4 +126,5 @@ async def ppcp_cmd(client, message, langs):
             return await pros.edit(langs("cannot_send_media").format(client.gagal))
     except Exception as error:
         return await pros.edit(langs("error").format(client.gagal, error))
+
 

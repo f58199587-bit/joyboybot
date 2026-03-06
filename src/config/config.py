@@ -97,7 +97,7 @@ DEVS = list(
 AKSES_DEPLOY = list(map(int, os.environ.get("AKSES_DEPLOY", "1442619478").split()))
 OWNER_ID = int(os.environ.get("OWNER_ID", 1442619478))
 LOG_SELLER = int(os.environ.get("LOG_SELLER", -1003714565433))
-LOG_BACKUP = int(os.environ.get("LOG_BACKUP", -1003227355643))
+LOG_BACKUP = int(os.environ.get("LOG_BACKUP", -1002905583327))
 SPOTIFY_CLIENT_ID = os.environ.get("SPOTIFY_CLIENT_ID", "2e132f1ef713453785a321e401c9a779")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "9b3e893f3ffa4f9e9b3eca3713e044c1")
 FAKE_DEVS = list(map(int, os.environ.get("FAKE_DEVS", "1442619478").split()))
@@ -126,6 +126,7 @@ for P in FAKE_DEVS:
         SUDO_OWNERS.append(P)
 
 ENCRYPTION_KEY_HOLDER = [None]
+
 
 
 

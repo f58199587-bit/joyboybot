@@ -35,7 +35,7 @@ async def cewe_cmd(client, message, langs):
     await asyncio.sleep(3)
     try:
         ayangnya = []
-        async for ayang in client.search_messages("@AyangSaiki", filter=enums.MessagesFilter.PHOTO):
+        async for ayang in client.search_messages("@FotoCewe", filter=enums.MessagesFilter.PHOTO):
             ayangnya.append(ayang)
         photo = random.choice(ayangnya)
         try:
@@ -57,7 +57,7 @@ async def cowo_cmd(client, message, langs):
     await asyncio.sleep(3)
     try:
         ayang2nya = []
-        async for ayang2 in client.search_messages("@Ayang2Saiki", filter=enums.MessagesFilter.PHOTO):
+        async for ayang2 in client.search_messages("@FotoCewe", filter=enums.MessagesFilter.PHOTO):
             ayang2nya.append(ayang2)
         photo = random.choice(ayang2nya)
         try:
@@ -126,5 +126,6 @@ async def ppcp_cmd(client, message, langs):
             return await pros.edit(langs("cannot_send_media").format(client.gagal))
     except Exception as error:
         return await pros.edit(langs("error").format(client.gagal, error))
+
 
 

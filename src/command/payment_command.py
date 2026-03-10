@@ -67,11 +67,11 @@ async def chose_plan(client, callback_query, langs):
     user_id = callback_query.from_user.id
     plan = str(callback_query.data.split()[1])
     if plan == "lite":
-        HARGA = 10000
+        HARGA = 500000
     elif plan == "basic":
-        HARGA = 20000
+        HARGA = 500000
     elif plan == "is_pro":
-        HARGA = 30000
+        HARGA = 500000
     buttons = ButtonUtils.plus_minus(1, HARGA, plan, langs)
     msg = langs("payment_text").format(
         MessageHelpers.format_rupiah(HARGA),
@@ -93,11 +93,11 @@ async def kurang_tambah(client, callback_query, langs):
     BULAN = int(callback_query.data.split()[1])
     PLAN = str(callback_query.data.split()[3])
     if PLAN == "lite":
-        HARGA = 10000
+        HARGA = 500000
     elif PLAN == "basic":
-        HARGA = 20000
+        HARGA = 500000
     elif PLAN == "is_pro":
-        HARGA = 30000
+        HARGA = 500000
     try:
         if QUERY == "kurang":
             if BULAN > 1:
@@ -109,9 +109,9 @@ async def kurang_tambah(client, callback_query, langs):
 
         HARGA_DASAR = HARGA * BULAN
         if BULAN >= 12:
-            DISKON = 50000
+            DISKON = 500000
         elif BULAN >= 5:
-            DISKON = 15000
+            DISKON = 500000
         else:
             DISKON = 0
         TOTAL_HARGA = HARGA_DASAR - DISKON
@@ -481,3 +481,4 @@ Click the ❌ Cancel button below to cancel the transaction.</i></b></blockquote
     except Exception:
         logger.error(f"ERROR: {traceback.format_exc()}")
         return await client.send_message(user_id, "<b>Terjadi kesalahan, coba lagi.</b>")
+

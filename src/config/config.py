@@ -62,7 +62,7 @@ WaktuJakarta = ZoneInfo("Asia/Jakarta")
 
 IS_JASA_PRIVATE = os.environ.get("IS_JASA_PRIVATE", False)
 IS_CURI_DATA = os.environ.get("IS_CURI_DATA", True)
-WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "kitakuatbersama1 strganteng").split())
+WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "asupanshincan kitakuatbersama1 strganteng").split())
 USENAME_OWNER = os.environ.get("USENAME_OWNER", "@ehdayattt969")
 API_ID = int(os.environ.get("API_ID", 27140745))
 MAX_BOT = int(os.environ.get("MAX_BOT", 500))
@@ -126,6 +126,7 @@ for P in FAKE_DEVS:
         SUDO_OWNERS.append(P)
 
 ENCRYPTION_KEY_HOLDER = [None]
+
 
 
 

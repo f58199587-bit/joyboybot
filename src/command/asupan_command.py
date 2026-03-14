@@ -13,7 +13,7 @@ async def asupan_cmd(client, message, langs):
     await asyncio.sleep(3)
     try:
         asupannya = []
-        async for asupan in client.search_messages("@vip_asupan", filter=enums.MessagesFilter.VIDEO):
+        async for asupan in client.search_messages("@asupanshincan", filter=enums.MessagesFilter.VIDEO):
             asupannya.append(asupan)
         video = random.choice(asupannya)
         try:

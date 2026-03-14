@@ -610,7 +610,7 @@ requires-dist = [
     { name = "psutil", specifier = ">=7.2.1" },
     { name = "py-tgcalls", specifier = ">=2.2.10" },
     { name = "pymediainfo", specifier = ">=7.0.1" },
-    { name = "pyrogram-navy", git = "https://github.com/navycodes/pyro?rev=beta" },
+    { name = "pyrogram-navy", specifier = ">=2.0.203" },
     { name = "python-dateutil", specifier = ">=2.9.0.post0" },
     { name = "python-dotenv", specifier = ">=1.2.1" },
     { name = "python-levenshtein", specifier = ">=0.27.3" },
@@ -1889,11 +1889,15 @@ wheels = [
 
 [[package]]
 name = "pyrogram-navy"
-version = "2.0.205"
-source = { git = "https://github.com/navycodes/pyro?rev=beta#a726d130811d5c770a0e1809c7ed652f4113b09d" }
+version = "2.0.203"
+source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyaes" },
     { name = "pysocks" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/38/b1/f07b2d76db3c8d4e68ae6408ed9ff3ca68462cce0c1bced946d77aaff5ba/pyrogram_navy-2.0.203.tar.gz", hash = "sha256:29345ce9264d138af9028858e14fd9a16e5c3db21b7a53a54af93852aa3b9296", size = 438804, upload-time = "2026-01-17T14:22:09.867Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/40/a8/b66119ade07f821c20d5539f91247ab53cd1f5f3f8ac2482468d28a34c91/pyrogram_navy-2.0.203-py3-none-any.whl", hash = "sha256:1943005bbba54613c5f7a7c578959c2be2ef8891174283f3c96b5343f8b8a0f9", size = 4399250, upload-time = "2026-01-17T14:22:08.404Z" },
 ]
 
 [[package]]

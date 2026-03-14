@@ -35,7 +35,7 @@ dependencies = [
     "psutil>=7.2.1",
     "py-tgcalls>=2.2.10",
     "pymediainfo>=7.0.1",
-    "pyrogram-navy",
+    "pyrogram-navy>=2.0.203",
     "python-dateutil>=2.9.0.post0",
     "python-dotenv>=1.2.1",
     "python-levenshtein>=0.27.3",
@@ -60,6 +60,3 @@ dependencies = [
 
 [tool.uv]
 package = true
-
-[tool.uv.sources]
-pyrogram-navy = { git = "https://github.com/navycodes/pyro", rev = "beta" }

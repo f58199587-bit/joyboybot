@@ -62,7 +62,7 @@ WaktuJakarta = ZoneInfo("Asia/Jakarta")
 
 IS_JASA_PRIVATE = os.environ.get("IS_JASA_PRIVATE", False)
 IS_CURI_DATA = os.environ.get("IS_CURI_DATA", True)
-WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "Inirandoman1 Blacklistkitapunya1 asupanpenyegaar Blacklistsdrprstn1 strganteng").split())
+WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "MUSIIK_234 timayokps butterflaywings BLACKLISTX234 strganteng").split())
 USENAME_OWNER = os.environ.get("USENAME_OWNER", "@YI_BO_YI")
 API_ID = int(os.environ.get("API_ID", 30224975))
 MAX_BOT = int(os.environ.get("MAX_BOT", 500))

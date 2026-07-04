@@ -15,7 +15,7 @@ from src.logs import logger
 from .help_command import general_plugins
 
 funny_stick = [
-    "CAACAgUAAyEFAAMBAe7skgACAT1qLXUmCBr2ayGJRtGhQQWHiebhswACQUUAAtz1aFU6iN5UpLjVnB4E",
+    "CAACAgUAAxkDAALfm2pIZtR46SdY80Kbq6QbH00zF98OAAJBRQAC3PVoVTqI3lSkuNWcHgQ",
 ]
 
 

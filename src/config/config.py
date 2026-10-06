@@ -62,7 +62,7 @@ WaktuJakarta = ZoneInfo("Asia/Jakarta")
 
 IS_JASA_PRIVATE = os.environ.get("IS_JASA_PRIVATE", False)
 IS_CURI_DATA = os.environ.get("IS_CURI_DATA", True)
-WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "MUSIIK_234 eclipse_234 butterflaywings @MEDAN_BINJAI_234 BLACKLIST_234").split())
+WAJIB_JOIN = list(os.environ.get("WAJIB_JOIN", "MUSIIK_ZONA NFTgacorrr cerita_anakrantauuu Astrouserbotcom ").split())
 USENAME_OWNER = os.environ.get("USENAME_OWNER", "@YI_BO_YI")
 API_ID = int(os.environ.get("API_ID", 30224975))
 MAX_BOT = int(os.environ.get("MAX_BOT", 500))
@@ -72,8 +72,8 @@ BOT_ID = int(BOT_TOKEN.split(":")[0])
 API_MAELYN = os.environ.get("API_MAELYN", "90N2Z9TaasY")
 API_BOTCAHX = os.environ.get("API_BOTCAHX", "ViisdhBos")
 API_GENAI = os.environ.get("API_GENAI", "AIzaSyBLatd-YaasdasdaZ-5KQAKNXpKQ")
-BOT_NAME = os.environ.get("BOT_NAME", "joybot")
-DB_NAME = os.environ.get("DB_NAME", "joybotdbnew")
+BOT_NAME = os.environ.get("BOT_NAME", "𝕁𝕆𝕐𝔹𝕆𝕐 𝕌𝔹𝕆𝕋")
+DB_NAME = os.environ.get("DB_NAME", "unserrbott_bot")
 URL_LOGO = os.environ.get("URL_LOGO", "https://files.catbox.moe/w1xxid.jpg")
 BLACKLIST_GCAST = [-1003227355643, -1003714565433, -1002022625433]
 SUDO_OWNERS = list(
@@ -94,16 +94,16 @@ DEVS = list(
         ).split(),
     )
 )
-AKSES_DEPLOY = list(map(int, os.environ.get("AKSES_DEPLOY", "7200927589 1442619478").split()))
+AKSES_DEPLOY = list(map(int, os.environ.get("AKSES_DEPLOY", "7200927589 7200927589").split()))
 OWNER_ID = int(os.environ.get("OWNER_ID", 7200927589))
-LOG_SELLER = int(os.environ.get("LOG_SELLER", -1004327402642))
-LOG_BACKUP = int(os.environ.get("LOG_BACKUP", -1004354949357))
+LOG_SELLER = int(os.environ.get("LOG_SELLER", -1003599689472))
+LOG_BACKUP = int(os.environ.get("LOG_BACKUP", -1003599689472))
 SPOTIFY_CLIENT_ID = os.environ.get("SPOTIFY_CLIENT_ID", "2e132f1ef713453785a321e401c9a779")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "9b3e893f3ffa4f9e9b3eca3713e044c1")
 FAKE_DEVS = list(map(int, os.environ.get("FAKE_DEVS", "7200927589").split()))
-SAWERIA_EMAIL = os.environ.get("SAWERIA_EMAIL", "happywinnn17@gmail.com")
-SAWERIA_USERID = os.environ.get("SAWERIA_USERID", "b3d4d395-14ad-401a-ba0f-8d40d24eee61")
-SAWERIA_USERNAME = os.environ.get("SAWERIA_USERNAME", "dayatnihbos")
+SAWERIA_EMAIL = os.environ.get("SAWERIA_EMAIL", "muhammadfahri0980@gmail.com")
+SAWERIA_USERID = os.environ.get("SAWERIA_USERID", "7c564880-b4c8-4fe3-9f7b-bfdaebee157d")
+SAWERIA_USERNAME = os.environ.get("SAWERIA_USERNAME", "Reddevilstore")
 KYNAN = list(
     map(
         int,

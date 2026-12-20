@@ -122,7 +122,9 @@ class HandlerRegistry:
 
             elif cfg.get("command"):
                 if my_scope == "navy":
-                    base_filter = ubot_cmd(cfg["command"]) & is_sudo
+                    base_filter = ubot_cmd(cfg["command"])
+                    if cfg.get("sudo", True):
+                        base_filter &= is_sudo
                     if cfg.get("filter"):
                         base_filter &= cfg["filter"]
                     handlers_to_add.append((MessageHandler(wrapped_func, base_filter), -2))

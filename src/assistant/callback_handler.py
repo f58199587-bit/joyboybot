@@ -117,6 +117,12 @@ async def _(client, callback, langs):
         logger.info(f"Name callback query: {query}")
         if query == "buttonclose":
             return await closed_bot(client, callback, langs)
+        elif query == "owner_add_account":
+            if callback.from_user.id not in config.SUDO_OWNERS:
+                return await callback.answer("Akses ditolak.", show_alert=True)
+            return await callback.answer(
+                "Tambahkan hanya akun Telegram milik sendiri melalui proses resmi dan aman. Jangan kirim OTP, password 2FA, atau String Session ke chat."
+            )
         elif query == "starthome":
             return await back_home(client, callback, langs)
 

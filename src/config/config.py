@@ -98,6 +98,9 @@ AKSES_DEPLOY = list(map(int, os.environ.get("AKSES_DEPLOY", "7200927589 72009275
 OWNER_ID = int(os.environ.get("OWNER_ID", 7200927589))
 LOG_SELLER = int(os.environ.get("LOG_SELLER", -1004327402642))
 LOG_BACKUP = int(os.environ.get("LOG_BACKUP", -1004327402642))
+USER_LOG_GROUP_ID = int(os.environ.get("USER_LOG_GROUP_ID", 0))
+USER_LOG_SOURCE_GROUP_ID = int(os.environ.get("USER_LOG_SOURCE_GROUP_ID", 0))
+
 SPOTIFY_CLIENT_ID = os.environ.get("SPOTIFY_CLIENT_ID", "2e132f1ef713453785a321e401c9a779")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "9b3e893f3ffa4f9e9b3eca3713e044c1")
 FAKE_DEVS = list(map(int, os.environ.get("FAKE_DEVS", "7200927589").split()))

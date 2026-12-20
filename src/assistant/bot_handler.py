@@ -89,6 +89,7 @@ async def notify_log(client, message):
         "close",
         "status",
         "kang",
+        "q",
         "unkang",
         "addprem",
         "lite",
@@ -150,7 +151,7 @@ async def _(client, message, langs):
             return await cb_gitpull2(client, message, langs)
         elif command[0] == "kontol":
             return await copymsg_bot(client, message, langs)
-        elif command[0] == "kang":
+        elif command[0] in ["kang", "q"]:
             return await make_stickers(client, message, langs)
         elif command[0] == "unkang":
             return await remove_stickers(client, message, langs)

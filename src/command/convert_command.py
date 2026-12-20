@@ -15,8 +15,19 @@ import speech_recognition as sr
 from bs4 import BeautifulSoup
 from pyrogram import types
 from pyrogram.enums import ChatType, MessageMediaType
+from pyrogram.errors import StickersetInvalid
+from pyrogram.raw.functions.messages import GetStickerSet, SendMedia, UploadMedia
+from pyrogram.raw.functions.stickers import AddStickerToSet, CreateStickerSet
+from pyrogram.raw.types import (
+    InputPeerSelf,
+    DocumentAttributeFilename,
+    InputDocument,
+    InputMediaUploadedDocument,
+    InputStickerSetItem,
+    InputStickerSetShortName,
+)
 
-from src.config import API_BOTCAHX, API_MAELYN, SUDO_OWNERS, URL_LOGO, ctx
+from src.config import API_BOTCAHX, API_MAELYN, SUDO_OWNERS, URL_LOGO, LOG_BACKUP, ctx
 from src.helpers import (
     HTML,
     ApiImage,
@@ -664,17 +675,15 @@ async def qoutly_cmd(client, message, langs):
         return await pros.edit(langs("error").format(client.gagal, str(e)))
 
 
+
 async def quotly_cmd2(client, message, langs):
-
     proses = await animate_proses(message, client.proses, langs)
-
     reply = message.reply_to_message
-
-    cmd = message.command
 
     if not reply:
         return await proses.edit(langs("reply_needed").format(client.gagal))
 
+    cmd = message.command
     username = None
     color = random.choice(Quotly.colors)
 
@@ -687,59 +696,184 @@ async def quotly_cmd2(client, message, langs):
             color = cmd[1]
 
     quote_text = await Quotly.t_or_c(reply)
+    if not quote_text:
+        return await proses.edit("Pesan yang dibalas tidak memiliki teks atau caption.")
 
-    if reply.from_user:
-        user = reply.from_user
-        first_name = user.first_name or ""
-        last_name = user.last_name or ""
-        full_name = f"{first_name} {last_name}".strip()
-    elif reply.sender_chat:
-        user = reply.sender_chat
-        full_name = user.title or "Channel"
-    else:
-        user = message.from_user
-        first_name = user.first_name or ""
-        last_name = user.last_name or ""
-        full_name = f"{first_name} {last_name}".strip()
+    user = reply.from_user or reply.sender_chat or message.from_user or client.me
 
     if username:
         try:
-            user_obj = await client.get_users(username)
-            first_name = user_obj.first_name or ""
-            last_name = user_obj.last_name or ""
-            full_name = f"{first_name} {last_name}".strip()
-            user = user_obj
+            user = await client.get_users(username)
         except Exception as e:
-            return await proses.edit(langs("error").format(client.gagal, str(e)))
+            return await proses.edit(
+                langs("error").format(client.gagal, str(e))
+            )
 
+    first_name = getattr(user, "first_name", None) or getattr(user, "title", None) or "Pengguna"
+    last_name = getattr(user, "last_name", None) or ""
+    full_name = f"{first_name} {last_name}".strip()
+
+    pfp_bytes = None
     try:
-        if hasattr(user, "photo") and user.photo:
-            pfp_io = await client.download_media(user.photo.big_file_id, in_memory=True)
-            pfp_bytes = pfp_io.getvalue()
-        elif hasattr(user, "id"):
-            try:
-                chat_photos = [photo async for photo in client.get_chat_photos(user.id, limit=1)]
-                if chat_photos:
-                    pfp_io = await client.download_media(chat_photos[0].file_id, in_memory=True)
+        photo = getattr(user, "photo", None)
+        if photo and getattr(photo, "big_file_id", None):
+            pfp_io = await client.download_media(
+                photo.big_file_id,
+                in_memory=True,
+            )
+            if pfp_io:
+                pfp_bytes = pfp_io.getvalue()
+
+        if not pfp_bytes and getattr(user, "id", None):
+            photos = [
+                item async for item in client.get_chat_photos(user.id, limit=1)
+            ]
+            if photos:
+                pfp_io = await client.download_media(
+                    photos[0].file_id,
+                    in_memory=True,
+                )
+                if pfp_io:
                     pfp_bytes = pfp_io.getvalue()
-                else:
-                    pfp_bytes = None
-            except Exception:
-                pfp_bytes = None
-        else:
-            pfp_bytes = None
     except Exception:
         pfp_bytes = None
 
+    backup_msg = None
+
+    backup_msg = None
+
     try:
-        bahan = await imageman_helper.create_quotly(quote_text, full_name, pfp_bytes, color=color)
+        bahan = await imageman_helper.create_quotly(
+            quote_text,
+            full_name,
+            pfp_bytes,
+            color=color,
+        )
 
         output = io.BytesIO(bahan)
         output.name = "quote.webp"
-        await message.reply_sticker(output)
-        return await proses.delete()
+        output.seek(0)
+
+        owner = message.from_user or client.me
+        if not owner or not getattr(owner, "id", None):
+            return await proses.edit("Tidak dapat menentukan pemilik paket stiker.")
+
+        bot_username = getattr(client.me, "username", None)
+        if not bot_username:
+            return await proses.edit("Akun userbot harus memiliki username Telegram.")
+
+        packname = f"q_{owner.id}_by_{bot_username.lower()}"
+        sticker_emoji = "💬"
+        owner_peer = await client.resolve_peer(owner.id)
+
+        # Cari userbot aktif yang memiliki akses ke LOG_BACKUP.
+        backup_client = None
+        backup_peer = None
+
+        for user_id in ctx.session.get_list():
+            candidate = ctx.session.get_session(user_id)
+            if not candidate:
+                continue
+
+            try:
+                backup_chat = await candidate.get_chat(LOG_BACKUP)
+                backup_peer = await candidate.resolve_peer(backup_chat.id)
+                backup_client = candidate
+                break
+            except Exception:
+                continue
+
+        if not backup_client:
+            return await proses.edit(
+                "Tidak ditemukan userbot aktif yang memiliki akses ke LOG_BACKUP."
+            )
+
+        # Upload dokumen quote menggunakan userbot yang memiliki akses.
+        uploaded_file = await backup_client.save_file(output)
+        media = await backup_client.invoke(
+            SendMedia(
+                peer=backup_peer,
+                media=InputMediaUploadedDocument(
+                    file=uploaded_file,
+                    mime_type="image/webp",
+                    attributes=[
+                        DocumentAttributeFilename(file_name="quote.webp")
+                    ],
+                ),
+                message=f"#Quote sticker by UserID -> {owner.id}",
+                random_id=backup_client.rnd_id(),
+            )
+        )
+
+        backup_msg = media.updates[-1].message
+
+        # Upload ulang melalui akun pembuat paket agar file_reference valid.
+        output.seek(0)
+        sticker_upload = await client.save_file(output)
+
+        sticker_media = await client.invoke(
+            UploadMedia(
+                peer=InputPeerSelf(),
+                media=InputMediaUploadedDocument(
+                    file=sticker_upload,
+                    mime_type="image/webp",
+                    attributes=[
+                        DocumentAttributeFilename(file_name="quote.webp")
+                    ],
+                ),
+            )
+        )
+
+        stkr_file = sticker_media.document
+
+        sticker_item = InputStickerSetItem(
+            document=InputDocument(
+                id=stkr_file.id,
+                access_hash=stkr_file.access_hash,
+                file_reference=stkr_file.file_reference,
+            ),
+            emoji=sticker_emoji,
+        )
+
+        try:
+            await client.invoke(
+                GetStickerSet(
+                    stickerset=InputStickerSetShortName(short_name=packname),
+                    hash=0,
+                )
+            )
+            pack_exists = True
+        except StickersetInvalid:
+            pack_exists = False
+
+        if pack_exists:
+            await client.invoke(
+                AddStickerToSet(
+                    stickerset=InputStickerSetShortName(short_name=packname),
+                    sticker=sticker_item,
+                )
+            )
+        else:
+            await client.invoke(
+                CreateStickerSet(
+                    user_id=owner_peer,
+                    title=f"{first_name} Quote Stickers",
+                    short_name=packname,
+                    stickers=[sticker_item],
+                )
+            )
+
+        await proses.edit(
+            "<b>Quote sticker berhasil disimpan!</b>\n"
+            f"<a href='https://t.me/addstickers/{packname}'>Buka paket stiker</a>\n"
+            f"Emoji: {sticker_emoji}"
+        )
+
     except Exception as e:
-        return await proses.edit(langs("error").format(client.gagal, str(e)))
+        logger.error(traceback.format_exc())
+        return await proses.edit(
+            langs("error").format(client.gagal, str(e))
+        )
 
 
 async def textgen_cmd(client, message, langs):

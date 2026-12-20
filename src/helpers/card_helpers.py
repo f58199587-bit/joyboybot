@@ -719,94 +719,140 @@ class ImageManipulator(FontManager):
     async def create_quote_carbon(self, text, user_name, pfp_bytes) -> bytes:
         return await self._run_in_executor(self._sync_create_quote_carbon, text, user_name, pfp_bytes)
 
+
     def _sync_create_quotly(self, text: str, user_name: str, pfp_bytes: bytes, color: str) -> bytes:
-        if pfp_bytes:
-            pfp = Image.open(BytesIO(pfp_bytes)).convert("RGBA")
-        else:
-            initial = user_name[0].upper() if user_name else "U"
-            pfp = Image.new("RGBA", (200, 200), (120, 120, 120, 255))
-            d = ImageDraw.Draw(pfp)
-            font = self._get_font(120)
-            bw = d.textbbox((0, 0), initial, font=font)
-            w = bw[2] - bw[0]
-            h = bw[3] - bw[1]
-            d.text(((200 - w) / 2, (200 - h) / 2), initial, font=font, fill="white")
+        # Kanvas transparan, lebar tetap 512 agar ukuran stiker proporsional.
+        width = 512
+        padding_left = 104
+        text_x = 128
+        max_text_width = 350
 
-        pfp = pfp.resize((130, 130))
-        mask = Image.new("L", pfp.size, 0)
-        md = ImageDraw.Draw(mask)
-        md.ellipse((0, 0, 130, 130), fill=255)
-        pfp.putalpha(mask)
         rgb = ImageColor.getrgb(color)
-        bubble_color = (rgb[0], rgb[1], rgb[2], 255)
+        bubble_color = (*rgb[:3], 255)
 
-        def is_light_color(rgb_color):
-            r, g, b = rgb_color[:3]
-            luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255
-            return luminance > 0.5
+        luminance = (
+            0.299 * rgb[0] + 0.587 * rgb[1] + 0.114 * rgb[2]
+        ) / 255
+        text_color = (20, 20, 20, 255) if luminance > 0.5 else (255, 255, 255, 255)
 
-        if is_light_color(rgb):
-            text_color = (0, 0, 0, 240)
-            name_color = (0, 0, 0, 240)
+        font_main = self._get_font_from_package("NotoSans-Regular.ttf", 25)
+
+        # DejaVu Sans memiliki dukungan Unicode lebih luas untuk nama Telegram.
+        font_name = ImageFont.truetype(
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            23,
+        )
+
+        # Foto profil dipotong persegi dari tengah sebelum dibuat bulat.
+        if pfp_bytes:
+            try:
+                pfp = Image.open(BytesIO(pfp_bytes)).convert("RGBA")
+                side = min(pfp.width, pfp.height)
+                left = (pfp.width - side) // 2
+                top = (pfp.height - side) // 2
+                pfp = pfp.crop((left, top, left + side, top + side))
+            except Exception:
+                pfp = Image.new("RGBA", (96, 96), (110, 110, 110, 255))
         else:
-            text_color = (255, 255, 255, 240)
-            name_color = (255, 255, 255, 240)
+            pfp = Image.new("RGBA", (96, 96), (110, 110, 110, 255))
+            d = ImageDraw.Draw(pfp)
+            initial = (user_name[:1] or "U").upper()
+            f = self._get_font(54)
+            box = d.textbbox((0, 0), initial, font=f)
+            d.text(
+                ((96 - (box[2] - box[0])) / 2, (96 - (box[3] - box[1])) / 2 - box[1]),
+                initial,
+                font=f,
+                fill="white",
+            )
 
-        font_main = self._get_font_from_package("NotoSans-Regular.ttf", 45)
-        font_name = self._get_font_from_package("NotoSans-Bold.ttf", 42)
+        pfp = pfp.resize((88, 88), Image.Resampling.LANCZOS)
+        mask = Image.new("L", (88, 88), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, 87, 87), fill=255)
+        pfp.putalpha(mask)
 
-        max_width = 750
+        # Potong nama yang terlalu panjang agar tidak keluar dari kartu.
+        display_name = user_name or "Pengguna"
+        while display_name and font_name.getlength(display_name) > max_text_width:
+            display_name = display_name[:-2] + "…"
+
+        # Bungkus teks berdasarkan lebar sebenarnya.
         lines = []
-        for paragraph in text.split("\n"):
-            if not paragraph.strip():
+        for paragraph in str(text).splitlines() or [""]:
+            words = paragraph.split()
+            if not words:
                 lines.append("")
                 continue
-            temp = ""
-            for word in paragraph.split(" "):
-                if font_main.getlength(temp + word + " ") <= max_width:
-                    temp += word + " "
+
+            current = ""
+            for word in words:
+                candidate = f"{current} {word}".strip()
+                if font_main.getlength(candidate) <= max_text_width:
+                    current = candidate
                 else:
-                    lines.append(temp.strip())
-                    temp = word + " "
-            lines.append(temp.strip())
+                    if current:
+                        lines.append(current)
+                    current = word
 
-        line_heights = [font_main.getbbox(lai)[3] - font_main.getbbox(lai)[1] for lai in lines]
-        total_text_h = sum(line_heights) + (10 * len(lines))
+                    # Pecah kata yang sangat panjang.
+                    while font_main.getlength(current) > max_text_width:
+                        part = ""
+                        for char in current:
+                            if font_main.getlength(part + char) > max_text_width:
+                                break
+                            part += char
+                        if not part:
+                            break
+                        lines.append(part)
+                        current = current[len(part):]
 
-        width = 1000
-        height = max(300, 60 + total_text_h + 70 + 40)
+            if current:
+                lines.append(current)
+
+        line_height = 34
+        max_lines = 10
+        if len(lines) > max_lines:
+            lines = lines[:max_lines]
+            last = lines[-1]
+            while last and font_main.getlength(last + "…") > max_text_width:
+                last = last[:-1]
+            lines[-1] = last + "…"
+
+        text_height = max(1, len(lines)) * line_height
+        height = min(512, max(190, 118 + text_height + 28))
 
         canvas = Image.new("RGBA", (width, height), (0, 0, 0, 0))
         draw = ImageDraw.Draw(canvas)
 
-        bubble_x1 = 160
-        bubble_y1 = 40
-        bubble_x2 = width - 40
-        bubble_y2 = bubble_y1 + total_text_h + 120
-
-        draw.rounded_rectangle((bubble_x1, bubble_y1, bubble_x2, bubble_y2), radius=30, fill=bubble_color)
-
-        draw.text(
-            (bubble_x1 + 40, bubble_y1 + 30),
-            user_name,
-            font=font_name,
-            fill=name_color,
+        bubble_top = 20
+        bubble_bottom = height - 12
+        draw.rounded_rectangle(
+            (padding_left, bubble_top, 500, bubble_bottom),
+            radius=28,
+            fill=bubble_color,
         )
 
-        current_h = bubble_y1 + 100
-        for line, lh in zip(lines, line_heights):
+        draw.text(
+            (text_x, 42),
+            display_name,
+            font=font_name,
+            fill=text_color,
+        )
+
+        current_y = 84
+        for line in lines:
             draw.text(
-                (bubble_x1 + 40, current_h),
+                (text_x, current_y),
                 line,
                 font=font_main,
                 fill=text_color,
             )
-            current_h += lh + 10
+            current_y += line_height
 
-        canvas.paste(pfp, (20, bubble_y1), pfp)
+        canvas.paste(pfp, (12, 36), pfp)
 
         output = BytesIO()
-        canvas.save(output, format="PNG")
+        canvas.save(output, format="WEBP", lossless=True, method=6)
         return output.getvalue()
 
     async def create_quotly(self, text: str, user_name: str, pfp_bytes: bytes, color: Optional[str]) -> bytes:

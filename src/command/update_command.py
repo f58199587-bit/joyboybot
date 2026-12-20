@@ -292,7 +292,7 @@ async def send_ubot_2(client, message, _):
     return await client.send_message(
         message.from_user.id,
         await helpersdb.MessageHelpers.userbot_list(0),
-        reply_markup=helpersdb.ButtonUtils.account_list(0),
+        reply_markup=helpersdb.ButtonUtils.account_list(0, add_button=True),
     )
 
 

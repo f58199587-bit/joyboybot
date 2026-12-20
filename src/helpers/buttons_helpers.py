@@ -286,7 +286,7 @@ class ButtonUtils:
         return ikb(buttons)
 
     @staticmethod
-    def account_list(start_index=0):
+    def account_list(start_index=0, add_button=False):
         user_list = ctx.session.get_list()
         total_users = len(user_list)
 
@@ -317,6 +317,8 @@ class ButtonUtils:
         if nav_buttons:
             buttons.append(nav_buttons)
 
+        if add_button:
+            buttons.append([("➕ Tambah Akun", "owner_add_account")])
         buttons.append([("Tutup", "buttonclose")])
 
         return ikb(buttons)

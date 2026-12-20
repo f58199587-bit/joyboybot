@@ -12,6 +12,7 @@ from src.config import (
     ubot_prefixes,
 )
 from src.helpers import HandlerRegistry, pytgcalls_registry
+from src.helpers.user_log import register_user_log_handlers
 from src.logs import logger
 
 # from .active import session
@@ -53,6 +54,7 @@ class UbotManager:
             pytgcalls_registry.apply_handlers(client.group_call)
 
             HandlerRegistry.attach_handlers(client)
+            register_user_log_handlers(client)
 
             prefix = await ctx.db.get_pref(client.me.id)
             if not prefix:
